@@ -1031,9 +1031,9 @@ The Compose `app` profile starts all seven services, the gateway and the fronten
 
 ### Production
 
-The manifests live in `kubernetes/base` with two overlays: `kubernetes/overlays/local` runs everything on a cluster on your PC (development secrets included, reached with one port-forward), and `kubernetes/overlays/production` is for a cloud cluster, applied after creating the `smartrecruit-secrets` Secret (see `kubernetes/README.md`). The manifests define a Deployment and a ClusterIP Service per service (all on port 8080), the gateway and frontend with two replicas each, PostgreSQL (one database per service), Kafka, MinIO, a shared ConfigMap and an Ingress that sends `/api` to the gateway and everything else to the frontend.
+The Helm charts in `charts/smartrecruit` and `charts/smartrecruit-logging` deploy the platform: `values-local.yaml` for a kind cluster on your PC, `values-aws.yaml` for the two-node k3s cluster on AWS created by Terraform (`infra/terraform`). They define a Deployment and a ClusterIP Service per service (all on port 8080), the web app, PostgreSQL (one database per service), Kafka, MinIO, a shared ConfigMap and an Ingress that sends `/api` and `/ws` to the gateway and everything else to the web app.
 
-On AWS the platform runs on a single-node k3s cluster (one EC2 server in eu-west-3) with `kubernetes/overlays/aws`. GitHub Actions builds and pushes the images to Amazon ECR and deploys through AWS Systems Manager, signing in with OpenID Connect instead of stored keys. See `infra/aws/README.md`.
+GitHub Actions builds the images, pushes them to Amazon ECR and publishes a release that the server deploys itself. See [devops.md](devops.md) and [runbook.md](runbook.md).
 
 Build each image from the repository root with the shared `Dockerfile`, for example:
 
@@ -1041,7 +1041,7 @@ Build each image from the repository root with the shared `Dockerfile`, for exam
 docker build -t smartrecruit/api-gateway:latest --build-arg MODULE=services/api-gateway --build-arg APP_JAR=api-gateway .
 ```
 
-Push the images to a registry the cluster can reach and set the registry and tag in `kubernetes/kustomization.yaml`.
+The registry and tag are set by `global.imageRegistry` and `global.imageTag` in the chart.
 
 Gateway routes use Kubernetes Service DNS names directly (for example, `http://identity-service:8080`). Kubernetes DNS and ClusterIP Services provide discovery and in-cluster load balancing; no Eureka server, Kubernetes API credentials, or Spring Cloud Kubernetes discovery client is required.
 

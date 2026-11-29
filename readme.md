@@ -311,3 +311,8 @@ Replace `YOUR_REDIS_PASSWORD` with the value from your `.env` file. This deletes
 ```
 
 ```
+
+## Deployment
+
+SmartRecruit runs on Kubernetes: locally on kind (`scripts/local-up.ps1`) and on AWS (Terraform, k3s, Helm, GitHub Actions).
+See [docs/devops.md](docs/devops.md) for the architecture and [docs/runbook.md](docs/runbook.md) for the procedures.
