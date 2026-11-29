@@ -1,0 +1,47 @@
+# Run SmartRecruit on a Kubernetes cluster on your own PC (kind, minikube, k3d, Kiri, Docker Desktop...).
+#   kubectl apply -k kubernetes/overlays/local
+#   kubectl -n smartrecruit port-forward svc/frontend 8080:80   ->  http://localhost:8080
+# The web app's nginx forwards /api and /ws to the gateway, so one port-forward is enough: no ingress controller needed.
+# Development passwords below are for your PC only. Never use this overlay for a public deployment.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: smartrecruit
+resources:
+  - ../../base
+
+# no public host on a PC: reach the app with port-forward instead of the TLS ingress
+patches:
+  - patch: |-
+      $patch: delete
+      apiVersion: networking.k8s.io/v1
+      kind: Ingress
+      metadata:
+        name: smartrecruit
+  - patch: |-
+      apiVersion: v1
+      kind: ConfigMap
+      metadata:
+        name: smartrecruit-config
+      data:
+        CORS_ALLOWED_ORIGINS: http://localhost:8080,http://localhost:4200
+        INTERVIEW_ROOM_ALLOWED_ORIGINS: http://localhost:8080,http://localhost:4200
+        ADMIN_EMAIL: admin@smartrecruit.local
+  # one copy of each stateless app is plenty on a laptop
+  - target:
+      kind: Deployment
+      name: "api-gateway|frontend"
+    patch: |-
+      - op: replace
+        path: /spec/replicas
+        value: 1
+
+secretGenerator:
+  - name: smartrecruit-secrets
+    options:
+      disableNameSuffixHash: true
+    literals:
+      - identity-jwt-secret=local-dev-jwt-secret-change-me-0123456789abcdefghijklmnop
+      - postgres-password=smartrecruit-local
+      - admin-password=Admin@SmartRecruit2026
+      - minio-root-user=smartrecruit
+      - minio-root-password=smartrecruit-local-minio

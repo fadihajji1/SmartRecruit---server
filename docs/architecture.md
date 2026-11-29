@@ -1031,7 +1031,7 @@ The Compose `app` profile starts all seven services, the gateway and the fronten
 
 ### Production
 
-Apply the whole stack with `kubectl apply -k kubernetes/` after creating the `smartrecruit-secrets` Secret (see `kubernetes/README.md`). The manifests define a Deployment and a ClusterIP Service per service (all on port 8080), the gateway and frontend with two replicas each, PostgreSQL (one database per service), Kafka, MinIO, a shared ConfigMap and an Ingress that sends `/api` to the gateway and everything else to the frontend.
+The manifests live in `kubernetes/base` with two overlays: `kubernetes/overlays/local` runs everything on a cluster on your PC (development secrets included, reached with one port-forward), and `kubernetes/overlays/production` is for a cloud cluster, applied after creating the `smartrecruit-secrets` Secret (see `kubernetes/README.md`). The manifests define a Deployment and a ClusterIP Service per service (all on port 8080), the gateway and frontend with two replicas each, PostgreSQL (one database per service), Kafka, MinIO, a shared ConfigMap and an Ingress that sends `/api` to the gateway and everything else to the frontend.
 
 Build each image from the repository root with the shared `Dockerfile`, for example:
 

@@ -1,4 +1,4 @@
-# Deploy everything:   kubectl apply -k kubernetes/
+# Shared manifests. Deploy with an overlay: kubectl apply -k kubernetes/overlays/production (or overlays/local on your PC)
 # (create the smartrecruit-secrets Secret first; see secrets.example.yaml)
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
