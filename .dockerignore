@@ -18,5 +18,4 @@ infra/
 scripts/
 docs/
 deploy/
-kubernetes/
 .github/
