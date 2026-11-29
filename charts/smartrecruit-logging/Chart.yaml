@@ -3,4 +3,4 @@ name: smartrecruit-logging
 description: ELK logging for SmartRecruit - Filebeat (every node) -> Logstash -> Elasticsearch -> Kibana (Lab 7)
 type: application
 version: 1.0.0
-appVersion: "7.17.28"
+appVersion: "7.17.29"

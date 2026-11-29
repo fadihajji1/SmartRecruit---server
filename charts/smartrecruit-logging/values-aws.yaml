@@ -2,7 +2,7 @@
 global:
   tls:
     enabled: true
-    clusterIssuer: letsencrypt
+    clusterIssuer: letsencrypt-staging
 nodeSelector:
   smartrecruit.io/role: observability
 networkPolicies:

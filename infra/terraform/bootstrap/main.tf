@@ -34,19 +34,25 @@ locals {
   lock_table   = "smartrecruit-tf-locks"
 }
 
-resource "aws_s3_bucket" "state" {
-  bucket = local.state_bucket
+# The Learner Lab organization policy denies s3:GetBucketObjectLockConfiguration, which the aws_s3_bucket resource
+# always calls when it reads a bucket. The bucket is therefore created with the AWS CLI (idempotent, never deleted by
+# terraform destroy); its settings below are ordinary Terraform resources.
+resource "terraform_data" "state_bucket" {
+  input = local.state_bucket
+  provisioner "local-exec" {
+    command = "aws s3api head-bucket --bucket ${self.input} || aws s3api create-bucket --bucket ${self.input} --region us-east-1"
+  }
 }
 
 resource "aws_s3_bucket_versioning" "state" {
-  bucket = aws_s3_bucket.state.id
+  bucket = terraform_data.state_bucket.output
   versioning_configuration {
     status = "Enabled"
   }
 }
 
 resource "aws_s3_bucket_server_side_encryption_configuration" "state" {
-  bucket = aws_s3_bucket.state.id
+  bucket = terraform_data.state_bucket.output
   rule {
     apply_server_side_encryption_by_default {
       sse_algorithm = "AES256"
@@ -55,7 +61,7 @@ resource "aws_s3_bucket_server_side_encryption_configuration" "state" {
 }
 
 resource "aws_s3_bucket_public_access_block" "state" {
-  bucket                  = aws_s3_bucket.state.id
+  bucket                  = terraform_data.state_bucket.output
   block_public_acls       = true
   block_public_policy     = true
   ignore_public_acls      = true
@@ -74,7 +80,7 @@ resource "aws_dynamodb_table" "locks" {
 }
 
 output "state_bucket" {
-  value = aws_s3_bucket.state.bucket
+  value = terraform_data.state_bucket.output
 }
 
 output "lock_table" {

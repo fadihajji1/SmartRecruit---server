@@ -14,6 +14,14 @@ echo "${releases_bucket}" > $STATE/bucket
 echo "${registry}" > $STATE/registry
 echo "${ssm_prefix}" > $STATE/ssm-prefix
 
+# Terraform attaches the Elastic IP after the instance starts, which cuts open connections: wait for it before downloading
+for _ in $(seq 1 60); do
+  IMDS=$(curl -s -m 5 -X PUT http://169.254.169.254/latest/api/token -H 'X-aws-ec2-metadata-token-ttl-seconds: 300' || true)
+  CURRENT=$(curl -s -m 5 -H "X-aws-ec2-metadata-token: $IMDS" http://169.254.169.254/latest/meta-data/public-ipv4 || true)
+  [ "$CURRENT" = "${public_ip}" ] && break
+  sleep 5
+done
+
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -y
 apt-get install -y unzip curl jq openssl

@@ -160,4 +160,4 @@ backup:
   region: us-east-1
   s3Bucket: ""
   s3Prefix: backups/postgres
-  awsCliImage: amazon/aws-cli:latest   # OpenCode: replace latest with a pinned tag that exists on Docker Hub
+  awsCliImage: amazon/aws-cli:2.42.0

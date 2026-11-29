@@ -7,7 +7,7 @@ global:
     clusterIssuer: letsencrypt
 # Elastic Stack version: the four images must use the same version (Lab 7). OpenCode: use the latest 7.17.x
 # patch that exists (docker manifest inspect docker.elastic.co/elasticsearch/elasticsearch:<version>).
-version: "7.17.28"
+version: "7.17.29"
 nodeSelector: {}
 ingressClassName: traefik
 networkPolicies:

@@ -55,5 +55,10 @@ if (-not $Only -or ($Only -contains 'frontend')) {
   & docker build -t $image $front
   if ($LASTEXITCODE -ne 0) { throw 'build failed: frontend' }
   Publish $image
+  # deploy.sh uses "latest" for the web app when no frontend release exists yet (first backend release)
+  if ($Target -eq 'ecr') {
+    & docker tag $image "${prefix}smartrecruit/frontend:latest"
+    Publish "${prefix}smartrecruit/frontend:latest"
+  }
 }
 Write-Host "`nBACKEND_TAG=$backendTag  FRONTEND_TAG=$frontendTag" -ForegroundColor Green
