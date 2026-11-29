@@ -9,11 +9,10 @@ exec > >(tee /var/log/smartrecruit-bootstrap.log) 2>&1
 TOKEN=$(curl -sX PUT http://169.254.169.254/latest/api/token -H 'X-aws-ec2-metadata-token-ttl-seconds: 300')
 md() { curl -s -H "X-aws-ec2-metadata-token: $TOKEN" "http://169.254.169.254/latest/meta-data/$1"; }
 REGION=$(md placement/region)
-PUBLIC_IP=$(md public-ipv4)
-HOST="$(echo "$PUBLIC_IP" | tr . -).sslip.io"
 mkdir -p /opt/smartrecruit
 echo "$REGION" > /opt/smartrecruit/region
-echo "$HOST" > /opt/smartrecruit/host
+# OVERLAY can be set at the top of the user data: aws (default) or aws-lab (AWS Academy Learner Lab, smaller server)
+echo "${OVERLAY:-aws}" > /opt/smartrecruit/overlay
 
 apt-get update -y
 DEBIAN_FRONTEND=noninteractive apt-get install -y unzip curl jq openssl
@@ -47,7 +46,7 @@ spec:
             readTimeout: 0
 YAML
 
-curl -sfL https://get.k3s.io | INSTALL_K3S_EXEC="server --write-kubeconfig-mode 644 --tls-san $PUBLIC_IP --tls-san $HOST" sh -
+curl -sfL https://get.k3s.io | INSTALL_K3S_EXEC="server --write-kubeconfig-mode 644" sh -
 export KUBECONFIG=/etc/rancher/k3s/k3s.yaml
 until kubectl get nodes 2>/dev/null | grep -q ' Ready'; do sleep 5; done
 echo 'export KUBECONFIG=/etc/rancher/k3s/k3s.yaml' > /etc/profile.d/k3s.sh
@@ -117,4 +116,39 @@ if ! kubectl -n smartrecruit get secret smartrecruit-secrets >/dev/null 2>&1; th
   aws ssm put-parameter --region "$REGION" --name /smartrecruit/admin-password --type SecureString \
     --value "$ADMIN_PASSWORD" --overwrite
 fi
-echo "bootstrap complete: https://$HOST"
+# pull-based releases: every 2 minutes the server checks S3 for a new backend or web app tag and deploys it,
+# so pipelines and scripts only upload; nothing needs to reach into the server
+cat > /usr/local/bin/smartrecruit-sync <<'SH'
+#!/bin/bash
+set -euo pipefail
+exec 9>/run/smartrecruit-sync.lock; flock -n 9 || exit 0
+STATE=/opt/smartrecruit; REGION=$(cat $STATE/region)
+BUCKET="smartrecruit-deploy-$(aws sts get-caller-identity --query Account --output text)"
+touch $STATE/tags; source $STATE/tags
+want() { aws s3 cp "s3://$BUCKET/release/$1" - --region "$REGION" 2>/dev/null | tr -d '[:space:]' || true; }
+BACKEND=$(want backend); FRONTEND=$(want frontend)
+[ -n "$BACKEND$FRONTEND" ] || exit 0
+aws s3 cp "s3://$BUCKET/deploy.sh" $STATE/deploy.sh --region "$REGION" --quiet
+if [ -n "$BACKEND" ] && [ "$BACKEND" != "${BACKEND_TAG:-}" ]; then bash $STATE/deploy.sh backend "$BACKEND"; source $STATE/tags; fi
+if [ -n "$FRONTEND" ] && [ "$FRONTEND" != "${FRONTEND_TAG:-}" ] && [ -d $STATE/bundle/kubernetes ]; then bash $STATE/deploy.sh frontend "$FRONTEND"; fi
+SH
+chmod +x /usr/local/bin/smartrecruit-sync
+cat > /etc/systemd/system/smartrecruit-sync.service <<'U'
+[Unit]
+Description=Deploy new SmartRecruit releases from S3
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/smartrecruit-sync
+U
+cat > /etc/systemd/system/smartrecruit-sync.timer <<'U'
+[Unit]
+Description=Check for new SmartRecruit releases every 2 minutes
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=2min
+[Install]
+WantedBy=timers.target
+U
+systemctl daemon-reload && systemctl enable --now smartrecruit-sync.timer
+touch /opt/smartrecruit/bootstrap-done
+echo "bootstrap complete"

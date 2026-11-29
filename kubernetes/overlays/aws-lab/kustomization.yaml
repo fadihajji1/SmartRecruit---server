@@ -1,0 +1,15 @@
+# AWS Academy Learner Lab: same as overlays/aws on a smaller server (t3.large, 8 GB).
+# Smaller Java heaps and a lighter garbage collector so the eight services, PostgreSQL and Kafka fit.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: smartrecruit
+resources:
+  - ../aws
+patches:
+  - patch: |-
+      apiVersion: v1
+      kind: ConfigMap
+      metadata:
+        name: smartrecruit-config
+      data:
+        JAVA_TOOL_OPTIONS: -XX:MaxRAMPercentage=60 -XX:+UseSerialGC -XX:TieredStopAtLevel=1 -Xss512k
