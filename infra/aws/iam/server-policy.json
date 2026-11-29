@@ -1,0 +1,8 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {"Sid": "PullImages", "Effect": "Allow", "Action": ["ecr:GetAuthorizationToken", "ecr:BatchGetImage", "ecr:GetDownloadUrlForLayer", "ecr:BatchCheckLayerAvailability"], "Resource": "*"},
+    {"Sid": "ReadReleases", "Effect": "Allow", "Action": ["s3:GetObject"], "Resource": "arn:aws:s3:::smartrecruit-deploy-*/*"},
+    {"Sid": "StoreAdminPassword", "Effect": "Allow", "Action": ["ssm:PutParameter", "ssm:GetParameter"], "Resource": "arn:aws:ssm:*:*:parameter/smartrecruit/*"}
+  ]
+}

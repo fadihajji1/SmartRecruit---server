@@ -1,0 +1,28 @@
+# AWS: k3s on one EC2 server (see infra/aws). Traefik (built into k3s) is the ingress controller and
+# cert-manager issues the HTTPS certificate from Let's Encrypt.
+# The server's deploy script (infra/aws/deploy.sh) wraps this overlay with the ECR image names and tags,
+# the public host name and the allowed origins, so nothing account-specific is stored in Git.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: smartrecruit
+resources:
+  - ../../base
+patches:
+  - target:
+      kind: Ingress
+      name: smartrecruit
+    patch: |-
+      - op: replace
+        path: /spec/ingressClassName
+        value: traefik
+      - op: add
+        path: /metadata/annotations/cert-manager.io~1cluster-issuer
+        value: letsencrypt
+  # one copy of each stateless app on a single server
+  - target:
+      kind: Deployment
+      name: "api-gateway|frontend"
+    patch: |-
+      - op: replace
+        path: /spec/replicas
+        value: 1

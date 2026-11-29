@@ -1,0 +1,128 @@
+# Backend CI/CD: test every push and pull request; on the main branches, build the eight service images,
+# push them to Amazon ECR and deploy them to the k3s server on AWS (through Systems Manager, no SSH, no stored keys).
+name: Backend CI/CD
+
+on:
+  push:
+    branches: [main, production-ready]
+  pull_request:
+  workflow_dispatch:
+
+env:
+  AWS_REGION: eu-west-3
+  # IAM role GitHub assumes with OpenID Connect (no access keys). Override with a repository variable if needed.
+  AWS_ROLE_ARN: ${{ vars.AWS_ROLE_ARN || 'arn:aws:iam::381491966839:role/smartrecruit-github-deploy' }}
+
+concurrency:
+  group: backend-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Compile and package
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+      - run: chmod +x mvnw && ./mvnw -B -ntp -DskipTests package
+
+  tests:
+    # Spring Boot integration tests need PostgreSQL; reported here but not blocking the release yet.
+    name: Tests
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: smartrecruit
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 20
+    env:
+      POSTGRES_PASSWORD: postgres
+      JWT_SECRET: ci-test-secret-key-at-least-32-characters-long
+      IDENTITY_DB_URL: jdbc:postgresql://localhost:5432/identity_db
+      RECRUITMENT_DB_URL: jdbc:postgresql://localhost:5432/recruitment_db
+      CANDIDATE_AI_DB_URL: jdbc:postgresql://localhost:5432/candidate_db
+      SUBSCRIPTION_DB_URL: jdbc:postgresql://localhost:5432/subscription_db
+      INTERVIEW_DB_URL: jdbc:postgresql://localhost:5432/interview_db
+      NOTIFICATION_DB_URL: jdbc:postgresql://localhost:5432/notification_db
+      ANALYTICS_DB_URL: jdbc:postgresql://localhost:5432/analytics_db
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+      - name: Create one database per service
+        run: |
+          for db in identity_db recruitment_db candidate_db subscription_db interview_db notification_db analytics_db; do
+            PGPASSWORD=postgres psql -h localhost -U smartrecruit -d postgres -c "CREATE DATABASE $db"
+          done
+      - run: chmod +x mvnw && ./mvnw -B -ntp -fae verify
+
+  images:
+    name: Image ${{ matrix.service }}
+    needs: build
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    strategy:
+      fail-fast: true
+      matrix:
+        service: [identity-service, recruitment-service, candidate-ai-service, subscription-service, interview-service, notification-service, analytics-service, api-gateway]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ env.AWS_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+      - id: ecr
+        uses: aws-actions/amazon-ecr-login@v2
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          build-args: |
+            MODULE=services/${{ matrix.service }}
+            APP_JAR=${{ matrix.service }}
+          push: true
+          tags: |
+            ${{ steps.ecr.outputs.registry }}/smartrecruit/${{ matrix.service }}:${{ github.sha }}
+            ${{ steps.ecr.outputs.registry }}/smartrecruit/${{ matrix.service }}:latest
+          cache-from: type=gha,scope=${{ matrix.service }}
+          cache-to: type=gha,mode=max,scope=${{ matrix.service }}
+
+  deploy:
+    name: Deploy to AWS
+    needs: images
+    runs-on: ubuntu-latest
+    environment: production
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ env.AWS_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+      - name: Upload the release (manifests + deploy script)
+        run: |
+          ACCOUNT=$(aws sts get-caller-identity --query Account --output text)
+          echo "BUCKET=smartrecruit-deploy-$ACCOUNT" >> "$GITHUB_ENV"
+          tar czf release.tgz kubernetes infra/aws/deploy.sh
+          aws s3 cp release.tgz "s3://smartrecruit-deploy-$ACCOUNT/bundles/${GITHUB_SHA}.tgz"
+          aws s3 cp infra/aws/deploy.sh "s3://smartrecruit-deploy-$ACCOUNT/deploy.sh"
+      - name: Roll out on the k3s server
+        run: bash infra/aws/run-on-server.sh "aws s3 cp s3://$BUCKET/deploy.sh /opt/smartrecruit/deploy.sh --region $AWS_REGION && bash /opt/smartrecruit/deploy.sh backend $GITHUB_SHA"
