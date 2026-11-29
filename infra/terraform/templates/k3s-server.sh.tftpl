@@ -63,9 +63,8 @@ spec:
     service:
       spec:
         externalTrafficPolicy: Local
-    logs:
-      access:
-        enabled: true
+    accessLog:
+      enabled: true
     ports:
       web:
         transport:
