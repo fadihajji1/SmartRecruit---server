@@ -45,9 +45,9 @@ spec:
           resources:
             {{- toYaml .Values.logstash.resources | nindent 12 }}
           readinessProbe:
-            httpGet:
-              path: /
-              port: api
+            # the HTTP API of 7.17.29 answers 500 on every path; the Beats port is what Filebeat needs
+            tcpSocket:
+              port: beats
             initialDelaySeconds: 30
             periodSeconds: 10
           volumeMounts:

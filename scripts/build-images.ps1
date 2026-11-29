@@ -31,7 +31,8 @@ $frontendTag = Get-Tag $front
 $prefix = ''
 if ($Target -eq 'ecr') {
   $prefix = "$SR_REGISTRY/"
-  (& aws ecr get-login-password --region us-east-1) | & docker login --username AWS --password-stdin $SR_REGISTRY
+  # through cmd: the PowerShell 5.1 pipe alters the password
+  & cmd /c "aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin $SR_REGISTRY"
   if ($LASTEXITCODE -ne 0) { throw 'docker login to ECR failed' }
 }
 $env:DOCKER_BUILDKIT = '1'

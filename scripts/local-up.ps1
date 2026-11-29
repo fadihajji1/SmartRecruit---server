@@ -19,8 +19,8 @@ if (-not ((& kind get clusters) -contains 'smartrecruit')) {
 & kubectl config use-context kind-smartrecruit; Check 'kubectl context'
 
 & helm repo add traefik https://traefik.github.io/charts --force-update | Out-Null
-& helm upgrade --install traefik traefik/traefik --namespace traefik --create-namespace `
-  --set service.type=NodePort --set ports.web.nodePort=30080 --set ports.websecure.nodePort=30443 `
+& helm upgrade --install traefik traefik/traefik --version 43.0.0 --namespace traefik --create-namespace `
+  --set service.spec.type=NodePort --set ports.web.nodePort=30080 --set ports.websecure.nodePort=30443 `
   --set accessLog.enabled=true --wait --timeout 5m
 Check 'Traefik'
 

@@ -7,7 +7,7 @@ global:
     - name: ecr-pull
   tls:
     enabled: true
-    clusterIssuer: letsencrypt-staging
+    clusterIssuer: letsencrypt
   nodeSelectors:
     apps: {}
     data:
