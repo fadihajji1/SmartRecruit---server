@@ -1,0 +1,64 @@
+{{- /* Lab 2: one public entry. /api and /ws (interview rooms) go to the gateway, the rest to the web app. */ -}}
+{{- if .Values.ingress.enabled }}
+{{- $traefik := eq .Values.ingress.className "traefik" }}
+{{- $annotations := dict }}
+{{- if .Values.global.tls.enabled }}
+{{- $_ := set $annotations "cert-manager.io/cluster-issuer" .Values.global.tls.clusterIssuer }}
+{{- end }}
+{{- if $traefik }}
+{{- $middlewares := list }}
+{{- if and .Values.global.tls.enabled .Values.ingress.redirectHttps }}
+{{- $middlewares = append $middlewares (printf "%s-redirect-https@kubernetescrd" .Release.Namespace) }}
+{{- end }}
+{{- if .Values.ingress.securityHeaders }}
+{{- $middlewares = append $middlewares (printf "%s-security-headers@kubernetescrd" .Release.Namespace) }}
+{{- end }}
+{{- if $middlewares }}
+{{- $_ := set $annotations "traefik.ingress.kubernetes.io/router.middlewares" (join "," $middlewares) }}
+{{- end }}
+{{- end }}
+{{- $annotations = merge $annotations (.Values.ingress.annotations | default dict) }}
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: smartrecruit
+  labels:
+    {{- include "sr.labels" . | nindent 4 }}
+  {{- with $annotations }}
+  annotations:
+    {{- toYaml . | nindent 4 }}
+  {{- end }}
+spec:
+  ingressClassName: {{ .Values.ingress.className }}
+  {{- if .Values.global.tls.enabled }}
+  tls:
+    - hosts:
+        - {{ .Values.global.host | quote }}
+      secretName: smartrecruit-tls
+  {{- end }}
+  rules:
+    - host: {{ .Values.global.host | quote }}
+      http:
+        paths:
+          - path: /ws
+            pathType: Prefix
+            backend:
+              service:
+                name: api-gateway
+                port:
+                  name: http
+          - path: /api
+            pathType: Prefix
+            backend:
+              service:
+                name: api-gateway
+                port:
+                  name: http
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: frontend
+                port:
+                  name: http
+{{- end }}

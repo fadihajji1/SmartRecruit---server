@@ -1,0 +1,5 @@
+# Dummy values so CI can lint and render values-aws.yaml. Not a real password.
+global:
+  host: ci.example.com
+kibana:
+  htpasswd: "admin:$apr1$ci$ci-only-not-a-real-hash"

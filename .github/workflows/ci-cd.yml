@@ -1,5 +1,9 @@
-# Backend CI/CD: test every push and pull request; on the main branches, build the eight service images,
-# push them to Amazon ECR and publish the release in S3; the k3s server on AWS picks it up by itself.
+# Backend CI/CD
+#   every push and pull request : compile, tests (PostgreSQL), Helm lint + manifest validation, Terraform checks
+#   push to main/production-ready: 8 images to Amazon ECR (+ vulnerability scan), Helm chart to ECR (OCI),
+#                                   release published in S3; the k3s server deploys it (helm --atomic) and reports back.
+# AWS sign-in: Learner Lab keys in repository secrets (renew with scripts/update-github-secrets.ps1 each lab session),
+# or an OIDC role (repository variable AWS_ROLE_ARN) on an account that allows creating one.
 name: Backend CI/CD
 
 on:
@@ -8,14 +12,15 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 env:
-  # eu-west-3 for the personal account; set the repository variable AWS_REGION=us-east-1 for a Learner Lab
-  AWS_REGION: ${{ vars.AWS_REGION || 'eu-west-3' }}
-  # Learner Lab: GitHub cannot use OIDC there, so add AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and AWS_SESSION_TOKEN
-  # as repository secrets (renew them at each lab session). Without them the OIDC role below is used.
+  AWS_REGION: ${{ vars.AWS_REGION || 'us-east-1' }}
   USE_KEYS: ${{ secrets.AWS_ACCESS_KEY_ID != '' }}
-  # IAM role GitHub assumes with OpenID Connect (no access keys). Override with a repository variable if needed.
-  AWS_ROLE_ARN: ${{ vars.AWS_ROLE_ARN || 'arn:aws:iam::381491966839:role/smartrecruit-github-deploy' }}
+  AWS_ROLE_ARN: ${{ vars.AWS_ROLE_ARN }}
+  HELM_VERSION: v3.16.4
+  TERRAFORM_VERSION: 1.9.8
 
 concurrency:
   group: backend-${{ github.ref }}
@@ -35,13 +40,13 @@ jobs:
       - run: chmod +x mvnw && ./mvnw -B -ntp -DskipTests package
 
   tests:
-    # Spring Boot integration tests need PostgreSQL; reported here but not blocking the release yet.
+    # Spring Boot integration tests need PostgreSQL. Reported, not blocking yet (make blocking once they are green).
     name: Tests
     runs-on: ubuntu-latest
     continue-on-error: true
     services:
       postgres:
-        image: postgres:16
+        image: postgres:17-alpine
         env:
           POSTGRES_USER: smartrecruit
           POSTGRES_PASSWORD: postgres
@@ -73,33 +78,76 @@ jobs:
           done
       - run: chmod +x mvnw && ./mvnw -B -ntp -fae verify
 
+  chart:
+    name: Helm lint and manifest validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/setup-helm@v4
+        with:
+          version: ${{ env.HELM_VERSION }}
+      - name: Lint
+        run: |
+          helm lint charts/smartrecruit -f charts/smartrecruit/values-local.yaml
+          helm lint charts/smartrecruit -f charts/smartrecruit/values-aws.yaml -f charts/smartrecruit/ci/values-aws-ci.yaml
+          helm lint charts/smartrecruit-logging -f charts/smartrecruit-logging/values-aws.yaml -f charts/smartrecruit-logging/ci/values-aws-ci.yaml
+      - name: Render and validate against the Kubernetes schemas
+        run: |
+          curl -sSL https://github.com/yannh/kubeconform/releases/download/v0.6.7/kubeconform-linux-amd64.tar.gz | tar xz kubeconform
+          mkdir -p rendered
+          helm template smartrecruit charts/smartrecruit -n smartrecruit -f charts/smartrecruit/values-local.yaml > rendered/app-local.yaml
+          helm template smartrecruit charts/smartrecruit -n smartrecruit -f charts/smartrecruit/values-aws.yaml -f charts/smartrecruit/ci/values-aws-ci.yaml > rendered/app-aws.yaml
+          helm template smartrecruit-logging charts/smartrecruit-logging -n logging -f charts/smartrecruit-logging/values-aws.yaml -f charts/smartrecruit-logging/ci/values-aws-ci.yaml > rendered/logging-aws.yaml
+          ./kubeconform -strict -summary -ignore-missing-schemas -kubernetes-version 1.31.0 \
+            -schema-location default \
+            -schema-location 'https://raw.githubusercontent.com/datreeio/CRDs-catalog/main/{{.Group}}/{{.ResourceKind}}_{{.ResourceAPIVersion}}.json' \
+            rendered/*.yaml
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rendered-manifests
+          path: rendered/
+
+  terraform:
+    name: Terraform format and validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: ${{ env.TERRAFORM_VERSION }}
+      - run: terraform fmt -check -recursive infra/terraform
+      - name: Validate every stack
+        run: |
+          for dir in infra/terraform/bootstrap infra/terraform/envs/lab infra/terraform/envs/lab-k8s infra/terraform/envs/local-k8s; do
+            echo "== $dir"
+            terraform -chdir=$dir init -backend=false -input=false
+            terraform -chdir=$dir validate
+          done
+
   images:
     name: Image ${{ matrix.service }}
-    needs: build
+    needs: [build, chart]
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
-    permissions:
-      id-token: write
-      contents: read
     strategy:
       fail-fast: true
       matrix:
         service: [identity-service, recruitment-service, candidate-ai-service, subscription-service, interview-service, notification-service, analytics-service, api-gateway]
     steps:
       - uses: actions/checkout@v4
-      - name: AWS sign-in (OIDC role)
-        if: env.USE_KEYS != 'true'
-        uses: aws-actions/configure-aws-credentials@v4
-        with:
-          role-to-assume: ${{ env.AWS_ROLE_ARN }}
-          aws-region: ${{ env.AWS_REGION }}
-      - name: AWS sign-in (Learner Lab keys from repository secrets)
+      - name: AWS sign-in (Learner Lab keys)
         if: env.USE_KEYS == 'true'
         uses: aws-actions/configure-aws-credentials@v4
         with:
           aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
           aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
           aws-session-token: ${{ secrets.AWS_SESSION_TOKEN }}
+          aws-region: ${{ env.AWS_REGION }}
+      - name: AWS sign-in (OIDC role)
+        if: env.USE_KEYS != 'true'
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ env.AWS_ROLE_ARN }}
           aws-region: ${{ env.AWS_REGION }}
       - id: ecr
         uses: aws-actions/amazon-ecr-login@v2
@@ -111,29 +159,26 @@ jobs:
             MODULE=services/${{ matrix.service }}
             APP_JAR=${{ matrix.service }}
           push: true
-          tags: |
-            ${{ steps.ecr.outputs.registry }}/smartrecruit/${{ matrix.service }}:${{ github.sha }}
-            ${{ steps.ecr.outputs.registry }}/smartrecruit/${{ matrix.service }}:latest
+          tags: ${{ steps.ecr.outputs.registry }}/smartrecruit/${{ matrix.service }}:${{ github.sha }}
           cache-from: type=gha,scope=${{ matrix.service }}
           cache-to: type=gha,mode=max,scope=${{ matrix.service }}
+      - name: Vulnerability scan (report)
+        # OpenCode: pin this action to its latest release (or commit SHA) when you add the workflow
+        uses: aquasecurity/trivy-action@0.28.0
+        with:
+          image-ref: ${{ steps.ecr.outputs.registry }}/smartrecruit/${{ matrix.service }}:${{ github.sha }}
+          severity: CRITICAL,HIGH
+          ignore-unfixed: true
+          exit-code: "0"
 
-  deploy:
+  release:
     name: Release to AWS
-    needs: images
+    needs: [images, terraform]
     runs-on: ubuntu-latest
     environment: production
-    permissions:
-      id-token: write
-      contents: read
     steps:
       - uses: actions/checkout@v4
-      - name: AWS sign-in (OIDC role)
-        if: env.USE_KEYS != 'true'
-        uses: aws-actions/configure-aws-credentials@v4
-        with:
-          role-to-assume: ${{ env.AWS_ROLE_ARN }}
-          aws-region: ${{ env.AWS_REGION }}
-      - name: AWS sign-in (Learner Lab keys from repository secrets)
+      - name: AWS sign-in (Learner Lab keys)
         if: env.USE_KEYS == 'true'
         uses: aws-actions/configure-aws-credentials@v4
         with:
@@ -141,11 +186,28 @@ jobs:
           aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
           aws-session-token: ${{ secrets.AWS_SESSION_TOKEN }}
           aws-region: ${{ env.AWS_REGION }}
-      - name: Publish the release (the server deploys it within 2 minutes)
+      - name: AWS sign-in (OIDC role)
+        if: env.USE_KEYS != 'true'
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ env.AWS_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+      - uses: azure/setup-helm@v4
+        with:
+          version: ${{ env.HELM_VERSION }}
+      - name: Push the Helm chart to ECR (OCI artifact)
+        run: |
+          REGISTRY="$(aws sts get-caller-identity --query Account --output text).dkr.ecr.${AWS_REGION}.amazonaws.com"
+          VERSION="1.0.0-${GITHUB_SHA::12}"
+          helm package charts/smartrecruit --version "$VERSION" --app-version "$GITHUB_SHA"
+          aws ecr get-login-password | helm registry login --username AWS --password-stdin "$REGISTRY"
+          helm push "smartrecruit-$VERSION.tgz" "oci://$REGISTRY/charts"
+      - name: Publish the release
         run: |
           BUCKET="smartrecruit-deploy-$(aws sts get-caller-identity --query Account --output text)"
-          tar czf release.tgz kubernetes infra/aws/deploy.sh
-          aws s3 cp release.tgz "s3://$BUCKET/bundles/${GITHUB_SHA}.tgz"
-          aws s3 cp infra/aws/deploy.sh "s3://$BUCKET/deploy.sh"
-          echo "$GITHUB_SHA" | aws s3 cp - "s3://$BUCKET/release/backend"
-          echo "Release $GITHUB_SHA published. Follow it on the server: journalctl -u smartrecruit-sync -f"
+          tar czf release.tgz charts infra/aws/server/deploy.sh
+          aws s3 cp release.tgz "s3://$BUCKET/bundles/$GITHUB_SHA.tgz"
+          aws s3 cp infra/aws/server/deploy.sh "s3://$BUCKET/deploy.sh"
+          printf '%s@%s' "$GITHUB_SHA" "$GITHUB_RUN_ID" | aws s3 cp - "s3://$BUCKET/release/backend"
+      - name: Wait for the server to deploy it
+        run: bash infra/aws/wait-release.sh backend "$GITHUB_SHA" "$GITHUB_RUN_ID"

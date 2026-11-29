@@ -1,0 +1,31 @@
+# kind cluster "smartrecruit" on Windows (scripts/local-up.ps1). Open the app at
+#   http://smartrecruit.127.0.0.1.sslip.io:30080  (Ingress through Traefik, Lab 2)
+#   http://localhost:30081                         (frontend NodePort Service, Lab 1)
+global:
+  imageTag: local
+  host: smartrecruit.127.0.0.1.sslip.io
+  publicPort: 30080
+  tls:
+    enabled: false
+config:
+  extraOrigins:
+    - http://localhost:30081
+    - http://localhost:4200
+# development secrets: this cluster only lives on your PC
+secrets:
+  jwtSecret: local-dev-jwt-secret-change-me-0123456789abcdefghijklmnop
+  postgresPassword: smartrecruit-local
+  adminPassword: Admin@SmartRecruit2026
+  minioRootUser: smartrecruit
+  minioRootPassword: smartrecruit-local-minio
+frontend:
+  image:
+    tag: local
+  service:
+    type: NodePort
+    nodePort: 30081
+ingress:
+  className: traefik
+  redirectHttps: false
+networkPolicies:
+  enabled: false

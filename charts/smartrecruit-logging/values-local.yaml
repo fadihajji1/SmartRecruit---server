@@ -1,0 +1,15 @@
+# kind on Windows (optional, needs about 3 GB more): Kibana at http://kibana.smartrecruit.127.0.0.1.sslip.io:30080
+global:
+  host: smartrecruit.127.0.0.1.sslip.io
+  publicPort: 30080
+elasticsearch:
+  heap: 512m
+  storage: 5Gi
+  resources:
+    requests: {cpu: 100m, memory: 1Gi}
+    limits: {memory: 1Gi}
+logstash:
+  heap: 256m
+  resources:
+    requests: {cpu: 100m, memory: 512Mi}
+    limits: {memory: 768Mi}

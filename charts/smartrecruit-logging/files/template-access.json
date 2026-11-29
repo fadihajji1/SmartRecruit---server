@@ -1,0 +1,55 @@
+{
+  "index_patterns": [
+    "smartrecruit-access-*"
+  ],
+  "priority": 200,
+  "template": {
+    "settings": {
+      "number_of_shards": 1,
+      "number_of_replicas": 0,
+      "index.lifecycle.name": "smartrecruit-logs"
+    },
+    "mappings": {
+      "dynamic_templates": [
+        {
+          "strings": {
+            "match_mapping_type": "string",
+            "mapping": {
+              "type": "keyword",
+              "ignore_above": 1024
+            }
+          }
+        }
+      ],
+      "properties": {
+        "@timestamp": {
+          "type": "date"
+        },
+        "message": {
+          "type": "text"
+        },
+        "clientip": {
+          "type": "keyword"
+        },
+        "verb": {
+          "type": "keyword"
+        },
+        "request": {
+          "type": "keyword"
+        },
+        "response": {
+          "type": "integer"
+        },
+        "bytes": {
+          "type": "long"
+        },
+        "agent": {
+          "type": "text"
+        },
+        "referrer": {
+          "type": "keyword"
+        }
+      }
+    }
+  }
+}

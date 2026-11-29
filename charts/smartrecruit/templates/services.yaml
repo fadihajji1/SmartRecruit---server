@@ -1,0 +1,129 @@
+{{- /* One Deployment + one ClusterIP Service per Spring Boot service (Lab 1). Settings: values.yaml > services. */ -}}
+{{- range $name, $svc := .Values.services }}
+{{- if (dig "enabled" true $svc) }}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ $name }}
+  labels:
+    app: {{ $name }}
+    {{- include "sr.labels" $ | nindent 4 }}
+spec:
+  {{- if not (dig $name "enabled" false $.Values.autoscaling) }}
+  replicas: {{ $svc.replicas | default 1 }}
+  {{- end }}
+  revisionHistoryLimit: 5
+  strategy:
+    type: {{ $svc.strategy | default "RollingUpdate" }}
+  selector:
+    matchLabels:
+      app: {{ $name }}
+  template:
+    metadata:
+      labels:
+        app: {{ $name }}
+        app.kubernetes.io/name: {{ $name }}
+        app.kubernetes.io/part-of: smartrecruit
+      annotations:
+        # restart the pods when settings or secrets change
+        checksum/config: {{ include (print $.Template.BasePath "/configmap.yaml") $ | sha256sum }}
+        checksum/secret: {{ include (print $.Template.BasePath "/secret.yaml") $ | sha256sum }}
+    spec:
+      {{- include "sr.pullSecrets" $ | nindent 6 }}
+      {{- include "sr.nodeSelector" (list $ "apps") | nindent 6 }}
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: {{ $name }}
+          image: {{ include "sr.image" (list $ (printf "smartrecruit/%s" $name) ($svc.imageTag | default $.Values.global.imageTag)) }}
+          imagePullPolicy: {{ $.Values.global.imagePullPolicy }}
+          {{- include "sr.containerSecurity" $ | nindent 10 }}
+          ports:
+            - name: http
+              containerPort: 8080
+          envFrom:
+            - configMapRef:
+                name: smartrecruit-config
+          env:
+            - name: {{ $svc.portEnv | default "SERVER_PORT" }}
+              value: "8080"
+            - name: JWT_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: {{ $.Values.secrets.name }}
+                  key: identity-jwt-secret
+            {{- if $svc.db }}
+            - name: {{ $svc.dbEnvPrefix }}_DB_URL
+              value: {{ printf "jdbc:postgresql://%s:5432/%s" $.Values.postgres.host $svc.db | quote }}
+            - name: {{ $svc.dbEnvPrefix }}_DB_USERNAME
+              value: {{ $.Values.postgres.user | quote }}
+            - name: POSTGRES_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: {{ $.Values.secrets.name }}
+                  key: postgres-password
+            {{- end }}
+            {{- if $svc.adminPassword }}
+            - name: ADMIN_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: {{ $.Values.secrets.name }}
+                  key: admin-password
+            {{- end }}
+            {{- if $svc.minio }}
+            - name: MINIO_ROOT_USER
+              valueFrom:
+                secretKeyRef:
+                  name: {{ $.Values.secrets.name }}
+                  key: minio-root-user
+            - name: MINIO_ROOT_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: {{ $.Values.secrets.name }}
+                  key: minio-root-password
+            {{- end }}
+            {{- range $key, $value := $svc.env }}
+            - name: {{ $key }}
+              value: {{ $value | quote }}
+            {{- end }}
+          resources:
+            {{- toYaml ($svc.resources | default $.Values.defaults.resources) | nindent 12 }}
+          startupProbe:
+            tcpSocket:
+              port: http
+            periodSeconds: 5
+            failureThreshold: {{ $.Values.defaults.startupFailureThreshold }}
+          readinessProbe:
+            httpGet:
+              path: /actuator/health
+              port: http
+            periodSeconds: 10
+            failureThreshold: 3
+          livenessProbe:
+            tcpSocket:
+              port: http
+            periodSeconds: 20
+            failureThreshold: 3
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ $name }}
+  labels:
+    app: {{ $name }}
+    {{- include "sr.labels" $ | nindent 4 }}
+spec:
+  type: ClusterIP
+  selector:
+    app: {{ $name }}
+  ports:
+    - name: http
+      port: 8080
+      targetPort: http
+{{- end }}
+{{- end }}

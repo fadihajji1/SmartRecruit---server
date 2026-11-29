@@ -1,0 +1,27 @@
+{{- /* Scale stateless pods on CPU (metrics-server). Never enable for interview-service (rooms in memory),
+       identity-service or recruitment-service (schedulers). */ -}}
+{{- range $name, $hpa := .Values.autoscaling }}
+{{- if $hpa.enabled }}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: {{ $name }}
+  labels:
+    {{- include "sr.labels" $ | nindent 4 }}
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: {{ $name }}
+  minReplicas: {{ $hpa.minReplicas | default 1 }}
+  maxReplicas: {{ $hpa.maxReplicas | default 2 }}
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: {{ $hpa.cpu | default 75 }}
+{{- end }}
+{{- end }}

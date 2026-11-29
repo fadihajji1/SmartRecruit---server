@@ -1,0 +1,67 @@
+{{- /* Nightly backup: pg_dump of every database (custom format) uploaded to S3.
+       Lab 4 method 3: the password is read from the Secret mounted as files, inside the command arguments. */ -}}
+{{- if .Values.backup.enabled }}
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: postgres-backup
+  labels:
+    {{- include "sr.labels" . | nindent 4 }}
+spec:
+  schedule: {{ .Values.backup.schedule | quote }}
+  concurrencyPolicy: Forbid
+  successfulJobsHistoryLimit: 3
+  failedJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      backoffLimit: 2
+      activeDeadlineSeconds: 1800
+      template:
+        metadata:
+          labels:
+            app: postgres-backup
+            app.kubernetes.io/part-of: smartrecruit
+        spec:
+          restartPolicy: OnFailure
+          {{- include "sr.nodeSelector" (list . "data") | nindent 10 }}
+          volumes:
+            - name: dump
+              emptyDir: {}
+            - name: db-secret
+              secret:
+                secretName: {{ .Values.secrets.name }}
+                items:
+                  - key: postgres-password
+                    path: postgres-password
+          initContainers:
+            - name: dump
+              image: {{ .Values.postgres.image }}
+              command: ["sh", "-c"]
+              args:
+                - |
+                  set -e
+                  export PGPASSWORD="$(cat /secret/postgres-password)"
+                  for db in identity_db {{ join " " .Values.postgres.databases }}; do
+                    pg_dump -h {{ .Values.postgres.host }} -U {{ .Values.postgres.user }} -Fc -f "/dump/$db.dump" "$db"
+                  done
+                  ls -l /dump
+              volumeMounts:
+                - name: dump
+                  mountPath: /dump
+                - name: db-secret
+                  mountPath: /secret
+                  readOnly: true
+          containers:
+            - name: upload
+              image: {{ .Values.backup.awsCliImage }}
+              command: ["sh", "-c"]
+              args:
+                - |
+                  set -e
+                  STAMP=$(date -u +%Y-%m-%dT%H%M)
+                  aws s3 cp /dump "s3://{{ required "backup.s3Bucket is required" .Values.backup.s3Bucket }}/{{ .Values.backup.s3Prefix }}/$STAMP/" --recursive --region {{ .Values.backup.region }}
+                  echo "uploaded to s3://{{ .Values.backup.s3Bucket }}/{{ .Values.backup.s3Prefix }}/$STAMP/"
+              volumeMounts:
+                - name: dump
+                  mountPath: /dump
+{{- end }}

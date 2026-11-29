@@ -1,0 +1,28 @@
+#!/bin/bash
+# k3s agent (observability node) for SmartRecruit. Rendered by Terraform, run once by cloud-init.
+set -euxo pipefail
+exec > >(tee -a /var/log/smartrecruit-bootstrap.log) 2>&1
+
+export DEBIAN_FRONTEND=noninteractive
+apt-get update -y
+apt-get install -y curl
+
+# Elasticsearch needs a larger mmap count; 2 GB swap as a safety net
+cat > /etc/sysctl.d/90-smartrecruit.conf <<'SYSCTL'
+vm.swappiness=10
+vm.max_map_count=262144
+SYSCTL
+sysctl --system
+if [ ! -f /swapfile ]; then
+  fallocate -l 2G /swapfile
+  chmod 600 /swapfile
+  mkswap /swapfile
+  swapon /swapfile
+  echo '/swapfile none swap sw 0 0' >> /etc/fstab
+fi
+
+# wait for the server's API, then join the cluster
+until curl -sk https://${server_private_ip}:6443/cacerts >/dev/null; do sleep 10; done
+curl -sfL https://get.k3s.io | INSTALL_K3S_VERSION="${k3s_version}" K3S_URL="https://${server_private_ip}:6443" K3S_TOKEN="${k3s_token}" sh -s - agent \
+  --node-label smartrecruit.io/role=observability
+echo "agent joined"

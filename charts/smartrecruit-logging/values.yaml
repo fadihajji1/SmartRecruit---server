@@ -1,0 +1,39 @@
+global:
+  # Kibana is served at kibana.<host>
+  host: smartrecruit.local
+  publicPort: ""
+  tls:
+    enabled: false
+    clusterIssuer: letsencrypt
+# Elastic Stack version: the four images must use the same version (Lab 7). OpenCode: use the latest 7.17.x
+# patch that exists (docker manifest inspect docker.elastic.co/elasticsearch/elasticsearch:<version>).
+version: "7.17.28"
+nodeSelector: {}
+ingressClassName: traefik
+networkPolicies:
+  enabled: false
+  ingressNamespace: kube-system
+# days of logs kept in Elasticsearch (ILM delete phase)
+retentionDays: 7
+elasticsearch:
+  heap: 1g
+  storage: 20Gi
+  resources:
+    requests: {cpu: 250m, memory: 2Gi}
+    limits: {memory: 2Gi}
+logstash:
+  heap: 512m
+  resources:
+    requests: {cpu: 200m, memory: 1Gi}
+    limits: {memory: 1Gi}
+kibana:
+  # one htpasswd line "user:hash" protecting Kibana (generated from SSM on AWS). Empty = no password (local only).
+  htpasswd: ""
+  resources:
+    requests: {cpu: 100m, memory: 768Mi}
+    limits: {memory: 1Gi}
+filebeat:
+  resources:
+    requests: {cpu: 50m, memory: 100Mi}
+    limits: {memory: 200Mi}
+setupImage: curlimages/curl:8.11.1

@@ -1,0 +1,28 @@
+# k3s on AWS (infra/terraform/envs/lab). infra/aws/server/deploy.sh adds, at deploy time:
+#   global.host, global.imageRegistry, global.imageTag, frontend.image.tag, backup.s3Bucket, backup.region
+#   and the secrets (from AWS SSM Parameter Store) - nothing account-specific is stored in Git.
+global:
+  imagePullPolicy: IfNotPresent
+  imagePullSecrets:
+    - name: ecr-pull
+  tls:
+    enabled: true
+    clusterIssuer: letsencrypt
+  nodeSelectors:
+    apps: {}
+    data:
+      smartrecruit.io/role: apps
+  # 8 GB nodes: smaller heaps, serial GC and C1-only JIT keep 8 JVMs + PostgreSQL + Kafka within memory
+  javaToolOptions: "-XX:MaxRAMPercentage=60 -XX:+UseSerialGC -XX:TieredStopAtLevel=1 -Xss512k"
+ingress:
+  className: traefik
+  redirectHttps: true
+  securityHeaders: true
+networkPolicies:
+  enabled: true
+  ingressNamespace: kube-system
+autoscaling:
+  api-gateway: {enabled: true, minReplicas: 1, maxReplicas: 2, cpu: 75}
+  frontend: {enabled: true, minReplicas: 1, maxReplicas: 3, cpu: 75}
+backup:
+  enabled: true

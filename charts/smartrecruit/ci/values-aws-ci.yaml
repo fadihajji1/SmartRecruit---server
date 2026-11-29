@@ -1,0 +1,13 @@
+# Dummy values so CI can lint and render values-aws.yaml. Not real secrets.
+global:
+  host: ci.example.com
+  imageRegistry: 123456789012.dkr.ecr.us-east-1.amazonaws.com
+  imageTag: ci
+secrets:
+  jwtSecret: ci-only-jwt-secret-0123456789abcdefghijklmnopqrstuvwxyz
+  postgresPassword: ci-only
+  adminPassword: Ci-only-Admin-1
+  minioRootUser: smartrecruit
+  minioRootPassword: ci-only-minio
+backup:
+  s3Bucket: smartrecruit-deploy-123456789012

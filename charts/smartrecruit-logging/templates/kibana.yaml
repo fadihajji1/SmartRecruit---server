@@ -1,0 +1,140 @@
+{{- /* Kibana behind the ingress at kibana.<host>, protected by HTTP basic auth (Traefik middleware). */ -}}
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: kibana
+  labels:
+    app: kibana
+    {{- include "log.labels" . | nindent 4 }}
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: kibana
+  template:
+    metadata:
+      labels:
+        app: kibana
+    spec:
+      {{- include "log.nodeSelector" . | nindent 6 }}
+      containers:
+        - name: kibana
+          image: docker.elastic.co/kibana/kibana:{{ .Values.version }}
+          env:
+            - name: ELASTICSEARCH_HOSTS
+              value: http://elasticsearch:9200
+            - name: SERVER_PUBLICBASEURL
+              value: {{ include "log.kibanaUrl" . | quote }}
+            - name: TELEMETRY_ENABLED
+              value: "false"
+            - name: NODE_OPTIONS
+              value: "--max-old-space-size=700"
+          ports:
+            - name: http
+              containerPort: 5601
+          resources:
+            {{- toYaml .Values.kibana.resources | nindent 12 }}
+          readinessProbe:
+            httpGet:
+              path: /api/status
+              port: http
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            failureThreshold: 30
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: kibana
+  labels:
+    app: kibana
+    {{- include "log.labels" . | nindent 4 }}
+spec:
+  selector:
+    app: kibana
+  ports:
+    - name: http
+      port: 5601
+      targetPort: http
+---
+{{- $traefik := eq .Values.ingressClassName "traefik" }}
+{{- $annotations := dict }}
+{{- if .Values.global.tls.enabled }}
+{{- $_ := set $annotations "cert-manager.io/cluster-issuer" .Values.global.tls.clusterIssuer }}
+{{- end }}
+{{- if $traefik }}
+{{- $middlewares := list }}
+{{- if .Values.global.tls.enabled }}
+{{- $middlewares = append $middlewares (printf "%s-redirect-https@kubernetescrd" .Release.Namespace) }}
+{{- end }}
+{{- if .Values.kibana.htpasswd }}
+{{- $middlewares = append $middlewares (printf "%s-kibana-auth@kubernetescrd" .Release.Namespace) }}
+{{- end }}
+{{- if $middlewares }}
+{{- $_ := set $annotations "traefik.ingress.kubernetes.io/router.middlewares" (join "," $middlewares) }}
+{{- end }}
+{{- end }}
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: kibana
+  labels:
+    {{- include "log.labels" . | nindent 4 }}
+  {{- with $annotations }}
+  annotations:
+    {{- toYaml . | nindent 4 }}
+  {{- end }}
+spec:
+  ingressClassName: {{ .Values.ingressClassName }}
+  {{- if .Values.global.tls.enabled }}
+  tls:
+    - hosts:
+        - {{ include "log.kibanaHost" . | quote }}
+      secretName: kibana-tls
+  {{- end }}
+  rules:
+    - host: {{ include "log.kibanaHost" . | quote }}
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: kibana
+                port:
+                  name: http
+{{- if $traefik }}
+---
+apiVersion: traefik.io/v1alpha1
+kind: Middleware
+metadata:
+  name: redirect-https
+  labels:
+    {{- include "log.labels" . | nindent 4 }}
+spec:
+  redirectScheme:
+    scheme: https
+    permanent: true
+{{- if .Values.kibana.htpasswd }}
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: kibana-basic-auth
+  labels:
+    {{- include "log.labels" . | nindent 4 }}
+type: Opaque
+stringData:
+  users: {{ .Values.kibana.htpasswd | quote }}
+---
+apiVersion: traefik.io/v1alpha1
+kind: Middleware
+metadata:
+  name: kibana-auth
+  labels:
+    {{- include "log.labels" . | nindent 4 }}
+spec:
+  basicAuth:
+    secret: kibana-basic-auth
+{{- end }}
+{{- end }}

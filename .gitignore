@@ -28,3 +28,20 @@ build/
 .gradle/
 dist/
 logs/
+# --- added for the DevOps setup ---
+# Terraform working data and state (state lives in S3; bootstrap and local-k8s keep a local state that is never committed)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+terraform.tfvars
+*.auto.tfvars.json
+# Helm build output
+charts/*/charts/*.tgz
+*.tgz
+rendered/
+# secrets and keys must never be committed
+*.pem
+aws-key*.txt
+secrets*.json

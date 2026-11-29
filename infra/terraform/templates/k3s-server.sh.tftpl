@@ -1,0 +1,182 @@
+#!/bin/bash
+# k3s server for SmartRecruit. Rendered by Terraform (infra/terraform/envs/lab/main.tf) and run once by cloud-init.
+# Terraform fills in the template variables; every other dollar sign below is plain bash.
+# Log: /var/log/smartrecruit-bootstrap.log   Done marker: /opt/smartrecruit/bootstrap-done
+set -euxo pipefail
+exec > >(tee -a /var/log/smartrecruit-bootstrap.log) 2>&1
+
+STATE=/opt/smartrecruit
+mkdir -p $STATE
+echo "${region}" > $STATE/region
+echo "${environment}" > $STATE/env
+echo "${host}" > $STATE/host
+echo "${releases_bucket}" > $STATE/bucket
+echo "${registry}" > $STATE/registry
+echo "${ssm_prefix}" > $STATE/ssm-prefix
+
+export DEBIAN_FRONTEND=noninteractive
+apt-get update -y
+apt-get install -y unzip curl jq openssl
+curl -sSL https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip -o /tmp/awscli.zip
+unzip -q -o /tmp/awscli.zip -d /tmp
+/tmp/aws/install --update
+
+# 4 GB swap (eight JVMs start together after a reboot) and the Elasticsearch mmap limit, in case it lands here
+if [ ! -f /swapfile ]; then
+  fallocate -l 4G /swapfile
+  chmod 600 /swapfile
+  mkswap /swapfile
+  swapon /swapfile
+  echo '/swapfile none swap sw 0 0' >> /etc/fstab
+fi
+cat > /etc/sysctl.d/90-smartrecruit.conf <<'SYSCTL'
+vm.swappiness=10
+vm.max_map_count=262144
+SYSCTL
+sysctl --system
+
+# Helm, used by deploy.sh
+curl -sSL https://get.helm.sh/helm-${helm_version}-linux-amd64.tar.gz -o /tmp/helm.tgz
+tar xzf /tmp/helm.tgz -C /tmp
+install -m 0755 /tmp/linux-amd64/helm /usr/local/bin/helm
+
+# Traefik (bundled with k3s): on this node, real client IPs, access logs for ELK, no read timeout (WebSockets, uploads)
+mkdir -p /var/lib/rancher/k3s/server/manifests
+cat > /var/lib/rancher/k3s/server/manifests/traefik-config.yaml <<'YAML'
+apiVersion: helm.cattle.io/v1
+kind: HelmChartConfig
+metadata:
+  name: traefik
+  namespace: kube-system
+spec:
+  valuesContent: |-
+    nodeSelector:
+      smartrecruit.io/role: apps
+    service:
+      spec:
+        externalTrafficPolicy: Local
+    logs:
+      access:
+        enabled: true
+    ports:
+      web:
+        transport:
+          respondingTimeouts:
+            readTimeout: 0
+      websecure:
+        transport:
+          respondingTimeouts:
+            readTimeout: 0
+YAML
+
+# cert-manager, installed by the k3s Helm controller
+cat > /var/lib/rancher/k3s/server/manifests/cert-manager.yaml <<'YAML'
+apiVersion: helm.cattle.io/v1
+kind: HelmChart
+metadata:
+  name: cert-manager
+  namespace: kube-system
+spec:
+  repo: https://charts.jetstack.io
+  chart: cert-manager
+  version: ${cert_manager_version}
+  targetNamespace: cert-manager
+  createNamespace: true
+  valuesContent: |-
+    crds:
+      enabled: true
+YAML
+
+# k3s server: Kubernetes secrets encrypted at rest; only this node runs the service load balancer (ports 80/443)
+curl -sfL https://get.k3s.io | INSTALL_K3S_VERSION="${k3s_version}" K3S_TOKEN="${k3s_token}" sh -s - server \
+  --write-kubeconfig-mode 600 \
+  --tls-san ${public_ip} \
+  --tls-san ${host} \
+  --secrets-encryption \
+  --node-label smartrecruit.io/role=apps \
+  --node-label svccontroller.k3s.cattle.io/enablelb=true
+export KUBECONFIG=/etc/rancher/k3s/k3s.yaml
+echo 'export KUBECONFIG=/etc/rancher/k3s/k3s.yaml' > /etc/profile.d/k3s.sh
+until kubectl get nodes 2>/dev/null | grep -q ' Ready'; do sleep 5; done
+
+# Let's Encrypt issuers (staging for tests, production for the real certificate)
+until kubectl -n cert-manager get deploy cert-manager-webhook >/dev/null 2>&1; do sleep 10; done
+kubectl -n cert-manager rollout status deploy/cert-manager-webhook --timeout=600s
+until kubectl apply -f - <<'YAML'
+apiVersion: cert-manager.io/v1
+kind: ClusterIssuer
+metadata:
+  name: letsencrypt-staging
+spec:
+  acme:
+    server: https://acme-staging-v02.api.letsencrypt.org/directory
+    privateKeySecretRef:
+      name: letsencrypt-staging-account
+    solvers:
+      - http01:
+          ingress:
+            ingressClassName: traefik
+---
+apiVersion: cert-manager.io/v1
+kind: ClusterIssuer
+metadata:
+  name: letsencrypt
+spec:
+  acme:
+    server: https://acme-v02.api.letsencrypt.org/directory
+    privateKeySecretRef:
+      name: letsencrypt-account
+    solvers:
+      - http01:
+          ingress:
+            ingressClassName: traefik
+YAML
+do sleep 10; done
+
+# release tooling: scripts uploaded to S3 by Terraform (infra/aws/server/)
+aws s3 cp s3://${releases_bucket}/bootstrap/ /tmp/bootstrap/ --recursive --region ${region}
+sed -i 's/\r$//' /tmp/bootstrap/*
+install -m 0755 /tmp/bootstrap/ecr-refresh /usr/local/bin/ecr-refresh
+install -m 0755 /tmp/bootstrap/smartrecruit-secrets /usr/local/bin/smartrecruit-secrets
+install -m 0755 /tmp/bootstrap/smartrecruit-sync /usr/local/bin/smartrecruit-sync
+install -m 0755 /tmp/bootstrap/deploy.sh $STATE/deploy.sh
+
+cat > /etc/systemd/system/ecr-refresh.service <<'UNIT'
+[Unit]
+Description=Refresh the ECR pull secret for SmartRecruit
+After=k3s.service
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/ecr-refresh
+UNIT
+cat > /etc/systemd/system/ecr-refresh.timer <<'UNIT'
+[Unit]
+Description=Refresh the ECR pull secret every 6 hours (the token lasts 12)
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=6h
+[Install]
+WantedBy=timers.target
+UNIT
+cat > /etc/systemd/system/smartrecruit-sync.service <<'UNIT'
+[Unit]
+Description=Deploy new SmartRecruit releases published in S3
+After=k3s.service
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/smartrecruit-sync
+UNIT
+cat > /etc/systemd/system/smartrecruit-sync.timer <<'UNIT'
+[Unit]
+Description=Check S3 for a new SmartRecruit release every 2 minutes
+[Timer]
+OnBootSec=3min
+OnUnitActiveSec=2min
+[Install]
+WantedBy=timers.target
+UNIT
+systemctl daemon-reload
+systemctl enable --now ecr-refresh.timer smartrecruit-sync.timer
+
+touch $STATE/bootstrap-done
+echo "bootstrap complete: https://${host}"

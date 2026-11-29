@@ -1,0 +1,16 @@
+SmartRecruit {{ .Chart.AppVersion }} is installed in namespace {{ .Release.Namespace }}.
+
+Web app : {{ include "sr.publicUrl" . }}
+API     : {{ include "sr.publicUrl" . }}/api/v1/subscriptions/plans
+
+Pods (the Java services need 2 to 4 minutes on the first start):
+  kubectl -n {{ .Release.Namespace }} get pods
+
+First administrator: {{ .Values.config.adminEmail }}
+{{- if .Values.global.tls.enabled }}
+  password: aws ssm get-parameter --name /smartrecruit/<environment>/admin-password --with-decryption --query Parameter.Value --output text
+{{- else }}
+  password: secrets.adminPassword in your values file
+{{- end }}
+
+Smoke test: helm test {{ .Release.Name }} -n {{ .Release.Namespace }}

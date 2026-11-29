@@ -1,0 +1,163 @@
+# Defaults for a single-node cluster without TLS. values-local.yaml (kind on Windows) and values-aws.yaml
+# (k3s on AWS) override what differs. Secrets have no defaults on purpose: Helm refuses to install without them.
+global:
+  # Registry prefix for the images ("" = images already on the node, e.g. loaded with `kind load docker-image`).
+  imageRegistry: ""
+  # Tag of the eight backend images (the commit SHA in CI). The web app has its own tag: frontend.image.tag.
+  imageTag: latest
+  imagePullPolicy: IfNotPresent
+  imagePullSecrets: []
+  # Public host name of the web app, and the port when it is not 80/443 (kind NodePort).
+  host: smartrecruit.local
+  publicPort: ""
+  tls:
+    enabled: false
+    clusterIssuer: letsencrypt
+  # Node placement: "apps" for the services and the web app, "data" for PostgreSQL, Kafka, MinIO and backups.
+  nodeSelectors:
+    apps: {}
+    data: {}
+  javaToolOptions: "-XX:MaxRAMPercentage=75"
+
+config:
+  jwtIssuer: smartrecruit-identity
+  kafkaBootstrapServers: kafka:9092
+  domainEventsTopic: smartrecruit.domain-events
+  minioEndpoint: http://minio:9000
+  minioBucket: smartrecruit-private
+  minioCvBucket: smartrecruit-cvs
+  adminEmail: admin@smartrecruit.tn
+  # Spring Boot structured logs (JSON in Elastic Common Schema) so Logstash and Kibana can read levels and services.
+  structuredLogging: ecs
+  # Extra browser origins for CORS and the interview-room WebSockets (the public URL is always allowed).
+  extraOrigins: []
+  # Any other variable added to every service.
+  extra: {}
+
+secrets:
+  create: true
+  name: smartrecruit-secrets
+  jwtSecret: ""          # at least 32 characters
+  postgresPassword: ""   # only used when PostgreSQL first initialises its disk; changing it later needs ALTER USER
+  adminPassword: ""      # first administrator, created by identity-service at start-up
+  minioRootUser: smartrecruit
+  minioRootPassword: ""
+
+defaults:
+  resources:
+    requests: {cpu: 100m, memory: 384Mi}
+    limits: {memory: 768Mi}
+  # startup probe: 5 s x this value (3 minutes) before Kubernetes gives up on a starting JVM
+  startupFailureThreshold: 36
+
+# One Deployment + one ClusterIP Service (port 8080) per entry. Keys:
+#   portEnv (default SERVER_PORT), dbEnvPrefix + db (adds <PREFIX>_DB_URL, <PREFIX>_DB_USERNAME, POSTGRES_PASSWORD),
+#   adminPassword (adds ADMIN_PASSWORD), minio (adds MINIO_ROOT_USER/PASSWORD), env (extra variables),
+#   replicas, strategy, resources, imageTag (override), enabled.
+services:
+  identity-service:
+    portEnv: IDENTITY_SERVICE_PORT
+    dbEnvPrefix: IDENTITY
+    db: identity_db
+    adminPassword: true
+    minio: true
+  recruitment-service:
+    dbEnvPrefix: RECRUITMENT
+    db: recruitment_db
+  candidate-ai-service:
+    dbEnvPrefix: CANDIDATE_AI
+    db: candidate_db
+    minio: true
+    env:
+      RECRUITMENT_SERVICE_URL: http://recruitment-service:8080
+  subscription-service:
+    dbEnvPrefix: SUBSCRIPTION
+    db: subscription_db
+  interview-service:
+    dbEnvPrefix: INTERVIEW
+    db: interview_db
+    # interview rooms live in memory: exactly one pod, replaced (never doubled) during an upgrade
+    strategy: Recreate
+    env:
+      RECRUITMENT_SERVICE_URL: http://recruitment-service:8080
+  notification-service:
+    dbEnvPrefix: NOTIFICATION
+    db: notification_db
+  analytics-service:
+    dbEnvPrefix: ANALYTICS
+    db: analytics_db
+  api-gateway:
+    env:
+      IDENTITY_SERVICE_URL: http://identity-service:8080
+      RECRUITMENT_SERVICE_URL: http://recruitment-service:8080
+      CANDIDATE_AI_SERVICE_URL: http://candidate-ai-service:8080
+      SUBSCRIPTION_SERVICE_URL: http://subscription-service:8080
+      INTERVIEW_SERVICE_URL: http://interview-service:8080
+      NOTIFICATION_SERVICE_URL: http://notification-service:8080
+      ANALYTICS_SERVICE_URL: http://analytics-service:8080
+
+frontend:
+  replicas: 1
+  image:
+    repository: smartrecruit/frontend
+    tag: latest
+  service:
+    type: ClusterIP     # NodePort on kind (Lab 1)
+    nodePort: ""
+  resources:
+    requests: {cpu: 50m, memory: 32Mi}
+    limits: {memory: 128Mi}
+
+postgres:
+  enabled: true
+  image: postgres:17-alpine
+  host: postgres
+  user: smartrecruit
+  # identity_db is created by the image (POSTGRES_DB); these by the init script, on the first start only
+  databases: [recruitment_db, candidate_db, subscription_db, interview_db, notification_db, analytics_db]
+  storage: 10Gi
+  resources:
+    requests: {cpu: 100m, memory: 256Mi}
+    limits: {memory: 1Gi}
+
+kafka:
+  enabled: true
+  image: apache/kafka:4.2.2
+  storage: 10Gi
+  resources:
+    requests: {cpu: 200m, memory: 512Mi}
+    limits: {memory: 1Gi}
+
+minio:
+  enabled: true
+  image: dappros/minio:RELEASE.2025-09-07T16-13-09Z
+  storage: 20Gi
+  resources:
+    requests: {cpu: 100m, memory: 256Mi}
+    limits: {memory: 1Gi}
+
+ingress:
+  enabled: true
+  className: traefik
+  # Traefik middlewares created by this chart (only when className is traefik)
+  redirectHttps: true
+  securityHeaders: true
+  annotations: {}
+
+networkPolicies:
+  enabled: false
+  # namespace of the ingress controller pods (k3s: kube-system; kind with the Traefik chart: traefik)
+  ingressNamespace: kube-system
+
+# HorizontalPodAutoscalers (needs metrics-server; k3s ships it). Only for stateless pods.
+autoscaling: {}
+#  api-gateway: {enabled: true, minReplicas: 1, maxReplicas: 2, cpu: 75}
+
+# Nightly pg_dump of every database to S3 (uses the node's IAM role through the instance metadata service).
+backup:
+  enabled: false
+  schedule: "0 2 * * *"
+  region: us-east-1
+  s3Bucket: ""
+  s3Prefix: backups/postgres
+  awsCliImage: amazon/aws-cli:latest   # OpenCode: replace latest with a pinned tag that exists on Docker Hub

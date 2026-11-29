@@ -11,3 +11,12 @@
 graphify-out/
 logs/
 *.log
+
+# --- DevOps kit: keep Docker build context small ---
+charts/
+infra/
+scripts/
+docs/
+deploy/
+kubernetes/
+.github/

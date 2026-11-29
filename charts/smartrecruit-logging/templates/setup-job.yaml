@@ -1,0 +1,57 @@
+{{- /* After each install/upgrade: ILM retention, index templates, Kibana index patterns + dashboard (files/). */ -}}
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: logging-setup
+  labels:
+    {{- include "log.labels" . | nindent 4 }}
+  annotations:
+    "helm.sh/hook": post-install,post-upgrade
+    "helm.sh/hook-weight": "-5"
+    "helm.sh/hook-delete-policy": before-hook-creation
+data:
+  setup.sh: |
+    {{- .Files.Get "files/setup.sh" | nindent 4 }}
+  template-access.json: |
+    {{- .Files.Get "files/template-access.json" | nindent 4 }}
+  template-app.json: |
+    {{- .Files.Get "files/template-app.json" | nindent 4 }}
+  template-other.json: |
+    {{- .Files.Get "files/template-other.json" | nindent 4 }}
+  kibana-objects.ndjson: |
+    {{- .Files.Get "files/kibana-objects.ndjson" | nindent 4 }}
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: logging-setup
+  labels:
+    {{- include "log.labels" . | nindent 4 }}
+  annotations:
+    "helm.sh/hook": post-install,post-upgrade
+    "helm.sh/hook-weight": "0"
+    "helm.sh/hook-delete-policy": before-hook-creation,hook-succeeded
+spec:
+  backoffLimit: 6
+  activeDeadlineSeconds: 1200
+  template:
+    metadata:
+      labels:
+        app: logging-setup
+    spec:
+      restartPolicy: OnFailure
+      {{- include "log.nodeSelector" . | nindent 6 }}
+      containers:
+        - name: setup
+          image: {{ .Values.setupImage }}
+          command: ["sh", "/setup/setup.sh"]
+          env:
+            - name: RETENTION_DAYS
+              value: {{ .Values.retentionDays | quote }}
+          volumeMounts:
+            - name: setup
+              mountPath: /setup
+      volumes:
+        - name: setup
+          configMap:
+            name: logging-setup

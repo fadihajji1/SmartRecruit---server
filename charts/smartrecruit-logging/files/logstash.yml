@@ -1,0 +1,4 @@
+http.host: "0.0.0.0"
+xpack.monitoring.enabled: false
+# keep the classic grok field names (clientip, verb, request, response, bytes) used by the Kibana dashboard
+pipeline.ecs_compatibility: disabled

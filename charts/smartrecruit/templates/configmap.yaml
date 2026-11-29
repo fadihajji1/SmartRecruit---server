@@ -1,0 +1,25 @@
+{{- /* Lab 4: non-secret settings, injected into every service with envFrom (method 1: environment variables). */ -}}
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: smartrecruit-config
+  labels:
+    {{- include "sr.labels" . | nindent 4 }}
+data:
+  JWT_ISSUER: {{ .Values.config.jwtIssuer | quote }}
+  KAFKA_BOOTSTRAP_SERVERS: {{ .Values.config.kafkaBootstrapServers | quote }}
+  DOMAIN_EVENTS_TOPIC: {{ .Values.config.domainEventsTopic | quote }}
+  MINIO_ENDPOINT: {{ .Values.config.minioEndpoint | quote }}
+  MINIO_BUCKET: {{ .Values.config.minioBucket | quote }}
+  MINIO_CV_BUCKET: {{ .Values.config.minioCvBucket | quote }}
+  ADMIN_EMAIL: {{ .Values.config.adminEmail | quote }}
+  {{- $origins := prepend (.Values.config.extraOrigins | default list) (include "sr.publicUrl" .) }}
+  CORS_ALLOWED_ORIGINS: {{ join "," $origins | quote }}
+  INTERVIEW_ROOM_ALLOWED_ORIGINS: {{ join "," $origins | quote }}
+  JAVA_TOOL_OPTIONS: {{ .Values.global.javaToolOptions | quote }}
+  {{- with .Values.config.structuredLogging }}
+  LOGGING_STRUCTURED_FORMAT_CONSOLE: {{ . | quote }}
+  {{- end }}
+  {{- range $key, $value := .Values.config.extra }}
+  {{ $key }}: {{ $value | quote }}
+  {{- end }}

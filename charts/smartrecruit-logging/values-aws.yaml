@@ -1,0 +1,10 @@
+# AWS: everything on the observability node; deploy.sh adds global.host and kibana.htpasswd.
+global:
+  tls:
+    enabled: true
+    clusterIssuer: letsencrypt
+nodeSelector:
+  smartrecruit.io/role: observability
+networkPolicies:
+  enabled: true
+  ingressNamespace: kube-system
