@@ -16,7 +16,7 @@ function Check($name, [scriptblock]$test) {
   catch { $script:failures++; Write-Host "[FAIL] $name - $($_.Exception.Message)" -ForegroundColor Red }
 }
 function Status-Of($uri, $headers = @{}) {
-  try { (Invoke-WebRequest -Uri $uri -Headers $headers -UseBasicParsing -TimeoutSec 20 -MaximumRedirection 0).StatusCode }
+  try { (Invoke-WebRequest -Uri $uri -Headers $headers -UseBasicParsing -TimeoutSec 20 -MaximumRedirection 0 -ErrorAction SilentlyContinue).StatusCode }
   catch { if ($_.Exception.Response) { [int]$_.Exception.Response.StatusCode } else { throw } }
 }
 $ssmPrefix = '/smartrecruit/lab'
@@ -44,10 +44,19 @@ Check 'admin sign-in' {
   if (-not $r.accessToken) { throw 'no accessToken in the response' }
 }
 Check 'interview-room WebSocket route reaches the service' {
-  $code = (& curl.exe -s -o NUL -w '%{http_code}' -H 'Connection: Upgrade' -H 'Upgrade: websocket' -H 'Sec-WebSocket-Version: 13' -H 'Sec-WebSocket-Key: dGhlIHNhbXBsZSBub25jZQ==' "$base/ws/interviews/00000000-0000-0000-0000-000000000000" | Out-String).Trim()
-  # without a token the handshake is refused by interview-service: 400/401/403 prove the route works, 404/502/503 do not
-  if ($code -notin @('400', '401', '403')) { throw "status $code" }
-  "(handshake refused as expected: $code)"
+  # without a token interview-service refuses the handshake. The gateway may already have answered 101 to the client, and
+  # then closes at once; what must never happen is a connection that stays open or a room 'welcome' message.
+  $out = Join-Path $env:TEMP 'smartrecruit-ws.bin'
+  $res = (& curl.exe -s --http1.1 -m 10 -o $out -w '%{http_code} %{time_total}' -H 'Connection: Upgrade' -H 'Upgrade: websocket' -H 'Sec-WebSocket-Version: 13' -H 'Sec-WebSocket-Key: dGhlIHNhbXBsZSBub25jZQ==' "$base/ws/interviews/00000000-0000-0000-0000-000000000000" | Out-String).Trim()
+  $curlExit = $LASTEXITCODE
+  $code = ($res -split ' ')[0]
+  if ($code -notin @('101', '400', '401', '403')) { throw "status $code" }
+  if ($code -eq '101') {
+    if ($curlExit -eq 28) { throw 'connection stayed open without a token' }
+    $bytes = [IO.File]::ReadAllBytes($out)
+    if ($bytes.Length -lt 1 -or $bytes[0] -ne 0x88) { throw 'expected an immediate WebSocket close frame' }
+  }
+  "(refused without a token: $code)"
 }
 Check 'Kibana refuses anonymous access' {
   $code = Status-Of "https://kibana.$HostName/api/status"

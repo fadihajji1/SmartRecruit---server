@@ -65,6 +65,10 @@ spec:
         externalTrafficPolicy: Local
     accessLog:
       enabled: true
+      # interview-room URLs carry the access token as a query parameter: never log query strings
+      fields:
+        queryParameters:
+          defaultMode: drop
     ports:
       web:
         transport:

@@ -207,6 +207,6 @@ jobs:
           tar czf release.tgz charts infra/aws/server/deploy.sh
           aws s3 cp release.tgz "s3://$BUCKET/bundles/$GITHUB_SHA.tgz"
           aws s3 cp infra/aws/server/deploy.sh "s3://$BUCKET/deploy.sh"
-          printf '%s@%s' "$GITHUB_SHA" "$GITHUB_RUN_ID" | aws s3 cp - "s3://$BUCKET/release/backend"
+          printf '%s@%s' "$GITHUB_SHA" "$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" | aws s3 cp - "s3://$BUCKET/release/backend"
       - name: Wait for the server to deploy it
-        run: bash infra/aws/wait-release.sh backend "$GITHUB_SHA" "$GITHUB_RUN_ID"
+        run: bash infra/aws/wait-release.sh backend "$GITHUB_SHA" "$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
