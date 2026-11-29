@@ -98,9 +98,9 @@ About $0.19 per running hour (2 x t3.large, disks, public addresses), about $0.0
 ## 10. Known limits
 
 - One control-plane node and in-cluster data stores: no high availability.
-- The lab stops the nodes when a session ends; keys change at each session.
+- The lab stops the nodes when a session ends; keys change at each session. Measured recovery after a real session end: the site answered 3 min 7 s after the server booted, with data and certificates intact.
 - The Learner Lab organization policy denies `s3:GetBucketObjectLockConfiguration`, so Terraform creates the two buckets with the AWS CLI (`terraform_data`) and manages only their settings. `terraform destroy` does not delete them.
-- `interview-service` keeps room state in memory: exactly one replica, briefly unavailable during a release.
+- `interview-service` keeps room state in memory: exactly one replica (Recreate strategy). It is briefly unavailable during a normal release, and for the whole Helm timeout (20 minutes) when a release fails. Measured with a release whose images did not exist: automatic rollback, 267 of 267 probes of the web app, jobs and plans APIs succeeded, interview rooms unavailable meanwhile.
 - Custom IAM roles are not available: GitHub uses the session keys instead of OIDC.
 - The gateway answers `101` before interview-service refuses an unauthenticated room connection, then closes it at once.
 - Tests that fail in CI (not blocking): `api-gateway` (ApiGatewayApplicationTests), `candidate-ai-service` (ApiDocumentationTests), `interview-service` (InterviewWorkflowTests, ApiDocumentationTests: no WebSocket container in the mock servlet context).
