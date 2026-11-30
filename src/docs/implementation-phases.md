@@ -8,7 +8,7 @@ The implementation follows the seven-service architecture and prioritizes workin
 
 ### Backend
 - Create seven Spring Boot services.
-- Configure Java 21 and Spring Boot 3.x.
+- Configure Java 25 and Spring Boot 3.x.
 - Configure Spring Security/JWT.
 - Configure Spring Cloud OpenFeign.
 - Configure Resilience4j for Feign dependencies.

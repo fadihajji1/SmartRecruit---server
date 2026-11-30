@@ -9,8 +9,7 @@ set MINIO_ROOT_PASSWORD=SmartRecruitLocalMinio_2026
 set MINIO_BUCKET=smartrecruit-private
 set MINIO_CV_BUCKET=smartrecruit-cvs
 set DOMAIN_EVENTS_TOPIC=smartrecruit.domain-events
-set JAVA_HOME=C:\Program Files\Java\jdk-21.0.12.1
-set PATH=%JAVA_HOME%\bin;%PATH%
+if defined JAVA_HOME set "PATH=%JAVA_HOME%\bin;%PATH%"
 
 cd services\identity-service
 start /B java -jar target\identity-service-0.0.1-SNAPSHOT.jar

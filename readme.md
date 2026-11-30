@@ -11,7 +11,7 @@ Install the following software before running the project.
 | Software       | Requirement           | Download                                                                                               |
 | -------------- | --------------------- | ------------------------------------------------------------------------------------------------------ |
 | Git            | Latest stable version | [https://git-scm.com/downloads](https://git-scm.com/downloads)                                         |
-| Java JDK       | 21                    | [https://adoptium.net/temurin/releases/?version=21](https://adoptium.net/temurin/releases/?version=21) |
+| Java JDK       | 25 (LTS)              | [https://adoptium.net/temurin/releases/?version=25](https://adoptium.net/temurin/releases/?version=25) |
 | Docker Desktop | Latest stable version | [https://www.docker.com/products/docker-desktop/](https://www.docker.com/products/docker-desktop/)     |
 | IDE            | Optional              | [https://code.visualstudio.com/](https://code.visualstudio.com/)                                       |
 

@@ -1,6 +1,6 @@
 # Existing Tech Stack
 
-- Language/runtime: Java 21, Maven multi-module build.
+- Language/runtime: Java 25 (LTS), Maven multi-module build.
 - Framework: Spring Boot parent `4.1.1` in the root POM; Spring Cloud BOM `2025.1.3`; Spring Cloud Gateway in the gateway module.
 - Security: Spring Security resource-server JWT validation with HMAC-SHA256; Identity issues JWTs.
 - Persistence: Spring Data JPA/Hibernate and PostgreSQL. Flyway is configured in Identity and Notification.

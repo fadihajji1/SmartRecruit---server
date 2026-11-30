@@ -12,7 +12,7 @@ On the master-based integration branch, Identity remains the existing foundation
 
 ### Backend
 - Create seven Spring Boot services.
-- Configure Java 21 and Spring Boot 3.x.
+- Configure Java 25 and Spring Boot 3.x.
 - Configure Spring Security/JWT.
 - Configure Spring Cloud OpenFeign.
 - Configure Resilience4j for Feign dependencies.

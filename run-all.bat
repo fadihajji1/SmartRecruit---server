@@ -30,7 +30,6 @@ REM identity database is published on 15433 (5433 is often used by a local Postg
 set IDENTITY_DB_URL=jdbc:postgresql://localhost:15433/identity_db
 REM Set to true once if you forgot the admin password: it is reset to ADMIN_PASSWORD at startup.
 if not defined ADMIN_RESET_PASSWORD set ADMIN_RESET_PASSWORD=false
-if exist "C:\Program Files\Java\jdk-21.0.12.1\bin\java.exe" set "JAVA_HOME=C:\Program Files\Java\jdk-21.0.12.1"
 if defined JAVA_HOME set "PATH=%JAVA_HOME%\bin;%PATH%"
 
 set SERVICES=identity-service:8082 subscription-service:8092 recruitment-service:8090 candidate-ai-service:8091 interview-service:8093 notification-service:8094 analytics-service:8095
