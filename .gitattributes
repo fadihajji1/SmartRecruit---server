@@ -10,3 +10,4 @@
 *.tpl    text eol=lf
 *.ndjson text eol=lf
 *.ps1    text eol=crlf
+/deploy-aws.bat text eol=crlf

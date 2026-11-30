@@ -11,18 +11,8 @@ param(
   [switch]$Quiet
 )
 $ErrorActionPreference = 'Continue'
-$repo = Split-Path $PSScriptRoot -Parent
-$workspace = Split-Path $repo -Parent
-if (-not $KeyFile) { $KeyFile = Join-Path $workspace 'aws-key.txt' }
-
-# course tools (kubectl, kind, helm, terraform) and Kiri's docker
-foreach ($p in @('D:\5emeGL\DevOps\tools', "$env:LOCALAPPDATA\Kiri\bin")) {
-  if ((Test-Path $p) -and ($env:Path -notlike "*$p*")) { $env:Path = "$p;$env:Path" }
-}
-
-# Terraform providers are large: keep them out of OneDrive
-$env:TF_PLUGIN_CACHE_DIR = 'D:\5emeGL\tfcache'
-New-Item -ItemType Directory -Force $env:TF_PLUGIN_CACHE_DIR | Out-Null
+. "$PSScriptRoot\common.ps1"
+if (-not $KeyFile) { $KeyFile = Join-Path $SR_WORKSPACE 'aws-key.txt' }
 $env:TF_IN_AUTOMATION = '1'
 $env:AWS_PAGER = ''
 
@@ -41,9 +31,9 @@ if ($LASTEXITCODE -ne 0) {
   throw "AWS refused the keys in $KeyFile (Learner Lab session ended?). Start the lab, copy 'AWS Details > AWS CLI' into aws-key.txt and retry.`n$identity"
 }
 $global:SR_ACCOUNT = (($identity | Out-String) | ConvertFrom-Json).Account
-$global:SR_REPO = $repo
-$global:SR_WORKSPACE = $workspace
-$global:SR_FRONTEND = Join-Path $workspace 'SmartRecruit-Stitch-Angular'
+# one SSH key file per AWS account, so deploying to another lab never overwrites the first one's key
+$global:SR_SSH_KEY = Join-Path $HOME ".ssh\smartrecruit-lab-$($global:SR_ACCOUNT).pem"
+$env:TF_VAR_ssh_private_key_path = $global:SR_SSH_KEY.Replace('\', '/')
 $global:SR_REGISTRY = "$($global:SR_ACCOUNT).dkr.ecr.us-east-1.amazonaws.com"
 $global:SR_BUCKET = "smartrecruit-deploy-$($global:SR_ACCOUNT)"
 if (-not $Quiet) { Write-Host "AWS account $($global:SR_ACCOUNT), us-east-1: keys loaded for this session" -ForegroundColor Green }

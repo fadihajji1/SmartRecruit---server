@@ -2,6 +2,13 @@
 
 Commands run in PowerShell from the backend repository. `aws-key.txt` (one folder above the repository) holds the Learner Lab keys and is never committed.
 
+## Deploy to another lab or from another PC
+
+1. On the new PC: `git clone https://github.com/MortadhaBoufaied/SmartRecruit-backend.git` in an empty folder (GitHub access to both private repositories is needed).
+2. Start the Learner Lab, then double-click `deploy-aws.bat`. It installs the tools, asks for the keys (copied to the clipboard), creates the infrastructure, builds, deploys and tests.
+3. Images are built by Docker if it is running, otherwise by GitHub Actions. With GitHub Actions the AWS secrets of both repositories are replaced: later pushes deploy to the new lab.
+
+Run `deploy-aws.bat` again at each session. `deploy-aws.bat -CheckOnly` creates nothing. A new lab gets a new address, new passwords and an empty database. The SSH key is `~/.ssh/smartrecruit-lab-<account>.pem`.
 ## Start a lab session
 
 1. Start the lab, paste the new keys into `aws-key.txt`.

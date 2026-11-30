@@ -2,6 +2,8 @@
 # an S3 bucket (versioned, encrypted, private) and a DynamoDB table for state locking.
 # This stack keeps its own small state locally (bootstrap/terraform.tfstate, never committed).
 terraform {
+  # path set by scripts/tf.ps1: one state file per AWS account
+  backend "local" {}
   required_version = ">= 1.6"
   required_providers {
     aws = {

@@ -10,7 +10,7 @@
 param([switch]$SkipBuild, [switch]$WithLogging)
 $ErrorActionPreference = 'Continue'
 $repo = Split-Path $PSScriptRoot -Parent
-$env:Path = "D:\5emeGL\DevOps\tools;$env:LOCALAPPDATA\Kiri\bin;$env:Path"
+. "$PSScriptRoot\common.ps1"
 function Check($what) { if ($LASTEXITCODE -ne 0) { throw "$what failed (exit $LASTEXITCODE)" } }
 
 if (-not ((& kind get clusters) -contains 'smartrecruit')) {

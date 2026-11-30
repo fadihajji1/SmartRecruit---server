@@ -13,10 +13,10 @@ param(
   [switch]$AllowDirty
 )
 $ErrorActionPreference = 'Continue'
-$repo = Split-Path $PSScriptRoot -Parent
-$front = Join-Path (Split-Path $repo -Parent) 'SmartRecruit-Stitch-Angular'
+. "$PSScriptRoot\common.ps1"
+$repo = $SR_REPO
+$front = $SR_FRONTEND
 if ($Target -eq 'ecr') { . "$PSScriptRoot\aws-env.ps1" -Quiet }
-else { $env:Path = "D:\5emeGL\DevOps\tools;$env:LOCALAPPDATA\Kiri\bin;$env:Path" }
 $services = 'identity-service', 'recruitment-service', 'candidate-ai-service', 'subscription-service',
             'interview-service', 'notification-service', 'analytics-service', 'api-gateway'
 

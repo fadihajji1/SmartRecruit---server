@@ -6,7 +6,7 @@
   .\scripts\check-cluster.ps1 -Context kind-smartrecruit
 #>
 param([string]$Context)
-$env:Path = "D:\5emeGL\DevOps\tools;$env:Path"
+. "$PSScriptRoot\common.ps1"
 $ctx = @()
 if ($Context) { $ctx = @('--context', $Context) }
 function Section($title) { Write-Host "`n== $title" -ForegroundColor Cyan }
