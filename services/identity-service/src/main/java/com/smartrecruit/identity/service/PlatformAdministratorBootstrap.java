@@ -9,6 +9,7 @@ import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Component;
+import org.springframework.core.env.Environment;
 import org.springframework.transaction.annotation.Transactional;
 
 import com.smartrecruit.identity.model.PlatformAdministrator;
@@ -26,21 +27,27 @@ public class PlatformAdministratorBootstrap implements ApplicationRunner {
 	private final String adminEmail;
 	private final String adminPassword;
 	private final boolean resetPassword;
+	private final boolean devProfile;
 
 	public PlatformAdministratorBootstrap(UserRepository users, PasswordEncoder passwordEncoder,
-			@Value("${identity.admin.email:admin@admin.com}") String adminEmail,
+			@Value("${identity.admin.email:}") String adminEmail,
 			@Value("${identity.admin.password:}") String adminPassword,
-			@Value("${identity.admin.reset-password:false}") boolean resetPassword) {
+			@Value("${identity.admin.reset-password:false}") boolean resetPassword,
+			Environment environment) {
 		this.users = users;
 		this.passwordEncoder = passwordEncoder;
 		this.adminEmail = adminEmail.trim().toLowerCase();
 		this.adminPassword = adminPassword;
 		this.resetPassword = resetPassword;
+		this.devProfile = java.util.Arrays.stream(environment.getActiveProfiles()).anyMatch(p -> p.equalsIgnoreCase("dev"));
 	}
 
 	@Override
 	@Transactional
 	public void run(ApplicationArguments args) {
+		if ("admin".equals(adminPassword) && !devProfile) {
+			throw new IllegalStateException("Refusing the insecure default administrator password outside the 'dev' profile; set ADMIN_PASSWORD to a private value");
+		}
 		if (adminPassword.isBlank()) {
 			logger.warn("Default platform administrator was not created; configure ADMIN_PASSWORD");
 			return;

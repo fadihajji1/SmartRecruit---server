@@ -23,6 +23,7 @@ import com.smartrecruit.recruitment.model.OutboxMessage;
 import com.smartrecruit.recruitment.repository.OutboxRepository;
 
 import tools.jackson.databind.json.JsonMapper;
+import tools.jackson.databind.JsonNode;
 
 /**
  * Transactional outbox for recruitment domain events.
@@ -73,7 +74,9 @@ public class DomainEventPublisher implements DisposableBean {
 	public void publishPending() {
 		for (OutboxMessage message : outbox.findTop100ByPublishedAtIsNullOrderByCreatedAtAsc()) {
 			try {
-				kafka.send(topic, message.getId().toString(), message.getPayload()).get(10, TimeUnit.SECONDS);
+				JsonNode payload = mapper.readTree(message.getPayload());
+				String key = payload.path("aggregateId").asText(message.getId().toString());
+				kafka.send(topic, key, message.getPayload()).get(10, TimeUnit.SECONDS);
 				message.markPublished();
 			} catch (Exception e) {
 				if (e instanceof InterruptedException) Thread.currentThread().interrupt();

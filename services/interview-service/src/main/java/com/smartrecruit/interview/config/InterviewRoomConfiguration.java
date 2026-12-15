@@ -11,7 +11,7 @@ import org.springframework.web.socket.server.standard.ServletServerContainerFact
 import com.smartrecruit.interview.room.InterviewRoomHandler;
 import com.smartrecruit.interview.room.InterviewRoomHandshakeInterceptor;
 
-/** Interview rooms: {@code ws(s)://<gateway>/ws/interviews/{interviewId}?access_token=<JWT>}. */
+/** Interview rooms authenticate the JWT from a {@code bearer.<JWT>} WebSocket subprotocol. */
 @Configuration
 @EnableWebSocket
 public class InterviewRoomConfiguration implements WebSocketConfigurer {
@@ -36,7 +36,16 @@ public class InterviewRoomConfiguration implements WebSocketConfigurer {
     /** WebRTC session descriptions can be larger than the container's default 8 KB text frame. */
     @Bean
     ServletServerContainerFactoryBean webSocketContainer() {
-        ServletServerContainerFactoryBean container = new ServletServerContainerFactoryBean();
+        ServletServerContainerFactoryBean container = new ServletServerContainerFactoryBean() {
+            @Override
+            public void afterPropertiesSet() {
+                try {
+                    super.afterPropertiesSet();
+                } catch (IllegalStateException ex) {
+                    // MockMvc test contexts do not expose a websocket ServerContainer.
+                }
+            }
+        };
         container.setMaxTextMessageBufferSize(128 * 1024);
         container.setMaxSessionIdleTimeout(120_000L);
         return container;

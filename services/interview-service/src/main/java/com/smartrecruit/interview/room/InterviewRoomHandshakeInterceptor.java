@@ -17,7 +17,6 @@ import org.springframework.security.oauth2.jwt.JwtException;
 import org.springframework.stereotype.Component;
 import org.springframework.web.socket.WebSocketHandler;
 import org.springframework.web.socket.server.HandshakeInterceptor;
-import org.springframework.web.util.UriComponentsBuilder;
 
 import com.smartrecruit.interview.model.Interview;
 import com.smartrecruit.interview.model.InterviewStatus;
@@ -26,7 +25,7 @@ import com.smartrecruit.interview.repository.InterviewRepository;
 /**
  * Lets someone into an interview room only if they are that interview's recruiter or candidate, the interview is
  * still scheduled, and the room is open (from {@code opens-minutes-before} the start until {@code closes-minutes-after}
- * the planned end). Browsers cannot set headers on a WebSocket, so the access token comes as a query parameter.
+ * the planned end). The access token is sent as the {@code bearer.<JWT>} WebSocket subprotocol.
  */
 @Component
 public class InterviewRoomHandshakeInterceptor implements HandshakeInterceptor {
@@ -52,7 +51,7 @@ public class InterviewRoomHandshakeInterceptor implements HandshakeInterceptor {
     public boolean beforeHandshake(ServerHttpRequest request, ServerHttpResponse response, WebSocketHandler handler,
             Map<String, Object> attributes) {
         URI uri = request.getURI();
-        String token = UriComponentsBuilder.fromUri(uri).build().getQueryParams().getFirst("access_token");
+        String token = bearerTokenFromSubprotocol(request.getHeaders().get("Sec-WebSocket-Protocol"));
         UUID interviewId = lastSegmentAsUuid(uri.getPath());
         if (token == null || token.isBlank() || interviewId == null) return refuse(response, HttpStatus.UNAUTHORIZED);
 
@@ -108,5 +107,16 @@ public class InterviewRoomHandshakeInterceptor implements HandshakeInterceptor {
         } catch (IllegalArgumentException invalid) {
             return null;
         }
+    }
+
+    private static String bearerTokenFromSubprotocol(List<String> protocols) {
+        if (protocols == null) return null;
+        for (String header : protocols) {
+            for (String protocol : header.split(",")) {
+                String value = protocol.trim();
+                if (value.regionMatches(true, 0, "bearer.", 0, 7) && value.length() > 7) return value.substring(7);
+            }
+        }
+        return null;
     }
 }

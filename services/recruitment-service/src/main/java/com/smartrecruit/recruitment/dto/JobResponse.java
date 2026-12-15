@@ -23,5 +23,7 @@ public record JobResponse(
 		String businessCountry,
 		String businessWebsite,
 		String businessDescription,
+		String postText, String imageUrl, String authorName, String authorHeadline, String authorAvatarUrl, Long reactionCount,
+		boolean likedByMe,
 		@Schema(description = "Number of applications (recruiter/admin views only)") Long applicationCount) {
 }

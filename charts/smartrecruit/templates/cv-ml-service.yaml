@@ -1,0 +1,76 @@
+{{- if .Values.cvMl.enabled }}
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cv-ml-service
+  labels:
+    app: cv-ml-service
+    {{- include "sr.labels" . | nindent 4 }}
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: cv-ml-service
+  template:
+    metadata:
+      labels:
+        app: cv-ml-service
+        app.kubernetes.io/name: cv-ml-service
+        app.kubernetes.io/part-of: smartrecruit
+    spec:
+      {{- include "sr.pullSecrets" . | nindent 6 }}
+      {{- include "sr.nodeSelector" (list . "apps") | nindent 6 }}
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: cv-ml-service
+          image: {{ include "sr.image" (list . .Values.cvMl.image.repository (.Values.cvMl.image.tag | default .Values.global.imageTag)) }}
+          imagePullPolicy: {{ .Values.global.imagePullPolicy }}
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: ["ALL"]
+          ports:
+            - name: http
+              containerPort: 8000
+          env:
+            - name: CV_ML_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: {{ .Values.secrets.name }}
+                  key: cv-ml-api-key
+            - name: DEV_MODE
+              value: "false"
+          resources:
+            {{- toYaml .Values.cvMl.resources | nindent 12 }}
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: http
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: http
+            periodSeconds: 20
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: cv-ml-service
+  labels:
+    app: cv-ml-service
+    {{- include "sr.labels" . | nindent 4 }}
+spec:
+  type: ClusterIP
+  selector:
+    app: cv-ml-service
+  ports:
+    - name: http
+      port: 8000
+      targetPort: http
+{{- end }}

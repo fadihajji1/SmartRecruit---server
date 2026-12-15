@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-  Builds the 9 SmartRecruit images (8 services + web app) with Docker/Kiri.
+  Builds the SmartRecruit images (Java services, CV ML service + web app) with Docker/Kiri.
 .EXAMPLE
   .\scripts\build-images.ps1 -Target ecr     tag = current commit SHA of each repo, pushed to Amazon ECR
   .\scripts\build-images.ps1 -Target kind    tag = local, loaded into the kind cluster "smartrecruit"
@@ -48,6 +48,13 @@ foreach ($s in $services) {
   Write-Host "`n== $image" -ForegroundColor Cyan
   & docker build -t $image --build-arg "MODULE=services/$s" --build-arg "APP_JAR=$s" $repo
   if ($LASTEXITCODE -ne 0) { throw "build failed: $s" }
+  Publish $image
+}
+if (-not $Only -or ($Only -contains 'cv-ml-service')) {
+  $image = "${prefix}smartrecruit/cv-ml-service:$backendTag"
+  Write-Host "`n== $image" -ForegroundColor Cyan
+  & docker build -t $image (Join-Path $repo 'services/cv-ml-service')
+  if ($LASTEXITCODE -ne 0) { throw 'build failed: cv-ml-service' }
   Publish $image
 }
 if (-not $Only -or ($Only -contains 'frontend')) {

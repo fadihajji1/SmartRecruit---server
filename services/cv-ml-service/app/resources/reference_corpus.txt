@@ -1,0 +1,30 @@
+Développeur Python à Tunis pour APIs FastAPI, PostgreSQL, Docker et tests automatisés. Expérience en équipe Agile.
+Java engineer in Sfax building Spring Boot microservices, REST APIs, PostgreSQL services and CI/CD pipelines.
+Développeur Angular à Tunis avec TypeScript, RxJS, HTML, CSS et intégration de services REST.
+Frontend React developer for a SaaS team in Tunis; JavaScript, TypeScript, accessibility and responsive interfaces.
+Data analyst à Sousse maîtrisant SQL, Power BI, Excel et la création de tableaux de bord pour les équipes métier.
+Machine learning engineer in Tunisia with Python, scikit-learn, pandas, NLP and model deployment experience.
+Administrateur systèmes Linux à Tunis, Bash, réseau, Docker, Kubernetes et supervision de production.
+Développeur mobile Flutter et Dart recherché à Sfax pour une application bancaire Android et iOS.
+Ingénieur QA automation utilisant Selenium, Cypress, Java, API testing et pipelines GitLab CI.
+Cloud engineer with AWS, Terraform, Kubernetes, observability, IAM and secure infrastructure experience.
+Développeur PHP Laravel à Tunis avec MySQL, APIs REST, Git et maintenance de plateformes e-commerce.
+Product owner bilingue français anglais, rédaction de user stories, Scrum, priorisation et communication client.
+Comptable confirmé à Tunis, clôtures mensuelles, Sage, Excel, fiscalité tunisienne et rapprochement bancaire.
+Commercial B2B francophone à Sousse, prospection, négociation, CRM et gestion de portefeuille clients.
+Customer support specialist in Tunis, fluent French and English, ticketing tools, troubleshooting and customer care.
+Responsable ressources humaines à Tunis, recrutement, entretiens, droit social tunisien et gestion de la paie.
+Architecte logiciel Java, Spring Boot, Kafka, PostgreSQL, distributed systems and technical leadership.
+Développeur C# .NET à Sfax, ASP.NET Core, SQL Server, REST API and unit testing.
+Ingénieur data platform using Python, Apache Kafka, Spark, Airflow, SQL and cloud storage in Tunisia.
+UX/UI designer à Tunis, Figma, prototypage, recherche utilisateur, design system et tests d'utilisabilité.
+Chef de projet IT en Tunisie, gestion de projet, budget, planification, Agile, Scrum et relation fournisseur.
+Technicien support informatique à Sfax, Windows, Linux, hardware, réseau local et assistance utilisateurs.
+Développeur Node.js à Tunis pour services TypeScript, Express, MongoDB, Redis et architecture cloud.
+Spécialiste cybersécurité, Linux, SIEM, gestion des vulnérabilités, réseau et réponse aux incidents.
+Ingénieur électronique à Sousse avec systèmes embarqués, C++, microcontrôleurs, tests et documentation technique.
+Responsable marketing digital, SEO, Google Analytics, social media, contenu français et génération de leads.
+Ingénieur mécanique à Gabès, AutoCAD, SolidWorks, maintenance industrielle, qualité et amélioration continue.
+Développeur backend Python pour une fintech tunisienne; Django, PostgreSQL, Celery and payment integrations.
+Analyste financier à Tunis, modélisation Excel, reporting, analyse de variance, comptabilité et préparation budgétaire.
+DevOps engineer in Tunisia, GitHub Actions, Docker, Kubernetes, Terraform, AWS and production monitoring.

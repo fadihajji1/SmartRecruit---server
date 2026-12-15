@@ -24,7 +24,7 @@ spring:
             - id: recruiter-application-cv
               uri: ${CANDIDATE_AI_SERVICE_URL:http://localhost:8091}
               predicates:
-                - Path=/api/v1/recruiter/applications/*/cv
+                - Path=/api/v1/recruiter/applications/*/cv,/api/v1/recruiter/applications/*/ai-score
 
             - id: identity-service
               uri: ${IDENTITY_SERVICE_URL:http://localhost:8082}
@@ -40,7 +40,7 @@ spring:
             - id: candidate-ai-service
               uri: ${CANDIDATE_AI_SERVICE_URL:http://localhost:8091}
               predicates:
-                - Path=/api/v1/candidate/cvs,/api/v1/candidate/cvs/**,/api/v1/candidate/recommendations,/api/v1/candidate/recommendations/**,/api/v1/cvs/**,/api/v1/ai/**
+                - Path=/api/v1/candidate/cvs,/api/v1/candidate/cvs/**,/api/v1/candidate/recommendations,/api/v1/candidate/recommendations/**,/api/v1/cvs/**,/api/v1/ai/**,/api/v1/admin/ai/**
 
             - id: subscription-service
               uri: ${SUBSCRIPTION_SERVICE_URL:http://localhost:8092}

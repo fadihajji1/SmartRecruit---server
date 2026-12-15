@@ -45,3 +45,13 @@ rendered/
 *.pem
 aws-key*.txt
 secrets*.json
+# Python (CV ML service local runtime)
+.venv/
+__pycache__/
+*.pyc
+
+# CV ML local artifacts
+services/cv-ml-service/.coverage
+services/cv-ml-service/.schemathesis/
+services/cv-ml-service/models/
+_cv_ml_sbom.json

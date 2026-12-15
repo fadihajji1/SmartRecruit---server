@@ -37,8 +37,8 @@ set SERVICES=identity-service:8082 subscription-service:8092 recruitment-service
 REM ---------- 2. stop old copies ----------
 echo.
 echo [1/5] Stopping old copies of the services...
-docker compose --profile app stop identity-service candidate-ai-service subscription-service notification-service analytics-service api-gateway >nul 2>&1
-docker compose --profile app rm -f identity-service candidate-ai-service subscription-service notification-service analytics-service api-gateway >nul 2>&1
+docker compose --profile app stop identity-service recruitment-service candidate-ai-service subscription-service interview-service notification-service analytics-service api-gateway cv-ml-service >nul 2>&1
+docker compose --profile app rm -f identity-service recruitment-service candidate-ai-service subscription-service interview-service notification-service analytics-service api-gateway cv-ml-service >nul 2>&1
 for %%P in (8080 8082 8083 8090 8091 8092 8093 8094 8095) do call :stopJavaOnPort %%P
 timeout /t 2 /nobreak >nul
 set PORT_PROBLEM=
@@ -89,7 +89,7 @@ for %%S in (%SERVICES% api-gateway:8080) do (
   for /f "tokens=1,2 delims=:" %%N in ("%%S") do (
     set "STATE=DOWN"
     for /L %%T in (1,1,40) do if "!STATE!"=="DOWN" (
-      for /f %%C in ('curl -s -o nul -w "%%{http_code}" http://localhost:%%O/api/v1/subscriptions/plans 2^>nul') do if not "%%C"=="000" set "STATE=UP"
+      for /f %%C in ('curl -s -o nul -w "%%{http_code}" http://localhost:%%O/actuator/health 2^>nul') do if "%%C"=="200" set "STATE=UP"
       if "!STATE!"=="DOWN" timeout /t 3 /nobreak >nul
     )
     if "!STATE!"=="UP" ( echo       OK    %%N  http://localhost:%%O ) else (
@@ -102,12 +102,15 @@ echo.
 if defined ALL_OK (
   echo All services are running. Frontend: run "ng serve" and open http://localhost:4200
   echo Demo data: seed-demo.bat
+  pause
+  endlocal
+  exit /b 0
 ) else (
   echo Some services did not start. Fix the error in their log, then run: run-all.bat nobuild
+  pause
+  endlocal
+  exit /b 1
 )
-pause
-endlocal
-exit /b 0
 
 REM ---------- helpers ----------
 REM netstat columns: proto, LOCAL address, remote address, state, PID. Only the local port is matched,

@@ -190,7 +190,7 @@ Interviews take place in SmartRecruit's own video room. An external meeting URL 
 ### Interview rooms
 ```text
 GET  /api/v1/interviews/rtc-config          ICE servers and room opening hours
-WS   /ws/interviews/{interviewId}?access_token=<JWT>
+WS   /ws/interviews/{interviewId}   (Sec-WebSocket-Protocol: bearer.<JWT>)
 ```
 
 The WebSocket only relays WebRTC set-up messages (offer, answer, network candidates), chat lines and camera/microphone state between the interview's recruiter and candidate; audio and video flow directly between the two browsers. The room accepts only those two people, only while the interview is scheduled, from 60 minutes before the start until 120 minutes after its planned end (configurable).

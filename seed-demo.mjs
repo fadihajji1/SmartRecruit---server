@@ -3,8 +3,8 @@
  * SmartRecruit demo data — fills EVERY service through the public API (via the gateway), exactly like real users would.
  * Because it uses the API, Kafka events are produced too, so notifications, analytics and CV recommendations fill up.
  *
- *   node seed-demo.mjs                                  (gateway http://localhost:8080, admin from env / defaults)
- *   node seed-demo.mjs --base http://localhost:8080 --admin-email admin@admin.com --admin-password admin
+ *   node seed-demo.mjs                                  (gateway http://localhost:8080, admin from env)
+ *   node seed-demo.mjs --base http://localhost:8080 --admin-email admin@gmail.com --admin-password admin123
  *
  * Safe to re-run: existing accounts are reused, existing roles are not duplicated.
  * Every demo account uses the password printed at the end.
@@ -15,8 +15,12 @@ const args = Object.fromEntries(process.argv.slice(2).reduce((acc, value, i, all
   return acc;
 }, []));
 const BASE = (args.base || process.env.SEED_BASE_URL || 'http://localhost:8080').replace(/\/$/, '') + '/api/v1';
-const ADMIN_EMAIL = args['admin-email'] || process.env.ADMIN_EMAIL || 'admin@admin.com';
-const ADMIN_PASSWORD = args['admin-password'] || process.env.ADMIN_PASSWORD || 'admin';
+const ADMIN_EMAIL = args['admin-email'] || process.env.ADMIN_EMAIL;
+const ADMIN_PASSWORD = args['admin-password'] || process.env.ADMIN_PASSWORD;
+if (!ADMIN_EMAIL || !ADMIN_PASSWORD) {
+  console.error('Set ADMIN_EMAIL and ADMIN_PASSWORD or pass --admin-email and --admin-password.');
+  process.exit(1);
+}
 const PASSWORD = args.password || 'Demo@SmartRecruit2026';
 const DOMAIN = 'demo.smartrecruit.test';
 

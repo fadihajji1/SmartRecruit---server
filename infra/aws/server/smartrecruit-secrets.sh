@@ -21,7 +21,8 @@ jq -n \
   --arg admin "$(get admin-password)" \
   --arg mu "$(get minio-root-user)" \
   --arg mp "$(get minio-root-password)" \
-  '{secrets: {jwtSecret: $jwt, postgresPassword: $pg, adminPassword: $admin, minioRootUser: $mu, minioRootPassword: $mp}}' \
+  --arg ml "$(get cv-ml-api-key)" \
+  '{secrets: {jwtSecret: $jwt, postgresPassword: $pg, adminPassword: $admin, minioRootUser: $mu, minioRootPassword: $mp, cvMlApiKey: $ml}}' \
   > $STATE/secrets/app.json
 HTPASSWD="admin:$(openssl passwd -apr1 "$(get kibana-password)")"
 jq -n --arg h "$HTPASSWD" '{kibana: {htpasswd: $h}}' > $STATE/secrets/logging.json

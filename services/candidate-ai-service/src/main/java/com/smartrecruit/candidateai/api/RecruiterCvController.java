@@ -65,4 +65,15 @@ public class RecruiterCvController {
         headers.setContentLength(cv.contents().length);
         return ResponseEntity.ok().headers(headers).body(cv.contents());
     }
+
+    @GetMapping("/applications/{applicationId}/ai-score")
+    @Operation(summary = "AI/SLM score for a candidate application against its job")
+    public java.util.Map<String, Object> applicationAiScore(@AuthenticationPrincipal Jwt jwt,
+            @PathVariable UUID applicationId, @org.springframework.web.bind.annotation.RequestParam UUID jobId) {
+        RecruitmentFeignClient.ApplicationView application = recruitment.recruiterApplication(applicationId, jwt.getTokenValue());
+        if (application.candidateId() == null || application.candidateCvId() == null) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "No CV is attached to this application");
+        }
+        return service.scoreApplicationCv(application.candidateId(), application.candidateCvId(), jobId);
+    }
 }

@@ -11,4 +11,5 @@ public interface CandidateCvRepository extends JpaRepository<CandidateCv, UUID> 
     List<CandidateCv> findAllByCandidateIdAndStatusOrderByUploadedAtDesc(UUID candidateId, CvStatus status);
     Optional<CandidateCv> findByIdAndCandidateIdAndStatus(UUID id, UUID candidateId, CvStatus status);
     boolean existsByCandidateIdAndSha256AndStatus(UUID candidateId, String sha256, CvStatus status);
+    boolean existsByIdAndCandidateIdAndStatus(UUID id, UUID candidateId, CvStatus status);
 }

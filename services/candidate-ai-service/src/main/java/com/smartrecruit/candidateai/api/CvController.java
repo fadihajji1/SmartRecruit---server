@@ -56,6 +56,11 @@ public class CvController {
     @GetMapping("/cvs/{cvId}") @Operation(summary = "Get one of my CV records")
     public CandidateCvResponse get(@AuthenticationPrincipal Jwt jwt, @PathVariable UUID cvId) { return service.get(actorId(jwt), cvId); }
 
+    @GetMapping("/cvs/{cvId}/ownership")
+    public boolean ownsCv(@AuthenticationPrincipal Jwt jwt, @PathVariable UUID cvId) {
+        return service.ownsActiveCv(actorId(jwt), cvId);
+    }
+
     @GetMapping("/cvs/{cvId}/download") @Operation(summary = "Download a private CV")
     public ResponseEntity<byte[]> download(@AuthenticationPrincipal Jwt jwt, @PathVariable UUID cvId) {
         CandidateAiService.DownloadedCv cv = service.download(actorId(jwt), cvId);
@@ -75,7 +80,7 @@ public class CvController {
             @Valid @RequestBody(required = false) CvAnalysisRequest request) { return service.scan(actorId(jwt), cvId, request); }
 
     @GetMapping("/recommendations") @Operation(summary = "Recommend published jobs from my latest CV analysis")
-    public List<RecommendationResponse> recommendations(@AuthenticationPrincipal Jwt jwt) { return service.recommendations(actorId(jwt)); }
+    public List<RecommendationResponse> recommendations(@AuthenticationPrincipal Jwt jwt, @org.springframework.web.bind.annotation.RequestParam(defaultValue = "false") boolean deep) { return service.recommendations(actorId(jwt), deep); }
 
     private UUID actorId(Jwt jwt) {
         String value = jwt.getClaimAsString("user_id");

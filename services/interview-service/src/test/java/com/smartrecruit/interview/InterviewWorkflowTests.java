@@ -1,5 +1,8 @@
 package com.smartrecruit.interview;
 
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.when;
 import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.jwt;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
@@ -15,15 +18,21 @@ import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.http.MediaType;
+import org.springframework.test.context.bean.override.mockito.MockitoBean;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.request.RequestPostProcessor;
 import org.springframework.boot.webmvc.test.autoconfigure.AutoConfigureMockMvc;
+
+import com.smartrecruit.interview.client.RecruitmentClient;
 
 @SpringBootTest(properties = "identity.jwt.secret=local-test-secret-key-at-least-32-characters")
 @AutoConfigureMockMvc
 class InterviewWorkflowTests {
     @Autowired
     private MockMvc mockMvc;
+
+    @MockitoBean
+    private RecruitmentClient recruitmentClient;
 
     @Test
     void recruiterCreatesCandidateRequestsAndRecruiterApprovesDelay() throws Exception {
@@ -33,6 +42,9 @@ class InterviewWorkflowTests {
         UUID jobId = UUID.randomUUID();
         Instant scheduledAt = Instant.now().plusSeconds(3600).truncatedTo(ChronoUnit.SECONDS);
         Instant proposedAt = scheduledAt.plusSeconds(3600);
+
+        when(recruitmentClient.recruiterApplication(eq(applicationId), any()))
+                .thenReturn(new RecruitmentClient.ApplicationSummary(applicationId, jobId, candidateId, "Backend Engineer", "Candidate", "ACCEPTED"));
 
         String createResponse = mockMvc.perform(post("/api/v1/recruiter/interviews")
                 .with(jwtFor(recruiterId, "RECRUITER"))

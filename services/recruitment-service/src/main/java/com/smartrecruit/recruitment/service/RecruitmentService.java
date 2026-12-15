@@ -12,6 +12,13 @@ import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.server.ResponseStatusException;
+import org.springframework.web.multipart.MultipartFile;
+import org.springframework.core.io.Resource;
+import org.springframework.core.io.FileSystemResource;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
+import java.util.Locale;
 
 import com.smartrecruit.recruitment.dto.AdminBusinessRequest;
 import com.smartrecruit.recruitment.dto.ApplicationResponse;
@@ -36,6 +43,8 @@ import com.smartrecruit.recruitment.repository.ApplicationRepository;
 import com.smartrecruit.recruitment.repository.BusinessMemberRepository;
 import com.smartrecruit.recruitment.repository.BusinessRepository;
 import com.smartrecruit.recruitment.repository.JobOfferRepository;
+import com.smartrecruit.recruitment.repository.JobPostReactionRepository;
+import com.smartrecruit.recruitment.model.JobPostReaction;
 
 @Service
 @Transactional(readOnly = true)
@@ -46,34 +55,50 @@ public class RecruitmentService {
 	private final BusinessMemberRepository businessMemberRepository;
 	private final JobOfferRepository jobOfferRepository;
 	private final ApplicationRepository applicationRepository;
+	private final JobPostReactionRepository reactionRepository;
 	private final DomainEventPublisher events;
+	private final CvOwnershipVerifier cvOwnershipVerifier;
+	private static final long MAX_IMAGE_BYTES = 2L * 1024 * 1024;
 
 	public RecruitmentService(
 			BusinessRepository businessRepository,
 			BusinessMemberRepository businessMemberRepository,
 			JobOfferRepository jobOfferRepository,
 			ApplicationRepository applicationRepository,
-			DomainEventPublisher events) {
+			JobPostReactionRepository reactionRepository,
+			DomainEventPublisher events,
+			CvOwnershipVerifier cvOwnershipVerifier) {
 		this.businessRepository = businessRepository;
 		this.businessMemberRepository = businessMemberRepository;
 		this.jobOfferRepository = jobOfferRepository;
 		this.applicationRepository = applicationRepository;
+		this.reactionRepository = reactionRepository;
 		this.events = events;
+		this.cvOwnershipVerifier = cvOwnershipVerifier;
 	}
 
 	// ------------------------------------------------------------------ public jobs
 
 	public Page<JobResponse> searchPublicJobs(
 			String query, String location, String contractType, Pageable pageable) {
+		return searchPublicJobs(query, location, contractType, pageable, null);
+	}
+
+	public Page<JobResponse> searchPublicJobs(
+			String query, String location, String contractType, Pageable pageable, UUID candidateId) {
 		return jobOfferRepository.searchPublicJobs(
 				JobStatus.OPEN, blankToEmpty(query), blankToEmpty(location), blankToEmpty(contractType),
 				withDefaultSort(pageable))
-				.map(job -> toJobResponse(job, null));
+				.map(job -> toJobResponse(job, null, candidateId));
 	}
 
 	public JobResponse getPublicJob(UUID jobId) {
+		return getPublicJob(jobId, null);
+	}
+
+	public JobResponse getPublicJob(UUID jobId, UUID candidateId) {
 		return jobOfferRepository.findByIdAndStatus(jobId, JobStatus.OPEN)
-				.map(job -> toJobResponse(job, null))
+				.map(job -> toJobResponse(job, null, candidateId))
 				.orElseThrow(() -> notFound("Open job not found"));
 	}
 
@@ -128,6 +153,7 @@ public class RecruitmentService {
 		}
 		JobOffer job = jobOfferRepository.save(new JobOffer(business, recruiterId, request.title().trim(),
 				request.description(), request.location(), request.contractType()));
+		job.update(null, null, null, null, request.postText());
 		publishJobEvent("JOB_PUBLISHED", job);
 		return toJobResponse(job, 0L);
 	}
@@ -143,7 +169,7 @@ public class RecruitmentService {
 		if (job.getStatus() == JobStatus.DELETED) {
 			throw new ResponseStatusException(HttpStatus.CONFLICT, "Deleted jobs cannot be updated");
 		}
-		job.update(request.title(), request.description(), request.location(), request.contractType());
+		job.update(request.title(), request.description(), request.location(), request.contractType(), request.postText());
 		job = jobOfferRepository.save(job);
 		publishJobEvent("JOB_UPDATED", job);
 		return toJobResponse(job, countApplications(job));
@@ -184,13 +210,64 @@ public class RecruitmentService {
 		publishJobEvent("JOB_DELETED", job);
 	}
 
+	@Transactional
+	public String uploadJobImage(UUID jobId, UUID recruiterId, MultipartFile file) {
+		JobOffer job = requireRecruiterJob(jobId, recruiterId);
+		if (file == null || file.isEmpty() || file.getSize() > MAX_IMAGE_BYTES) throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Image must be under 2 MB");
+		String type = file.getContentType() == null ? "" : file.getContentType().toLowerCase(Locale.ROOT);
+		String ext = switch (type) { case "image/jpeg" -> "jpg"; case "image/png" -> "png"; case "image/webp" -> "webp"; default -> throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Only JPEG, PNG or WebP images are supported"); };
+		try {
+			byte[] bytes = file.getBytes();
+			boolean valid = ext.equals("jpg") ? bytes.length >= 3 && (bytes[0] & 255) == 255 && (bytes[1] & 255) == 216 && (bytes[2] & 255) == 255
+					: ext.equals("png") ? bytes.length >= 8 && bytes[0] == (byte) 137 && bytes[1] == 80 && bytes[2] == 78 && bytes[3] == 71
+					: bytes.length >= 12 && bytes[0] == 'R' && bytes[1] == 'I' && bytes[2] == 'F' && bytes[3] == 'F' && bytes[8] == 'W' && bytes[9] == 'E' && bytes[10] == 'B' && bytes[11] == 'P';
+			if (!valid) throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Image content does not match its file type");
+			Path dir = Paths.get("uploads", "jobs").toAbsolutePath().normalize(); Files.createDirectories(dir);
+			String name = jobId + "-" + UUID.randomUUID() + "." + ext; Files.write(dir.resolve(name), bytes);
+			String old = job.getImageUrl(); job.setImageUrl("/api/v1/jobs/" + jobId + "/image"); jobOfferRepository.save(job); publishJobEvent("JOB_UPDATED", job);
+			if (old != null && old.startsWith("/api/v1/jobs/")) { try (var oldFiles = Files.list(dir)) { oldFiles.filter(path -> path.getFileName().toString().startsWith(jobId + "-") && !path.getFileName().toString().equals(name)).forEach(path -> { try { Files.deleteIfExists(path); } catch (java.io.IOException ignored) { } }); } catch (java.io.IOException ignored) { } }
+			return job.getImageUrl();
+		} catch (java.io.IOException e) { throw new ResponseStatusException(HttpStatus.INTERNAL_SERVER_ERROR, "Image could not be stored"); }
+	}
+
+	@Transactional
+	public void deleteJobImage(UUID jobId, UUID recruiterId) {
+		JobOffer job = requireRecruiterJob(jobId, recruiterId); job.setImageUrl(null); jobOfferRepository.save(job); try (var files = Files.list(Paths.get("uploads", "jobs").toAbsolutePath().normalize())) { files.filter(path -> path.getFileName().toString().startsWith(jobId + "-")).forEach(path -> { try { Files.deleteIfExists(path); } catch (java.io.IOException ignored) { } }); } catch (java.io.IOException ignored) { } publishJobEvent("JOB_UPDATED", job);
+	}
+
+	public Resource getPublicJobImage(UUID jobId) {
+		JobOffer job = jobOfferRepository.findByIdAndStatus(jobId, JobStatus.OPEN).orElseThrow(() -> notFound("Open job not found"));
+		if (job.getImageUrl() == null) throw notFound("Job image not found");
+		try (var files = Files.list(Paths.get("uploads", "jobs").toAbsolutePath().normalize())) {
+			Path image = files.filter(path -> path.getFileName().toString().startsWith(jobId + "-")).findFirst().orElseThrow(() -> notFound("Job image not found"));
+			return new FileSystemResource(image);
+		} catch (java.io.IOException e) { throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Job image not found"); }
+	}
+
+	@Transactional
+	public Map<String, Object> reactToJob(UUID jobId, UUID userId) {
+		JobOffer job = jobOfferRepository.findByIdAndStatus(jobId, JobStatus.OPEN).orElseThrow(() -> notFound("Open job not found"));
+		boolean liked = reactionRepository.findByJob_IdAndUserId(jobId, userId).isPresent();
+		if (!liked) reactionRepository.save(new JobPostReaction(job, userId));
+		return Map.of("liked", true, "reactionCount", reactionRepository.countByJob_Id(jobId));
+	}
+
+	@Transactional
+	public Map<String, Object> removeJobReaction(UUID jobId, UUID userId) {
+		reactionRepository.findByJob_IdAndUserId(jobId, userId).ifPresent(reactionRepository::delete);
+		return Map.of("liked", false, "reactionCount", reactionRepository.countByJob_Id(jobId));
+	}
+
 	// ------------------------------------------------------------------ applications
 
 	@Transactional
 	public ApplicationResponse createApplication(UUID candidateId, String candidateName, String candidateEmail,
-			CreateApplicationRequest request) {
+			String bearerToken, CreateApplicationRequest request) {
 		if (request.jobId() == null || request.candidateCvId() == null) {
 			throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "jobId and candidateCvId are required");
+		}
+		if (!cvOwnershipVerifier.belongsToCandidate(request.candidateCvId(), bearerToken)) {
+			throw new ResponseStatusException(HttpStatus.FORBIDDEN, "CV does not belong to this candidate");
 		}
 		JobOffer job = jobOfferRepository.findByIdAndStatus(request.jobId(), JobStatus.OPEN)
 				.orElseThrow(() -> notFound("Open job not found"));
@@ -394,6 +471,8 @@ public class RecruitmentService {
 		payload.put("description", job.getDescription());
 		payload.put("location", job.getLocation());
 		payload.put("contractType", job.getContractType());
+		payload.put("postText", job.getPostText());
+		payload.put("imageUrl", job.getImageUrl());
 		payload.put("status", job.getStatus().name());
 		events.enqueue(type, job.getId(), payload);
 	}
@@ -418,12 +497,17 @@ public class RecruitmentService {
 	}
 
 	private JobResponse toJobResponse(JobOffer job, Long applicationCount) {
+		return toJobResponse(job, applicationCount, null);
+	}
+
+	private JobResponse toJobResponse(JobOffer job, Long applicationCount, UUID candidateId) {
 		Business business = job.getBusiness();
 		return new JobResponse(job.getId(), business.getId(), job.getCreatedByUserId(), job.getTitle(),
 				job.getDescription(), job.getLocation(), job.getContractType(), job.getStatus().name(),
 				job.getCreatedAt(), job.getUpdatedAt(), business.getName(), business.getIndustry(),
 				business.getCity(), business.getCountry(), business.getWebsite(), business.getDescription(),
-				applicationCount);
+				job.getPostText(), job.getImageUrl(), business.getName(), business.getIndustry(), null,
+				reactionRepository.countByJob_Id(job.getId()), candidateId != null && reactionRepository.findByJob_IdAndUserId(job.getId(), candidateId).isPresent(), applicationCount);
 	}
 
 	private BusinessResponse toBusinessResponse(Business business) {

@@ -7,6 +7,7 @@ import java.util.Arrays;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
+import java.text.Normalizer;
 import java.util.Set;
 import java.util.regex.Pattern;
 import org.springframework.stereotype.Component;
@@ -21,20 +22,27 @@ public class HeuristicResumeAnalysisProvider implements ResumeAnalysisProvider {
     @Override
     public ResumeAnalysis analyze(String resumeText, String jobDescription) {
         String normalizedResume = normalize(resumeText);
+        String sectionText = normalizeForSections(resumeText);
         List<String> skills = SKILL_CATALOG.stream().filter(skill -> contains(normalizedResume, skill)).toList();
         List<String> targetKeywords = keywords(jobDescription);
         List<String> matched = targetKeywords.stream().filter(keyword -> contains(normalizedResume, keyword)).toList();
         List<String> missing = targetKeywords.stream().filter(keyword -> !contains(normalizedResume, keyword)).limit(12).toList();
         List<String> suggestions = new ArrayList<>();
         if (resumeText.length() < 900) suggestions.add("Add measurable achievements and more detail about your recent work.");
-        if (!normalizedResume.contains("education")) suggestions.add("Add a clearly labeled education section.");
-        if (!normalizedResume.contains("experience")) suggestions.add("Add a clearly labeled work experience section.");
+        boolean hasEducation = containsAny(sectionText, "education", "formation");
+        boolean hasExperience = containsAny(sectionText, "experience", "experience professionnelle", "parcours");
+        boolean hasSkills = containsAny(sectionText, "skills", "competences");
+        if (!hasEducation) suggestions.add("Add a clearly labeled education section.");
+        if (!hasExperience) suggestions.add("Add a clearly labeled work experience section.");
         if (!normalizedResume.matches("(?s).*\\b[\\w.%+-]+@[\\w.-]+\\.[a-z]{2,}\\b.*")) suggestions.add("Include a professional email address in the contact section.");
         if (!missing.isEmpty()) suggestions.add("Where accurate, include relevant job terms: " + String.join(", ", missing.stream().limit(6).toList()) + ".");
         if (suggestions.isEmpty()) suggestions.add("Keep the resume focused on measurable outcomes and tailor the summary to the target role.");
 
         int sectionCount = 0;
-        for (String section : List.of("experience", "education", "skills", "projects")) if (normalizedResume.contains(section)) sectionCount++;
+        if (hasExperience) sectionCount++;
+        if (hasEducation) sectionCount++;
+        if (hasSkills) sectionCount++;
+        if (sectionText.contains("projects") || sectionText.contains("projets")) sectionCount++;
         double lengthScore = Math.min(20, Math.max(0, resumeText.length() / 120.0));
         double structureScore = sectionCount * 10.0;
         double contactScore = normalizedResume.matches("(?s).*\\b[\\w.%+-]+@[\\w.-]+\\.[a-z]{2,}\\b.*") ? 10.0 : 0.0;
@@ -60,4 +68,17 @@ public class HeuristicResumeAnalysisProvider implements ResumeAnalysisProvider {
     }
 
     private static String normalize(String value) { return value == null ? "" : value.toLowerCase(Locale.ROOT).replaceAll("\\s+", " "); }
+
+    private static String normalizeForSections(String value) {
+        return Normalizer.normalize(normalize(value), Normalizer.Form.NFD)
+            .replaceAll("\\p{M}+", "").replaceAll("[^a-z0-9]+", " ").trim();
+    }
+
+    private static boolean containsAny(String text, String... sectionNames) {
+        for (String section : sectionNames) {
+            String normalizedSection = normalizeForSections(section);
+            if (text.matches("(?s).*\\b" + Pattern.quote(normalizedSection) + "\\b.*")) return true;
+        }
+        return false;
+    }
 }

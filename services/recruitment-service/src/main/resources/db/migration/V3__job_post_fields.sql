@@ -1,0 +1,2 @@
+ALTER TABLE job_offers ADD COLUMN post_text VARCHAR(3000);
+ALTER TABLE job_offers ADD COLUMN image_url VARCHAR(512);

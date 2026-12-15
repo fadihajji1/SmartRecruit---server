@@ -1,4 +1,4 @@
-# SmartRecruit — Local Setup and Testing Guide
+﻿# SmartRecruit â€” Local Setup and Testing Guide
 
 ## 1. Project Overview
 
@@ -28,13 +28,15 @@ cd <REPOSITORY_FOLDER>
 
 ## 4. Configure Environment Variables
 
-Copy `.env.example` to `.env` in the project root. The example includes the default credentials and all configurable port settings.
+Copy `.env.example` to `.env` in the project root. The example includes local development credentials and all configurable port settings.
 
 ```powershell
 Copy-Item .env.example .env
 ```
 
 When a port is already in use, change its corresponding setting in `.env`. For the gateway and identity service, `API_GATEWAY_PORT` and `IDENTITY_SERVICE_PORT` set both the application port and its host mapping. Other application `*_SERVICE_PORT` settings configure service destinations inside the Docker network.
+
+CV text sent for analysis is capped at **500,000 characters** in both candidate-ai-service and cv-ml-service. The candidate service truncates extracted text at that limit; the Python service accepts up to the same limit.
 
 ### generate jwt secret
 
@@ -57,6 +59,10 @@ Important: Use a randomly generated JWT secret. Never commit `.env` or share pro
 
 ## 5. Build and Start the Project
 
+### Local run
+
+Use Java 25. From `SmartRecruit---server-master`, `run-all.bat` builds the backend and frontend before starting the local stack. From the workspace root, `launch-backend-nobuild.bat` starts the backend without rebuilding. Start the ML service separately from the workspace root with `start-ml-service.bat`; it serves on port 8000. Sign in to the local administrator account with the `ADMIN_EMAIL` and `ADMIN_PASSWORD` values in `.env` (do not copy credentials into documentation or source control). Recruiters can add optional LinkedIn-style post text and upload a JPEG, PNG, or WebP image up to 2 MB to a job post.
+
 Docker Compose starts : Configured databases, Redis, Kafka, Kafka UI, MinIO, pgAdmin, Identity Service, and API Gateway.
 Docker Compose manages both infrastructure services and application microservices.
 
@@ -68,13 +74,13 @@ Open PowerShell in the project root.
 > - `docker compose up -d`: Starts only the infrastructure containers.
 > - `docker compose --profile app up -d`: Starts all containers, building and running the application services alongside infrastructure.
 
-### Step 1 — Start application images from dockerfile (for development only)
+### Step 1 â€” Start application images from dockerfile (for development only)
 
 ```powershell
 #### start all containers without building images
 docker compose --profile app up -d
 
-# or — Start the services without build
+# or â€” Start the services without build
 docker compose up -d --no-build
 ```
 
@@ -82,17 +88,17 @@ docker compose up -d --no-build
 
 > docker compose --profile app up -d
 
-### Step 2 — Build the services (only for deploying to Kubernetes)
+### Step 2 â€” Build the services (only for deploying to Kubernetes)
 
 ```powershell
 # Build services
 docker compose build
 
-### or — Start all containers and build application services with profile "app"
+### or â€” Start all containers and build application services with profile "app"
 docker compose --profile app up -d --build
 ```
 
-### Step 3 — Check container status
+### Step 3 â€” Check container status
 
 ```powershell
  docker compose ps
@@ -128,7 +134,7 @@ When the containers are running, use these addresses.
 
 ### pgAdmin Server Configuration
 
-When logging into pgAdmin at [http://localhost:5050](http://localhost:5050) (Email: `admin@admin.com`, Password: `admin` or value from `.env`):
+When logging into pgAdmin at [http://localhost:5050](http://localhost:5050), use the credentials configured in `.env`.
 
 > **Note:** Because pgAdmin runs inside the Docker network, use the internal service hostname (e.g. `identity-db`) and port `5432`, **not** `localhost` or mapped host ports.
 
@@ -136,13 +142,13 @@ Register each service database under **Servers > Register > Server...**:
 
 | Service            | General: **Name** | Connection: **Host** | Connection: **Port** | Connection: **Maintenance DB** | Connection: **Username** | Connection: **Password** |
 | :----------------- | :---------------- | :------------------- | :------------------- | :----------------------------- | :----------------------- | :----------------------- |
-| **Identity**       | `Identity DB`     | `identity-db`        | `5432`               | `identity_db`                  | `smartrecruit`           | `postgres`               |
-| **Recruitment**    | `Recruitment DB`  | `recruitment-db`     | `5432`               | `recruitment_db`               | `smartrecruit`           | `postgres`               |
-| **Candidate / AI** | `Candidate DB`    | `candidate-db`       | `5432`               | `candidate_db`                 | `smartrecruit`           | `postgres`               |
-| **Subscription**   | `Subscription DB` | `subscription-db`    | `5432`               | `subscription_db`              | `smartrecruit`           | `postgres`               |
-| **Interview**      | `Interview DB`    | `interview-db`       | `5432`               | `interview_db`                 | `smartrecruit`           | `postgres`               |
-| **Notification**   | `Notification DB` | `notification-db`    | `5432`               | `notification_db`              | `smartrecruit`           | `postgres`               |
-| **Analytics**      | `Analytics DB`    | `analytics-db`       | `5432`               | `analytics_db`                 | `smartrecruit`           | `postgres`               |
+| **Identity**       | `Identity DB`     | `identity-db`        | `5432`               | `identity_db`                  | `smartrecruit`           | value from `.env`               |
+| **Recruitment**    | `Recruitment DB`  | `recruitment-db`     | `5432`               | `recruitment_db`               | `smartrecruit`           | value from `.env`               |
+| **Candidate / AI** | `Candidate DB`    | `candidate-db`       | `5432`               | `candidate_db`                 | `smartrecruit`           | value from `.env`               |
+| **Subscription**   | `Subscription DB` | `subscription-db`    | `5432`               | `subscription_db`              | `smartrecruit`           | value from `.env`               |
+| **Interview**      | `Interview DB`    | `interview-db`       | `5432`               | `interview_db`                 | `smartrecruit`           | value from `.env`               |
+| **Notification**   | `Notification DB` | `notification-db`    | `5432`               | `notification_db`              | `smartrecruit`           | value from `.env`               |
+| **Analytics**      | `Analytics DB`    | `analytics-db`       | `5432`               | `analytics_db`                 | `smartrecruit`           | value from `.env`               |
 
 _(Use the `POSTGRES_PASSWORD` from your `.env` file if customized)._
 
@@ -174,14 +180,14 @@ Review the endpoints exposed by the Identity Service.
 
 ### Default Platform Administrator Account
 
-The Identity Service automatically provisions a default platform administrator on startup:
+The Identity Service provisions a platform administrator on startup using the credentials configured in `.env`:
 
-- **Email:** `admin@admin.com` (or the value of `ADMIN_EMAIL` in `.env`)
-- **Password:** `admin` (or the value of `ADMIN_PASSWORD` in `.env`)
+- **Email:** value of `ADMIN_EMAIL` in `.env`
+- **Password:** value of `ADMIN_PASSWORD` in `.env`
 - **Role:** `PLATFORM_ADMINISTRATOR`
 - **Status:** `ACTIVE`
 
-You can use these credentials to log in via `POST /api/v1/auth/login` to obtain an administrator JWT.
+Set a private password in `.env`; the insecure `admin` password is rejected outside the `dev` profile. Never use the example development password outside a local environment.
 
 ---
 
@@ -239,9 +245,9 @@ docker compose --profile app up --build -d
 
 | Command                  | Stops containers | Removes containers | Removes networks | Removes volumes         |
 | ------------------------ | ---------------- | ------------------ | ---------------- | ----------------------- |
-| `docker compose stop`    | ✅               | ❌                 | ❌               | ❌                      |
-| `docker compose down`    | ✅               | ✅                 | ✅               | ❌ (named volumes kept) |
-| `docker compose down -v` | ✅               | ✅                 | ✅               | ✅ (data deleted)       |
+| `docker compose stop`    | âœ…               | âŒ                 | âŒ               | âŒ                      |
+| `docker compose down`    | âœ…               | âœ…                 | âœ…               | âŒ (named volumes kept) |
+| `docker compose down -v` | âœ…               | âœ…                 | âœ…               | âœ… (data deleted)       |
 
 ---
 

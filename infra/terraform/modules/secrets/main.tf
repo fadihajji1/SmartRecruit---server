@@ -30,14 +30,20 @@ resource "random_password" "kibana" {
   special = false
 }
 
+resource "random_password" "cv_ml_api_key" {
+  length  = 48
+  special = false
+}
+
 locals {
-  names = ["jwt-secret", "postgres-password", "admin-password", "minio-root-user", "minio-root-password", "kibana-password"]
+  names = ["jwt-secret", "postgres-password", "admin-password", "minio-root-user", "minio-root-password", "cv-ml-api-key", "kibana-password"]
   values = {
     "jwt-secret"          = random_password.jwt.result
     "postgres-password"   = random_password.postgres.result
     "admin-password"      = random_password.admin.result
     "minio-root-user"     = "smartrecruit"
     "minio-root-password" = random_password.minio.result
+    "cv-ml-api-key"       = random_password.cv_ml_api_key.result
     "kibana-password"     = random_password.kibana.result
   }
 }

@@ -16,6 +16,9 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.RequestPart;
+import org.springframework.web.multipart.MultipartFile;
+import org.springframework.http.MediaType;
 
 import com.smartrecruit.recruitment.dto.CreateJobRequest;
 import com.smartrecruit.recruitment.dto.JobResponse;
@@ -64,7 +67,7 @@ public class RecruiterJobController {
 								}
 								"""))))
 	public ResponseEntity<JobResponse> createJob(
-			@RequestBody CreateJobRequest request, @AuthenticationPrincipal Jwt jwt) {
+			@jakarta.validation.Valid @RequestBody CreateJobRequest request, @AuthenticationPrincipal Jwt jwt) {
 		return ResponseEntity.status(org.springframework.http.HttpStatus.CREATED)
 				.body(recruitmentService.createRecruiterJob(userId(jwt), request));
 	}
@@ -94,7 +97,7 @@ public class RecruiterJobController {
 								"""))))
 	public ResponseEntity<JobResponse> updateJob(
 			@PathVariable UUID jobId,
-			@RequestBody UpdateJobRequest request,
+			@jakarta.validation.Valid @RequestBody UpdateJobRequest request,
 			@AuthenticationPrincipal Jwt jwt) {
 		return ResponseEntity.ok(recruitmentService.updateRecruiterJob(jobId, userId(jwt), request));
 	}
@@ -118,6 +121,17 @@ public class RecruiterJobController {
 	public ResponseEntity<Void> deleteJob(
 			@PathVariable UUID jobId, @AuthenticationPrincipal Jwt jwt) {
 		recruitmentService.deleteRecruiterJob(jobId, userId(jwt));
+		return ResponseEntity.noContent().build();
+	}
+
+	@PostMapping(value = "/{jobId}/image", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
+	public ResponseEntity<String> uploadImage(@PathVariable UUID jobId, @RequestPart("file") MultipartFile file, @AuthenticationPrincipal Jwt jwt) {
+		return ResponseEntity.ok(recruitmentService.uploadJobImage(jobId, userId(jwt), file));
+	}
+
+	@DeleteMapping("/{jobId}/image")
+	public ResponseEntity<Void> deleteImage(@PathVariable UUID jobId, @AuthenticationPrincipal Jwt jwt) {
+		recruitmentService.deleteJobImage(jobId, userId(jwt));
 		return ResponseEntity.noContent().build();
 	}
 

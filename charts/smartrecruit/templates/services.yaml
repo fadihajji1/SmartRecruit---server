@@ -87,6 +87,13 @@ spec:
                   name: {{ $.Values.secrets.name }}
                   key: minio-root-password
             {{- end }}
+            {{- if eq $name "candidate-ai-service" }}
+            - name: CV_ML_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: {{ $.Values.secrets.name }}
+                  key: cv-ml-api-key
+            {{- end }}
             {{- range $key, $value := $svc.env }}
             - name: {{ $key }}
               value: {{ $value | quote }}

@@ -47,6 +47,12 @@ public class JobOffer {
 	@Column(name = "contract_type", length = 50)
 	private String contractType;
 
+	@Column(name = "post_text", length = 3000)
+	private String postText;
+
+	@Column(name = "image_url", length = 512)
+	private String imageUrl;
+
 	@Enumerated(EnumType.STRING)
 	@Column(nullable = false, length = 20)
 	private JobStatus status = JobStatus.OPEN;
@@ -70,12 +76,15 @@ public class JobOffer {
 		this.contractType = contractType;
 	}
 
-	public void update(String title, String description, String location, String contractType) {
+	public void update(String title, String description, String location, String contractType, String postText) {
 		if (title != null) this.title = title;
 		if (description != null) this.description = description;
 		if (location != null) this.location = location;
 		if (contractType != null) this.contractType = contractType;
+		if (postText != null) this.postText = postText;
 	}
+
+	public void setImageUrl(String imageUrl) { this.imageUrl = imageUrl; }
 
 	public void close() {
 		if (status != JobStatus.DELETED) status = JobStatus.CLOSED;
@@ -111,6 +120,8 @@ public class JobOffer {
 	public String getDescription() { return description; }
 	public String getLocation() { return location; }
 	public String getContractType() { return contractType; }
+	public String getPostText() { return postText; }
+	public String getImageUrl() { return imageUrl; }
 	public JobStatus getStatus() { return status; }
 	public Instant getCreatedAt() { return createdAt; }
 	public Instant getUpdatedAt() { return updatedAt; }

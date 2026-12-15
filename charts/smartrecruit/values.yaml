@@ -3,7 +3,7 @@
 global:
   # Registry prefix for the images ("" = images already on the node, e.g. loaded with `kind load docker-image`).
   imageRegistry: ""
-  # Tag of the eight backend images (the commit SHA in CI). The web app has its own tag: frontend.image.tag.
+  # Tag of backend images (the commit SHA in CI). The web app has its own tag: frontend.image.tag.
   imageTag: latest
   imagePullPolicy: IfNotPresent
   imagePullSecrets: []
@@ -40,8 +40,18 @@ secrets:
   jwtSecret: ""          # at least 32 characters
   postgresPassword: ""   # only used when PostgreSQL first initialises its disk; changing it later needs ALTER USER
   adminPassword: ""      # first administrator, created by identity-service at start-up
+  cvMlApiKey: ""         # key shared by candidate-ai-service and cv-ml-service
   minioRootUser: smartrecruit
   minioRootPassword: ""
+
+cvMl:
+  enabled: true
+  image:
+    repository: smartrecruit/cv-ml-service
+    tag: ""
+  resources:
+    requests: {cpu: 100m, memory: 256Mi}
+    limits: {memory: 1Gi}
 
 defaults:
   resources:
@@ -64,12 +74,15 @@ services:
   recruitment-service:
     dbEnvPrefix: RECRUITMENT
     db: recruitment_db
+    env:
+      CANDIDATE_AI_SERVICE_URL: http://candidate-ai-service:8080
   candidate-ai-service:
     dbEnvPrefix: CANDIDATE_AI
     db: candidate_db
     minio: true
     env:
       RECRUITMENT_SERVICE_URL: http://recruitment-service:8080
+      CV_ML_SERVICE_URL: http://cv-ml-service:8000
   subscription-service:
     dbEnvPrefix: SUBSCRIPTION
     db: subscription_db

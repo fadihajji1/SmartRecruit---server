@@ -30,8 +30,8 @@ identity:
     expiration: PT1H
 
   admin:
-    email: ${ADMIN_EMAIL:admin@admin.com}
-    password: ${ADMIN_PASSWORD:admin}
+    email: ${ADMIN_EMAIL:}
+    password: ${ADMIN_PASSWORD:}
     reset-password: ${ADMIN_RESET_PASSWORD:false}
 
   storage:

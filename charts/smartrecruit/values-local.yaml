@@ -16,6 +16,7 @@ secrets:
   jwtSecret: local-dev-jwt-secret-change-me-0123456789abcdefghijklmnop
   postgresPassword: smartrecruit-local
   adminPassword: Admin@SmartRecruit2026
+  cvMlApiKey: local-dev-cv-ml-api-key-change-me
   minioRootUser: smartrecruit
   minioRootPassword: smartrecruit-local-minio
 frontend:

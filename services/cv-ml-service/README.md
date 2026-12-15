@@ -5,9 +5,9 @@ A standalone Python/FastAPI microservice that adds a genuine, explainable NLP/ML
 ## What it does
 
 - Receives extracted CV text and a target job description (the existing Java service already extracts uploaded files with Apache Tika).
-- Learns TF-IDF vocabulary and inverse-document-frequency weights from the CV/job pair.
+- Fits TF-IDF vocabulary and inverse-document-frequency weights on a fixed, versioned reference corpus plus the submitted job description. If the corpus file is missing, it falls back to fitting on the submitted CV/job pair.
 - Computes cosine similarity between the two TF-IDF vectors.
-- Detects skills from an explicit, extendable English/French skill ontology.
+- Detects skills from the versioned `app/resources/skills.json` English/French ontology and returns matched resume phrases as evidence.
 - Calculates job-skill coverage and returns matched/missing skills, strengths and improvement areas.
 - Exposes model information and a health endpoint.
 
@@ -34,6 +34,12 @@ uvicorn app.main:app --reload --port 8000
 
 Swagger UI: http://localhost:8000/docs
 
+Set `CV_ML_TEXT_WEIGHT` to a number from `0` to `1` to configure the text score share (default `0.75`); the remaining share is assigned to skill coverage. Invalid values stop startup. The response returns both weights and a `score_basis` clarification: this score measures textual alignment, not hiring probability. Model info and evaluate responses expose the reference corpus version.
+
+## Evaluation
+
+Run the illustrative labeled-pairs ranking harness from this directory with `python evaluate_model.py`. It calls the scoring function directly and reports Recall@3 and NDCG@3. Extend `tests/labeled_pairs.csv` with more `query_id` groups, one CV paired with several job descriptions, and human relevance grades from 0 (unrelated) to 3 (highly relevant). This small illustrative dataset is not a validation of hiring outcomes.
+
 ## API
 
 ### Health
@@ -54,7 +60,7 @@ Request:
 }
 ```
 
-Optional internal-service authentication: set `CV_ML_API_KEY` on the service and send the same value in the `X-API-Key` header. If the environment variable is not set, API-key checking is disabled (suitable only for local development).
+Internal-service authentication: set `CV_ML_API_KEY` on the service and send the same value in the `X-API-Key` header. For local development without a key, explicitly set `DEV_MODE=true`; the service otherwise refuses to start.
 
 ## Docker
 

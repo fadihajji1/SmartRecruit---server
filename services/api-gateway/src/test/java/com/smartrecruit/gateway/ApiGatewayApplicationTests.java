@@ -30,6 +30,8 @@ class ApiGatewayApplicationTests {
 				"candidate-ai-service",
 				"subscription-service",
 				"interview-service",
+				"interview-rooms",
+				"recruiter-application-cv",
 				"notification-service",
 				"analytics-service");
 	}

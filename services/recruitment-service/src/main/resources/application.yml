@@ -1,4 +1,8 @@
 spring:
+  servlet:
+    multipart:
+      max-file-size: 2MB
+      max-request-size: 2MB
   application:
     name: recruitment-service
 
@@ -30,6 +34,9 @@ identity:
 recruitment:
   events:
     topic: ${DOMAIN_EVENTS_TOPIC:smartrecruit.domain-events}
+
+candidate-ai:
+  base-url: ${CANDIDATE_AI_SERVICE_URL:http://localhost:8091}
 
 management:
   endpoints:

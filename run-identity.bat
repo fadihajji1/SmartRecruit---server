@@ -1,14 +1,16 @@
 @echo off
-cd /d "C:\Users\boufa\OneDrive - Ministere de l'Enseignement Superieur et de la Recherche Scientifique\Bureau\smart recruter\SmartRecruit---server-master\services\identity-service"
+cd /d "%~dp0"
+if exist .env for /f "usebackq eol=# tokens=1,* delims==" %%A in (".env") do if not "%%B"=="" set "%%A=%%B"
 set POSTGRES_PASSWORD=postgres
 set JWT_SECRET=replace_with_a_generated_random_secret
 set JWT_ISSUER=smartrecruit-identity
-set ADMIN_EMAIL=admin@admin.com
-set ADMIN_PASSWORD=admin
+if not defined ADMIN_EMAIL set ADMIN_EMAIL=admin@gmail.com
+if not defined ADMIN_PASSWORD set ADMIN_PASSWORD=admin123
 set MINIO_ROOT_USER=smartrecruitMinio
 set MINIO_ROOT_PASSWORD=SmartRecruitLocalMinio_2026
 set MINIO_BUCKET=smartrecruit-private
 set MINIO_CV_BUCKET=smartrecruit-cvs
 set DOMAIN_EVENTS_TOPIC=smartrecruit.domain-events
 if defined JAVA_HOME set "PATH=%JAVA_HOME%\bin;%PATH%"
+cd /d "%~dp0services\identity-service"
 java -jar target\identity-service-0.0.1-SNAPSHOT.jar

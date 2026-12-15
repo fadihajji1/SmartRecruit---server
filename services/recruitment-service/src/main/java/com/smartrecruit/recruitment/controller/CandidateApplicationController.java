@@ -57,7 +57,8 @@ public class CandidateApplicationController {
 								"""))))
 	public ApplicationResponse apply(
 			@Valid @RequestBody CreateApplicationRequest request, @AuthenticationPrincipal Jwt jwt) {
-		return recruitmentService.createApplication(userId(jwt), jwt.getClaimAsString("name"), jwt.getSubject(), request);
+		return recruitmentService.createApplication(userId(jwt), jwt.getClaimAsString("name"), jwt.getSubject(),
+				jwt.getTokenValue(), request);
 	}
 
 	@GetMapping("/candidate/applications")

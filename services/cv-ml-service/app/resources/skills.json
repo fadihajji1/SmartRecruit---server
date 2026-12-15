@@ -1,0 +1,405 @@
+{
+  "version": "skills-v1",
+  "skills": [
+    {
+      "canonical": "Python",
+      "aliases": [],
+      "category": "programming",
+      "requirement": "required"
+    },
+    {
+      "canonical": "Java",
+      "aliases": [],
+      "category": "programming",
+      "requirement": "required"
+    },
+    {
+      "canonical": "C#",
+      "aliases": [
+        "C sharp",
+        "CSharp"
+      ],
+      "category": "programming",
+      "requirement": "required"
+    },
+    {
+      "canonical": "JavaScript",
+      "aliases": [
+        "JS"
+      ],
+      "category": "programming",
+      "requirement": "required"
+    },
+    {
+      "canonical": "TypeScript",
+      "aliases": [],
+      "category": "programming",
+      "requirement": "required"
+    },
+    {
+      "canonical": "C++",
+      "aliases": [],
+      "category": "programming",
+      "requirement": "required"
+    },
+    {
+      "canonical": "PHP",
+      "aliases": [],
+      "category": "programming",
+      "requirement": "required"
+    },
+    {
+      "canonical": "SQL",
+      "aliases": [
+        "Structured Query Language",
+        "SGBD",
+        "PL/SQL"
+      ],
+      "category": "data",
+      "requirement": "required"
+    },
+    {
+      "canonical": "Spring Boot",
+      "aliases": [
+        "Spring Framework"
+      ],
+      "category": "framework",
+      "requirement": "required"
+    },
+    {
+      "canonical": "FastAPI",
+      "aliases": [],
+      "category": "framework",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Django",
+      "aliases": [],
+      "category": "framework",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Flask",
+      "aliases": [],
+      "category": "framework",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": ".NET",
+      "aliases": [
+        "dotnet",
+        "ASP.NET"
+      ],
+      "category": "framework",
+      "requirement": "required"
+    },
+    {
+      "canonical": "Angular",
+      "aliases": [],
+      "category": "framework",
+      "requirement": "required"
+    },
+    {
+      "canonical": "React",
+      "aliases": [
+        "React.js"
+      ],
+      "category": "framework",
+      "requirement": "required"
+    },
+    {
+      "canonical": "Vue.js",
+      "aliases": [
+        "Vue"
+      ],
+      "category": "framework",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Node.js",
+      "aliases": [
+        "NodeJS"
+      ],
+      "category": "framework",
+      "requirement": "required"
+    },
+    {
+      "canonical": "HTML",
+      "aliases": [],
+      "category": "web",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "CSS",
+      "aliases": [],
+      "category": "web",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Flutter",
+      "aliases": [],
+      "category": "framework",
+      "requirement": "required"
+    },
+    {
+      "canonical": "Dart",
+      "aliases": [],
+      "category": "programming",
+      "requirement": "required"
+    },
+    {
+      "canonical": "PostgreSQL",
+      "aliases": [
+        "Postgres"
+      ],
+      "category": "database",
+      "requirement": "required"
+    },
+    {
+      "canonical": "MySQL",
+      "aliases": [],
+      "category": "database",
+      "requirement": "required"
+    },
+    {
+      "canonical": "MongoDB",
+      "aliases": [],
+      "category": "database",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Redis",
+      "aliases": [],
+      "category": "database",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Kafka",
+      "aliases": [
+        "Apache Kafka"
+      ],
+      "category": "data",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Docker",
+      "aliases": [
+        "conteneurisation",
+        "containerization"
+      ],
+      "category": "devops",
+      "requirement": "required"
+    },
+    {
+      "canonical": "Kubernetes",
+      "aliases": [
+        "K8s"
+      ],
+      "category": "devops",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Git",
+      "aliases": [
+        "GitHub",
+        "GitLab"
+      ],
+      "category": "tools",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "CI/CD",
+      "aliases": [
+        "continuous integration",
+        "continuous delivery"
+      ],
+      "category": "devops",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "AWS",
+      "aliases": [
+        "Amazon Web Services"
+      ],
+      "category": "cloud",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Azure",
+      "aliases": [],
+      "category": "cloud",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Machine Learning",
+      "aliases": [
+        "apprentissage automatique"
+      ],
+      "category": "data",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Deep Learning",
+      "aliases": [
+        "apprentissage profond"
+      ],
+      "category": "data",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "NLP",
+      "aliases": [
+        "natural language processing",
+        "traitement du langage naturel"
+      ],
+      "category": "data",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "TensorFlow",
+      "aliases": [],
+      "category": "data",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "PyTorch",
+      "aliases": [],
+      "category": "data",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Scikit-learn",
+      "aliases": [
+        "sklearn"
+      ],
+      "category": "data",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Pandas",
+      "aliases": [],
+      "category": "data",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "NumPy",
+      "aliases": [],
+      "category": "data",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Data Analysis",
+      "aliases": [
+        "data analytics",
+        "analyse de données"
+      ],
+      "category": "data",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Power BI",
+      "aliases": [],
+      "category": "analytics",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Tableau",
+      "aliases": [],
+      "category": "analytics",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Agile",
+      "aliases": [],
+      "category": "methodology",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Scrum",
+      "aliases": [],
+      "category": "methodology",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Project Management",
+      "aliases": [
+        "gestion de projet"
+      ],
+      "category": "management",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "REST API",
+      "aliases": [
+        "REST APIs",
+        "RESTful",
+        "API REST",
+        "Web API",
+        "API web"
+      ],
+      "category": "web",
+      "requirement": "required"
+    },
+    {
+      "canonical": "Microservices",
+      "aliases": [
+        "micro-services",
+        "microservice",
+        "micro services",
+        "architecture microservices"
+      ],
+      "category": "architecture",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Linux",
+      "aliases": [],
+      "category": "systems",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Communication",
+      "aliases": [],
+      "category": "soft-skill",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Leadership",
+      "aliases": [],
+      "category": "soft-skill",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Excel",
+      "aliases": [
+        "Microsoft Excel"
+      ],
+      "category": "tools",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Figma",
+      "aliases": [],
+      "category": "design",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Selenium",
+      "aliases": [],
+      "category": "testing",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Cypress",
+      "aliases": [],
+      "category": "testing",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Terraform",
+      "aliases": [],
+      "category": "devops",
+      "requirement": "preferred"
+    }
+  ]
+}

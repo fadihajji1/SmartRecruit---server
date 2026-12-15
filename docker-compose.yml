@@ -24,7 +24,7 @@ services:
       PGADMIN_DEFAULT_EMAIL: ${PGADMIN_DEFAULT_EMAIL:?Set PGADMIN_DEFAULT_EMAIL in .env}
       PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_DEFAULT_PASSWORD:?Set PGADMIN_DEFAULT_PASSWORD in .env}
     ports:
-      - "5050:80"
+      - "127.0.0.1:5050:80"
     volumes:
       - pgadmin_data:/var/lib/pgadmin
 
@@ -35,7 +35,7 @@ services:
       <<: *postgres-environment
       POSTGRES_DB: identity_db
     ports:
-      - "15433:5432"
+      - "127.0.0.1:15433:5432"
     volumes:
       - identity_postgres_data:/var/lib/postgresql/data
 
@@ -46,7 +46,7 @@ services:
       <<: *postgres-environment
       POSTGRES_DB: recruitment_db
     ports:
-      - "5434:5432"
+      - "127.0.0.1:5434:5432"
     volumes:
       - recruitment_postgres_data:/var/lib/postgresql/data
 
@@ -57,7 +57,7 @@ services:
       <<: *postgres-environment
       POSTGRES_DB: candidate_db
     ports:
-      - "5435:5432"
+      - "127.0.0.1:5435:5432"
     volumes:
       - candidate_postgres_data:/var/lib/postgresql/data
 
@@ -68,7 +68,7 @@ services:
       <<: *postgres-environment
       POSTGRES_DB: subscription_db
     ports:
-      - "5436:5432"
+      - "127.0.0.1:5436:5432"
     volumes:
       - subscription_postgres_data:/var/lib/postgresql/data
 
@@ -79,7 +79,7 @@ services:
       <<: *postgres-environment
       POSTGRES_DB: interview_db
     ports:
-      - "5437:5432"
+      - "127.0.0.1:5437:5432"
     volumes:
       - interview_postgres_data:/var/lib/postgresql/data
 
@@ -90,7 +90,7 @@ services:
       <<: *postgres-environment
       POSTGRES_DB: notification_db
     ports:
-      - "5438:5432"
+      - "127.0.0.1:5438:5432"
     volumes:
       - notification_postgres_data:/var/lib/postgresql/data
 
@@ -101,7 +101,7 @@ services:
       <<: *postgres-environment
       POSTGRES_DB: analytics_db
     ports:
-      - "5439:5432"
+      - "127.0.0.1:5439:5432"
     volumes:
       - analytics_postgres_data:/var/lib/postgresql/data
 
@@ -116,7 +116,7 @@ services:
       - -c
       - redis-server --appendonly yes --requirepass "$$REDIS_PASSWORD"
     ports:
-      - "6380:6379"
+      - "127.0.0.1:6380:6379"
     volumes:
       - redis_data:/data
     healthcheck:
@@ -133,7 +133,7 @@ services:
     hostname: kafka
     restart: unless-stopped
     ports:
-      - "9093:9092"
+      - "127.0.0.1:9093:9092"
     environment:
       CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
       KAFKA_NODE_ID: 1
@@ -169,7 +169,7 @@ services:
       kafka:
         condition: service_healthy
     ports:
-      - "8081:8080"
+      - "127.0.0.1:8081:8080"
     environment:
       DYNAMIC_CONFIG_ENABLED: "true"
       KAFKA_CLUSTERS_0_NAME: smartrecruit-local
@@ -184,8 +184,8 @@ services:
       MINIO_ROOT_USER: ${MINIO_ROOT_USER:?Set MINIO_ROOT_USER in .env}
       MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?Set MINIO_ROOT_PASSWORD in .env}
     ports:
-      - "9002:9000"
-      - "9003:9001"
+      - "127.0.0.1:9002:9000"
+      - "127.0.0.1:9003:9001"
     volumes:
       - minio_data:/data
 
@@ -208,14 +208,14 @@ services:
       IDENTITY_DB_URL: jdbc:postgresql://identity-db:5432/identity_db
       IDENTITY_DB_USERNAME: smartrecruit
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
-      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@admin.com}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@gmail.com}
       ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Set ADMIN_PASSWORD in .env}
       MINIO_ENDPOINT: http://minio:9000
       MINIO_ROOT_USER: ${MINIO_ROOT_USER:?Set MINIO_ROOT_USER in .env}
       MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?Set MINIO_ROOT_PASSWORD in .env}
       MINIO_BUCKET: ${MINIO_BUCKET:-smartrecruit-private}
     ports:
-      - "8082:8080"
+      - "127.0.0.1:8082:8080"
     healthcheck:
       test: ["CMD-SHELL", "wget -qO- http://localhost:8080/actuator/health >/dev/null 2>&1 || curl -fs http://localhost:8080/actuator/health >/dev/null || exit 1"]
       interval: 15s
@@ -247,8 +247,9 @@ services:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
       KAFKA_BOOTSTRAP_SERVERS: kafka:19092
       DOMAIN_EVENTS_TOPIC: ${DOMAIN_EVENTS_TOPIC:-smartrecruit.domain-events}
+      CANDIDATE_AI_SERVICE_URL: http://candidate-ai-service:8080
     ports:
-      - "8090:8080"
+      - "127.0.0.1:8090:8080"
     healthcheck:
       test: ["CMD-SHELL", "wget -qO- http://localhost:8080/actuator/health >/dev/null 2>&1 || curl -fs http://localhost:8080/actuator/health >/dev/null || exit 1"]
       interval: 15s
@@ -285,8 +286,10 @@ services:
       MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?Set MINIO_ROOT_PASSWORD in .env}
       MINIO_CV_BUCKET: ${MINIO_CV_BUCKET:-smartrecruit-cvs}
       RECRUITMENT_SERVICE_URL: http://recruitment-service:8080
+      CV_ML_SERVICE_URL: http://cv-ml-service:8000
+      CV_ML_API_KEY: ${CV_ML_API_KEY:?Set CV_ML_API_KEY in .env}
     ports:
-      - "8091:8080"
+      - "127.0.0.1:8091:8080"
     healthcheck:
       test: ["CMD-SHELL", "wget -qO- http://localhost:8080/actuator/health >/dev/null 2>&1 || curl -fs http://localhost:8080/actuator/health >/dev/null || exit 1"]
       interval: 15s
@@ -300,6 +303,27 @@ services:
         condition: service_healthy
       minio:
         condition: service_started
+      cv-ml-service:
+        condition: service_healthy
+
+  cv-ml-service:
+    profiles: ["app"]
+    build:
+      context: ./services/cv-ml-service
+      dockerfile: Dockerfile
+    container_name: smartrecruit-cv-ml-service
+    restart: unless-stopped
+    environment:
+      CV_ML_API_KEY: ${CV_ML_API_KEY:?Set CV_ML_API_KEY in .env}
+      DEV_MODE: "false"
+    expose:
+      - "8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
 
   subscription-service:
     profiles: ["app"]
@@ -321,7 +345,7 @@ services:
       KAFKA_BOOTSTRAP_SERVERS: kafka:19092
       DOMAIN_EVENTS_TOPIC: ${DOMAIN_EVENTS_TOPIC:-smartrecruit.domain-events}
     ports:
-      - "8092:8080"
+      - "127.0.0.1:8092:8080"
     healthcheck:
       test: ["CMD-SHELL", "wget -qO- http://localhost:8080/actuator/health >/dev/null 2>&1 || curl -fs http://localhost:8080/actuator/health >/dev/null || exit 1"]
       interval: 15s
@@ -355,7 +379,7 @@ services:
       DOMAIN_EVENTS_TOPIC: ${DOMAIN_EVENTS_TOPIC:-smartrecruit.domain-events}
       RECRUITMENT_SERVICE_URL: http://recruitment-service:8080
     ports:
-      - "8093:8080"
+      - "127.0.0.1:8093:8080"
     healthcheck:
       test: ["CMD-SHELL", "wget -qO- http://localhost:8080/actuator/health >/dev/null 2>&1 || curl -fs http://localhost:8080/actuator/health >/dev/null || exit 1"]
       interval: 15s
@@ -388,7 +412,7 @@ services:
       KAFKA_BOOTSTRAP_SERVERS: kafka:19092
       DOMAIN_EVENTS_TOPIC: ${DOMAIN_EVENTS_TOPIC:-smartrecruit.domain-events}
     ports:
-      - "8094:8080"
+      - "127.0.0.1:8094:8080"
     healthcheck:
       test: ["CMD-SHELL", "wget -qO- http://localhost:8080/actuator/health >/dev/null 2>&1 || curl -fs http://localhost:8080/actuator/health >/dev/null || exit 1"]
       interval: 15s
@@ -421,7 +445,7 @@ services:
       KAFKA_BOOTSTRAP_SERVERS: kafka:19092
       DOMAIN_EVENTS_TOPIC: ${DOMAIN_EVENTS_TOPIC:-smartrecruit.domain-events}
     ports:
-      - "8095:8080"
+      - "127.0.0.1:8095:8080"
     healthcheck:
       test: ["CMD-SHELL", "wget -qO- http://localhost:8080/actuator/health >/dev/null 2>&1 || curl -fs http://localhost:8080/actuator/health >/dev/null || exit 1"]
       interval: 15s
@@ -457,7 +481,7 @@ services:
       NOTIFICATION_SERVICE_URL: http://notification-service:8080
       ANALYTICS_SERVICE_URL: http://analytics-service:8080
     ports:
-      - "8080:8080"
+      - "127.0.0.1:8080:8080"
     healthcheck:
       test: ["CMD-SHELL", "wget -qO- http://localhost:8080/actuator/health >/dev/null 2>&1 || curl -fs http://localhost:8080/actuator/health >/dev/null || exit 1"]
       interval: 15s
@@ -489,7 +513,7 @@ services:
     environment:
       API_GATEWAY_HOST: api-gateway:8080
     ports:
-      - "4200:80"
+      - "127.0.0.1:4200:80"
     depends_on:
       api-gateway:
         condition: service_started
@@ -498,7 +522,7 @@ services:
     image: openzipkin/zipkin:3
     container_name: zipkin
     ports:
-      - "9411:9411"
+      - "127.0.0.1:9411:9411"
 
 volumes:
   pgadmin_data:
