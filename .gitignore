@@ -47,6 +47,7 @@ aws-key*.txt
 secrets*.json
 # Python (CV ML service local runtime)
 .venv/
+.venv-gpu/
 __pycache__/
 *.pyc
 

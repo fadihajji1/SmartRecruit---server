@@ -140,7 +140,9 @@ public class CandidateAiService {
         List<JobProjection> openJobs = jobs.findAllByStatusInOrderByUpdatedAtDesc(List.of("OPEN", "PUBLISHED"));
         if (resumeText != null && !resumeText.isBlank()) {
             int maxJobs = Math.min(deep ? 6 : 12, openJobs.size());
-            List<JobProjection> shortlisted = openJobs.stream().limit(maxJobs).toList();
+            // Use the stored CV skills to choose the shortlist before expensive per-job analysis;
+            // recency is only the stable tie-breaker, so a recent unrelated post cannot crowd out a fit.
+            List<JobProjection> shortlisted = shortlistBySkillEvidence(openJobs, skills, maxJobs);
             return shortlisted.stream().map(job -> {
                 try {
                     String jd = ((job.getTitle() == null ? "" : job.getTitle()) + "\n" + (job.getDescription() == null ? "" : job.getDescription())).trim();
@@ -174,7 +176,9 @@ public class CandidateAiService {
         String text = resumeText.length() > 500_000 ? resumeText.substring(0, 500_000) : resumeText;
         List<JobProjection> openJobs = jobs.findAllByStatusInOrderByUpdatedAtDesc(List.of("OPEN", "PUBLISHED"));
         int maxJobs = Math.max(1, Math.min(limit, deep ? 6 : 12));
-        List<JobProjection> shortlisted = openJobs.stream().limit(maxJobs).toList();
+        ResumeAnalysis initial = provider.analyze(text, null, false);
+        List<String> skills = initial.skills() == null ? List.of() : initial.skills();
+        List<JobProjection> shortlisted = shortlistBySkillEvidence(openJobs, skills, maxJobs);
         List<ResumeAnalysis> jobAnalyses = new java.util.ArrayList<>();
         List<RecommendationResponse> matches = shortlisted.stream().map(job -> {
             try {
@@ -193,7 +197,7 @@ public class CandidateAiService {
                 return new RecommendationResponse(job.getJobId(), job.getTitle(), job.getLocation(), fallback.score(), "Estimated match: " + fallback.reason());
             }
         }).sorted(java.util.Comparator.comparing(RecommendationResponse::score).reversed()).limit(maxJobs).toList();
-        ResumeAnalysis base = jobAnalyses.isEmpty() ? provider.analyze(text, null, false) : jobAnalyses.get(0);
+        ResumeAnalysis base = jobAnalyses.isEmpty() ? initial : jobAnalyses.get(0);
         java.util.Map<String, Object> response = new LinkedHashMap<>();
         response.put("extractedText", text.length() > 4000 ? text.substring(0, 4000) + "..." : text);
         response.put("detectedSkills", base.skills() == null ? List.of() : base.skills());
@@ -288,6 +292,14 @@ public class CandidateAiService {
             "Matches skills " + (matches.isEmpty() ? "none" : String.join(", ", matches))
                 + (detailTerms.isEmpty() ? "; no certification, education, or language terms matched" : "; detail evidence " + String.join(", ", detailTerms))
                 + " from your latest CV analysis");
+    }
+
+    private List<JobProjection> shortlistBySkillEvidence(List<JobProjection> jobs, List<String> skills, int limit) {
+        return jobs.stream()
+            .sorted(java.util.Comparator
+                .comparing((JobProjection job) -> recommendation(job, skills).score()).reversed())
+            .limit(limit)
+            .toList();
     }
 
     private String validateFile(String filename, byte[] data) {

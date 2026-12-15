@@ -286,7 +286,7 @@ services:
       MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?Set MINIO_ROOT_PASSWORD in .env}
       MINIO_CV_BUCKET: ${MINIO_CV_BUCKET:-smartrecruit-cvs}
       RECRUITMENT_SERVICE_URL: http://recruitment-service:8080
-      CV_ML_SERVICE_URL: http://cv-ml-service:8000
+      CV_ML_SERVICE_URL: ${CV_ML_SERVICE_URL:-http://cv-ml-service:8000}
       CV_ML_API_KEY: ${CV_ML_API_KEY:?Set CV_ML_API_KEY in .env}
     ports:
       - "127.0.0.1:8091:8080"
