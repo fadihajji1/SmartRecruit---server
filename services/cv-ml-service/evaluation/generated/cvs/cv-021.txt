@@ -1,0 +1,21 @@
+Ines Ferchichi
+Data Analyst | Tunis, Tunisia | candidate021@benchmark.smartrecruit.test | Languages: French, English
+PROFILE
+French-first data analyst professional with 1 years of experience delivering measurable work across SQL, Python, Pandas. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2025–2026 | data analyst Associate | Northstar Labs (fictional)
+- Delivered Cloud migration; reduced deployment time from hours to minutes.
+- Applied SQL, Python, Pandas, Power BI to documented project requirements, review and handover.
+- Worked with a cross-functional product and operations group; recorded outcomes and lessons learned.
+SELECTED PROJECTS
+- Cloud migration: reduced deployment time from hours to minutes. Tools and methods: SQL, Python, Pandas, Power BI, Excel.
+- Mobile field app: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Engineering degree in Software Engineering | Institut National (fictional) | 2023
+Relevant coursework: databases, statistics, project methods, professional communication.
+CERTIFICATIONS
+ISTQB Foundation
+SKILLS
+SQL, Python, Pandas, Power BI, Excel
+ADDITIONAL
+Work samples: data-analyst-021. Preferred work: hybrid. References available on request.

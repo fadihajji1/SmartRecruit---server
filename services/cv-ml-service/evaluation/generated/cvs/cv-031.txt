@@ -1,0 +1,21 @@
+Bassem Trabelsi
+Cloud DevOps Engineer | Tunis, Tunisia | candidate031@benchmark.smartrecruit.test | Languages: Arabic, French
+PROFILE
+English-first devops professional with 2 years of experience delivering measurable work across AWS, Docker, Kubernetes. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2024–2026 | devops Associate | Northstar Labs (fictional)
+- Delivered Regression test suite; covered critical checkout and account flows.
+- Applied AWS, Docker, Kubernetes, Terraform to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+SELECTED PROJECTS
+- Regression test suite: covered critical checkout and account flows. Tools and methods: AWS, Docker, Kubernetes, Terraform, Linux.
+- Regression test suite: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Master degree in Information Technology | Institut National (fictional) | 2022
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+Cisco CCNA
+SKILLS
+AWS, Docker, Kubernetes, Terraform, Linux, CI/CD
+ADDITIONAL
+Work samples: devops-031. Preferred work: on-site or hybrid. References available on request.

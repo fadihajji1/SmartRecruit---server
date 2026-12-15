@@ -1,0 +1,23 @@
+Yosra Saidi
+Flutter Mobile Engineer | Tunis, Tunisia | candidate042@benchmark.smartrecruit.test | Languages: French, English
+PROFILE
+French-first mobile professional with 4 years of experience delivering measurable work across Flutter, Dart, Firebase. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2022–2026 | mobile Specialist | Northstar Labs (fictional)
+- Delivered Warehouse slotting review; improved pick-path efficiency by 16%.
+- Applied Flutter, Dart, Firebase, REST API to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+2019–2022 | Earlier mobile role | Atlas Services (fictional)
+- Supported Warehouse slotting review and improved delivery consistency with Flutter and Dart.
+SELECTED PROJECTS
+- Warehouse slotting review: improved pick-path efficiency by 16%. Tools and methods: Flutter, Dart, Firebase, REST API, Android.
+- Customer help center: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Professional diploma with industry certifications | Institut National (fictional) | 2020
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+AML/KYC Compliance Certificate
+SKILLS
+Flutter, Dart, Firebase, REST API, Android, iOS
+ADDITIONAL
+Work samples: mobile-042. Preferred work: on-site or hybrid. References available on request.

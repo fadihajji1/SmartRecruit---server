@@ -1,0 +1,23 @@
+Sami Saidi
+QA Automation Engineer | Tunis, Tunisia | candidate051@benchmark.smartrecruit.test | Languages: Arabic, French, English, German
+PROFILE
+French-first qa professional with 4 years of experience delivering measurable work across Selenium, Cypress, Postman. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2022–2026 | qa Specialist | Northstar Labs (fictional)
+- Delivered AML monitoring review; documented control gaps and remediation steps.
+- Applied Selenium, Cypress, Postman, API Testing to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+2019–2022 | Earlier qa role | Atlas Services (fictional)
+- Supported AML monitoring review and improved delivery consistency with Selenium and Cypress.
+SELECTED PROJECTS
+- AML monitoring review: documented control gaps and remediation steps. Tools and methods: Selenium, Cypress, Postman, API Testing, Java.
+- Customer help center: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+PhD in Computer Engineering | Institut National (fictional) | 2020
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+ITIL Foundation
+SKILLS
+Selenium, Cypress, Postman, API Testing, Java, CI/CD
+ADDITIONAL
+Work samples: qa-051. Preferred work: on-site or hybrid. References available on request.

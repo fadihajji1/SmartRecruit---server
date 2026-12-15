@@ -1,0 +1,21 @@
+Omar Khelifi
+Frontend Engineer | Tunis, Tunisia | candidate011@benchmark.smartrecruit.test | Languages: Arabic, French, English
+PROFILE
+French and English frontend professional with 0 years of experience delivering measurable work across Angular, TypeScript, JavaScript. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2025–2026 | Practicum / Academic Projects | Tunis
+- Delivered Accessible clinic portal; improved task completion in usability sessions.
+- Applied Angular, TypeScript, JavaScript, HTML to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+SELECTED PROJECTS
+- Accessible clinic portal: improved task completion in usability sessions. Tools and methods: Angular, TypeScript, JavaScript, HTML, CSS.
+- Cloud migration: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Bachelor degree in Computer Science | Institut National (fictional) | 2024
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+AWS Certified Cloud Practitioner
+SKILLS
+Angular, TypeScript, JavaScript, HTML, CSS
+ADDITIONAL
+Work samples: frontend-011. Preferred work: on-site or hybrid. References available on request.

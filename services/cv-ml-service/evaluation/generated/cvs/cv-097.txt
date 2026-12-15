@@ -1,0 +1,23 @@
+Nour Khaldi
+Full Stack Developer | Tunis, Tunisia | candidate097@benchmark.smartrecruit.test | Languages: Arabic, French
+PROFILE
+English-first full stack professional with 5 years of experience delivering measurable work across JavaScript, TypeScript, React. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2021–2026 | full stack Specialist | Northstar Labs (fictional)
+- Delivered Regression test suite; covered critical checkout and account flows.
+- Applied JavaScript, TypeScript, React, Node.js to documented project requirements, review and handover.
+- Worked with a cross-functional product and operations group; recorded outcomes and lessons learned.
+2018–2021 | Earlier full stack role | Atlas Services (fictional)
+- Supported Regression test suite and improved delivery consistency with JavaScript and TypeScript.
+SELECTED PROJECTS
+- Regression test suite: covered critical checkout and account flows. Tools and methods: JavaScript, TypeScript, React, Node.js, Angular.
+- Warehouse slotting review: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Master degree in Information Technology | Institut National (fictional) | 2019
+Relevant coursework: databases, statistics, project methods, professional communication.
+CERTIFICATIONS
+Cisco CCNA
+SKILLS
+JavaScript, TypeScript, React, Node.js, Angular, PostgreSQL, Docker
+ADDITIONAL
+Work samples: full-stack-097. Preferred work: hybrid. References available on request.

@@ -1,0 +1,23 @@
+Hedi Saidi
+Frontend Engineer | Tunis, Tunisia | candidate015@benchmark.smartrecruit.test | Languages: Arabic, French
+PROFILE
+French-first frontend professional with 4 years of experience delivering measurable work across Angular, TypeScript, JavaScript. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2022–2026 | frontend Specialist | Northstar Labs (fictional)
+- Delivered Regression test suite; covered critical checkout and account flows.
+- Applied Angular, TypeScript, JavaScript, HTML to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+2019–2022 | Earlier frontend role | Atlas Services (fictional)
+- Supported Regression test suite and improved delivery consistency with Angular and TypeScript.
+SELECTED PROJECTS
+- Regression test suite: covered critical checkout and account flows. Tools and methods: Angular, TypeScript, JavaScript, HTML, CSS.
+- Customer help center: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Master degree in Information Technology | Institut National (fictional) | 2020
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+Cisco CCNA
+SKILLS
+Angular, TypeScript, JavaScript, HTML, CSS, RxJS, REST API
+ADDITIONAL
+Work samples: frontend-015. Preferred work: on-site or hybrid. References available on request.

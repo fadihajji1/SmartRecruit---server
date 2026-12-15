@@ -1,0 +1,23 @@
+Nour Hamdi
+Data Analyst | Tunis, Tunisia | candidate028@benchmark.smartrecruit.test | Languages: Arabic, French
+PROFILE
+English-first data analyst professional with 12 years of experience delivering measurable work across SQL, Python, Pandas. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2014–2026 | data analyst Lead | Northstar Labs (fictional)
+- Delivered Payment reconciliation service; reduced manual reconciliation by 28%.
+- Applied SQL, Python, Pandas, Power BI to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+2011–2014 | Earlier data analyst role | Atlas Services (fictional)
+- Supported Payment reconciliation service and improved delivery consistency with SQL and Python.
+SELECTED PROJECTS
+- Payment reconciliation service: reduced manual reconciliation by 28%. Tools and methods: SQL, Python, Pandas, Power BI, Excel.
+- Accessible clinic portal: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Vocational Diploma in Information Systems | Institut National (fictional) | 2018
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+No professional certification listed.
+SKILLS
+SQL, Python, Pandas, Power BI, Excel, Data Analysis, Statistics, Tableau
+ADDITIONAL
+Work samples: data-analyst-028. Preferred work: on-site or hybrid. References available on request.

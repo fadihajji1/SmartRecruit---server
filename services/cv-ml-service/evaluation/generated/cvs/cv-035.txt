@@ -1,0 +1,23 @@
+Malek Ayari
+Cloud DevOps Engineer | Tunis, Tunisia | candidate035@benchmark.smartrecruit.test | Languages: Arabic, French, English, German
+PROFILE
+French and English devops professional with 7 years of experience delivering measurable work across AWS, Docker, Kubernetes. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2019–2026 | devops Lead | Northstar Labs (fictional)
+- Delivered AML monitoring review; documented control gaps and remediation steps.
+- Applied AWS, Docker, Kubernetes, Terraform to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+2016–2019 | Earlier devops role | Atlas Services (fictional)
+- Supported AML monitoring review and improved delivery consistency with AWS and Docker.
+SELECTED PROJECTS
+- AML monitoring review: documented control gaps and remediation steps. Tools and methods: AWS, Docker, Kubernetes, Terraform, Linux.
+- AML monitoring review: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+PhD in Computer Engineering | Institut National (fictional) | 2018
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+ITIL Foundation
+SKILLS
+AWS, Docker, Kubernetes, Terraform, Linux, CI/CD, Git, Prometheus, Java, Spring Boot
+ADDITIONAL
+Work samples: devops-035. Preferred work: on-site or hybrid. References available on request.

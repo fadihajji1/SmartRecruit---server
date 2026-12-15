@@ -1,0 +1,21 @@
+Malek Trabelsi
+Backend Java Engineer | Tunis, Tunisia | candidate004@benchmark.smartrecruit.test | Languages: French, English
+PROFILE
+French and English backend java professional with 3 years of experience delivering measurable work across Java, Spring Boot, SQL. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2023–2026 | backend java Specialist | Northstar Labs (fictional)
+- Delivered Cloud migration; reduced deployment time from hours to minutes.
+- Applied Java, Spring Boot, SQL, PostgreSQL to documented project requirements, review and handover.
+- Worked with a cross-functional product and operations group; recorded outcomes and lessons learned.
+SELECTED PROJECTS
+- Cloud migration: reduced deployment time from hours to minutes. Tools and methods: Java, Spring Boot, SQL, PostgreSQL, Docker.
+- Dispatcher design system: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Engineering degree in Software Engineering | Institut National (fictional) | 2021
+Relevant coursework: databases, statistics, project methods, professional communication.
+CERTIFICATIONS
+ISTQB Foundation
+SKILLS
+Java, Spring Boot, SQL, PostgreSQL, Docker, Kafka, Selenium, Cypress
+ADDITIONAL
+Work samples: backend-java-004. Preferred work: hybrid. References available on request.

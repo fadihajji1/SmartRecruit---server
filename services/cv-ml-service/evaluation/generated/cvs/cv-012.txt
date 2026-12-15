@@ -1,0 +1,21 @@
+Yassine Ferchichi
+Frontend Engineer | Tunis, Tunisia | candidate012@benchmark.smartrecruit.test | Languages: Arabic, English
+PROFILE
+French-first frontend professional with 1 years of experience delivering measurable work across Angular, TypeScript, JavaScript. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2025–2026 | frontend Associate | Northstar Labs (fictional)
+- Delivered Regional sales dashboard; cut weekly reporting time by 6 hours.
+- Applied Angular, TypeScript, JavaScript, HTML to documented project requirements, review and handover.
+- Worked with a cross-functional product and operations group; recorded outcomes and lessons learned.
+SELECTED PROJECTS
+- Regional sales dashboard: cut weekly reporting time by 6 hours. Tools and methods: Angular, TypeScript, JavaScript, HTML, CSS.
+- Mobile field app: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Master degree in Data Science | Institut National (fictional) | 2023
+Relevant coursework: databases, statistics, project methods, professional communication.
+CERTIFICATIONS
+Professional Scrum Master
+SKILLS
+Angular, TypeScript, JavaScript, HTML, CSS
+ADDITIONAL
+Work samples: frontend-012. Preferred work: hybrid. References available on request.

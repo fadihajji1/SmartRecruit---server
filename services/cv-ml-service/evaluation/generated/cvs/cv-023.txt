@@ -1,0 +1,21 @@
+Nour Haddad
+Data Analyst | Tunis, Tunisia | candidate023@benchmark.smartrecruit.test | Languages: Arabic, French
+PROFILE
+French and English data analyst professional with 3 years of experience delivering measurable work across SQL, Python, Pandas. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2023–2026 | data analyst Specialist | Northstar Labs (fictional)
+- Delivered Regression test suite; covered critical checkout and account flows.
+- Applied SQL, Python, Pandas, Power BI to documented project requirements, review and handover.
+- Worked with a cross-functional product and operations group; recorded outcomes and lessons learned.
+SELECTED PROJECTS
+- Regression test suite: covered critical checkout and account flows. Tools and methods: SQL, Python, Pandas, Power BI, Excel.
+- Dispatcher design system: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Master degree in Information Technology | Institut National (fictional) | 2021
+Relevant coursework: databases, statistics, project methods, professional communication.
+CERTIFICATIONS
+Cisco CCNA
+SKILLS
+SQL, Python, Pandas, Power BI, Excel, Data Analysis, Logistics, Inventory
+ADDITIONAL
+Work samples: data-analyst-023. Preferred work: hybrid. References available on request.

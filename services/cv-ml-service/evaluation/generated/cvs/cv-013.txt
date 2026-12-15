@@ -1,0 +1,21 @@
+Zied Trabelsi
+Frontend Engineer | Tunis, Tunisia | candidate013@benchmark.smartrecruit.test | Languages: French, English
+PROFILE
+English-first frontend professional with 2 years of experience delivering measurable work across Angular, TypeScript, JavaScript. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2024–2026 | frontend Associate | Northstar Labs (fictional)
+- Delivered Cloud migration; reduced deployment time from hours to minutes.
+- Applied Angular, TypeScript, JavaScript, HTML to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+SELECTED PROJECTS
+- Cloud migration: reduced deployment time from hours to minutes. Tools and methods: Angular, TypeScript, JavaScript, HTML, CSS.
+- Regression test suite: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Engineering degree in Software Engineering | Institut National (fictional) | 2022
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+ISTQB Foundation
+SKILLS
+Angular, TypeScript, JavaScript, HTML, CSS, RxJS
+ADDITIONAL
+Work samples: frontend-013. Preferred work: on-site or hybrid. References available on request.

@@ -1,0 +1,23 @@
+Ines Hamdi
+Full Stack Developer | Tunis, Tunisia | candidate100@benchmark.smartrecruit.test | Languages: French, English
+PROFILE
+English-first full stack professional with 12 years of experience delivering measurable work across JavaScript, TypeScript, React. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2014–2026 | full stack Lead | Northstar Labs (fictional)
+- Delivered Warehouse slotting review; improved pick-path efficiency by 16%.
+- Applied JavaScript, TypeScript, React, Node.js to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+2011–2014 | Earlier full stack role | Atlas Services (fictional)
+- Supported Warehouse slotting review and improved delivery consistency with JavaScript and TypeScript.
+SELECTED PROJECTS
+- Warehouse slotting review: improved pick-path efficiency by 16%. Tools and methods: JavaScript, TypeScript, React, Node.js, Angular.
+- Accessible clinic portal: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Professional diploma with industry certifications | Institut National (fictional) | 2018
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+AML/KYC Compliance Certificate
+SKILLS
+JavaScript, TypeScript, React, Node.js, Angular, PostgreSQL, Docker, REST API, Git
+ADDITIONAL
+Work samples: full-stack-100. Preferred work: on-site or hybrid. References available on request.

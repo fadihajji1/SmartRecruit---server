@@ -1,0 +1,1101 @@
+﻿candidateId,candidateFamily,jobId,jobFamily,expectedScore,expectedGrade,skillCoverageExpected,expectedOverlap
+BENCH-001,backend_java,backend_java,backend_java,60,2,0.556,Java; Spring Boot; SQL; PostgreSQL; Docker
+BENCH-001,backend_java,frontend,frontend,24,0,0.222,JavaScript; TypeScript
+BENCH-001,backend_java,data_analyst,data_analyst,18,0,0.125,SQL
+BENCH-001,backend_java,devops,devops,17,0,0.111,Docker
+BENCH-001,backend_java,mobile,mobile,10,0,0.0,
+BENCH-001,backend_java,qa,qa,23,0,0.125,Java
+BENCH-001,backend_java,product_design,product_design,10,0,0.0,
+BENCH-001,backend_java,customer_support,customer_support,10,0,0.0,
+BENCH-001,backend_java,operations,operations,10,0,0.0,
+BENCH-001,backend_java,compliance,compliance,10,0,0.0,
+BENCH-001,backend_java,full_stack,full_stack,44,1,0.444,PostgreSQL; Docker; JavaScript; TypeScript
+BENCH-002,backend_java,backend_java,backend_java,62,2,0.556,Java; Spring Boot; SQL; PostgreSQL; Docker
+BENCH-002,backend_java,frontend,frontend,15,0,0.0,
+BENCH-002,backend_java,data_analyst,data_analyst,23,0,0.125,SQL
+BENCH-002,backend_java,devops,devops,19,0,0.111,Docker
+BENCH-002,backend_java,mobile,mobile,15,0,0.0,
+BENCH-002,backend_java,qa,qa,28,1,0.125,Java
+BENCH-002,backend_java,product_design,product_design,13,0,0.0,
+BENCH-002,backend_java,customer_support,customer_support,20,0,0.0,
+BENCH-002,backend_java,operations,operations,12,0,0.0,
+BENCH-002,backend_java,compliance,compliance,13,0,0.0,
+BENCH-002,backend_java,full_stack,full_stack,33,1,0.222,PostgreSQL; Docker
+BENCH-003,backend_java,backend_java,backend_java,72,3,0.667,Java; Spring Boot; SQL; PostgreSQL; Docker; Kafka
+BENCH-003,backend_java,frontend,frontend,20,0,0.0,
+BENCH-003,backend_java,data_analyst,data_analyst,28,1,0.125,SQL
+BENCH-003,backend_java,devops,devops,22,0,0.111,Docker
+BENCH-003,backend_java,mobile,mobile,20,0,0.0,
+BENCH-003,backend_java,qa,qa,33,1,0.125,Java
+BENCH-003,backend_java,product_design,product_design,16,0,0.0,
+BENCH-003,backend_java,customer_support,customer_support,20,0,0.0,
+BENCH-003,backend_java,operations,operations,15,0,0.0,
+BENCH-003,backend_java,compliance,compliance,16,0,0.0,
+BENCH-003,backend_java,full_stack,full_stack,36,1,0.222,PostgreSQL; Docker
+BENCH-004,backend_java,backend_java,backend_java,74,3,0.667,Java; Spring Boot; SQL; PostgreSQL; Docker; Kafka
+BENCH-004,backend_java,frontend,frontend,20,0,0.0,
+BENCH-004,backend_java,data_analyst,data_analyst,28,1,0.125,SQL
+BENCH-004,backend_java,devops,devops,24,0,0.111,Docker
+BENCH-004,backend_java,mobile,mobile,20,0,0.0,
+BENCH-004,backend_java,qa,qa,50,2,0.375,Java; Selenium; Cypress
+BENCH-004,backend_java,product_design,product_design,20,0,0.0,
+BENCH-004,backend_java,customer_support,customer_support,20,0,0.0,
+BENCH-004,backend_java,operations,operations,17,0,0.0,
+BENCH-004,backend_java,compliance,compliance,20,0,0.0,
+BENCH-004,backend_java,full_stack,full_stack,40,1,0.222,PostgreSQL; Docker
+BENCH-005,backend_java,backend_java,backend_java,84,3,0.778,Java; Spring Boot; SQL; PostgreSQL; Docker; Kafka; REST API
+BENCH-005,backend_java,frontend,frontend,27,0,0.111,REST API
+BENCH-005,backend_java,data_analyst,data_analyst,28,1,0.125,SQL
+BENCH-005,backend_java,devops,devops,27,0,0.111,Docker
+BENCH-005,backend_java,mobile,mobile,28,1,0.125,REST API
+BENCH-005,backend_java,qa,qa,33,1,0.125,Java
+BENCH-005,backend_java,product_design,product_design,20,0,0.0,
+BENCH-005,backend_java,customer_support,customer_support,20,0,0.0,
+BENCH-005,backend_java,operations,operations,20,0,0.0,
+BENCH-005,backend_java,compliance,compliance,20,0,0.0,
+BENCH-005,backend_java,full_stack,full_stack,47,1,0.333,PostgreSQL; Docker; REST API
+BENCH-006,backend_java,backend_java,backend_java,84,3,0.778,Java; Spring Boot; SQL; PostgreSQL; Docker; Kafka; REST API
+BENCH-006,backend_java,frontend,frontend,27,0,0.111,REST API
+BENCH-006,backend_java,data_analyst,data_analyst,28,1,0.125,SQL
+BENCH-006,backend_java,devops,devops,27,0,0.111,Docker
+BENCH-006,backend_java,mobile,mobile,28,1,0.125,REST API
+BENCH-006,backend_java,qa,qa,33,1,0.125,Java
+BENCH-006,backend_java,product_design,product_design,20,0,0.0,
+BENCH-006,backend_java,customer_support,customer_support,20,0,0.0,
+BENCH-006,backend_java,operations,operations,20,0,0.0,
+BENCH-006,backend_java,compliance,compliance,20,0,0.0,
+BENCH-006,backend_java,full_stack,full_stack,47,1,0.333,PostgreSQL; Docker; REST API
+BENCH-007,backend_java,backend_java,backend_java,91,3,0.889,Java; Spring Boot; SQL; PostgreSQL; Docker; Kafka; REST API; Git
+BENCH-007,backend_java,frontend,frontend,49,1,0.444,REST API; Git; JavaScript; TypeScript
+BENCH-007,backend_java,data_analyst,data_analyst,28,1,0.125,SQL
+BENCH-007,backend_java,devops,devops,34,1,0.222,Docker; Git
+BENCH-007,backend_java,mobile,mobile,36,1,0.25,REST API; Git
+BENCH-007,backend_java,qa,qa,42,1,0.25,Java; Git
+BENCH-007,backend_java,product_design,product_design,20,0,0.0,
+BENCH-007,backend_java,customer_support,customer_support,20,0,0.0,
+BENCH-007,backend_java,operations,operations,20,0,0.0,
+BENCH-007,backend_java,compliance,compliance,20,0,0.0,
+BENCH-007,backend_java,full_stack,full_stack,69,2,0.667,PostgreSQL; Docker; REST API; Git; JavaScript; TypeScript
+BENCH-008,backend_java,backend_java,backend_java,91,3,0.889,Java; Spring Boot; SQL; PostgreSQL; Docker; Kafka; REST API; Git
+BENCH-008,backend_java,frontend,frontend,34,1,0.222,REST API; Git
+BENCH-008,backend_java,data_analyst,data_analyst,28,1,0.125,SQL
+BENCH-008,backend_java,devops,devops,34,1,0.222,Docker; Git
+BENCH-008,backend_java,mobile,mobile,36,1,0.25,REST API; Git
+BENCH-008,backend_java,qa,qa,42,1,0.25,Java; Git
+BENCH-008,backend_java,product_design,product_design,20,0,0.0,
+BENCH-008,backend_java,customer_support,customer_support,20,0,0.0,
+BENCH-008,backend_java,operations,operations,20,0,0.0,
+BENCH-008,backend_java,compliance,compliance,20,0,0.0,
+BENCH-008,backend_java,full_stack,full_stack,54,2,0.444,PostgreSQL; Docker; REST API; Git
+BENCH-009,backend_java,backend_java,backend_java,98,3,1.0,Java; Spring Boot; SQL; PostgreSQL; Docker; Kafka; REST API; Git; CI/CD
+BENCH-009,backend_java,frontend,frontend,34,1,0.222,REST API; Git
+BENCH-009,backend_java,data_analyst,data_analyst,28,1,0.125,SQL
+BENCH-009,backend_java,devops,devops,41,1,0.333,Docker; Git; CI/CD
+BENCH-009,backend_java,mobile,mobile,44,1,0.375,REST API; Git; CI/CD
+BENCH-009,backend_java,qa,qa,50,2,0.375,Java; Git; CI/CD
+BENCH-009,backend_java,product_design,product_design,20,0,0.0,
+BENCH-009,backend_java,customer_support,customer_support,20,0,0.0,
+BENCH-009,backend_java,operations,operations,20,0,0.0,
+BENCH-009,backend_java,compliance,compliance,20,0,0.0,
+BENCH-009,backend_java,full_stack,full_stack,54,2,0.444,PostgreSQL; Docker; REST API; Git
+BENCH-010,backend_java,backend_java,backend_java,98,3,1.0,Java; Spring Boot; SQL; PostgreSQL; Docker; Kafka; REST API; Git; CI/CD
+BENCH-010,backend_java,frontend,frontend,34,1,0.222,REST API; Git
+BENCH-010,backend_java,data_analyst,data_analyst,28,1,0.125,SQL
+BENCH-010,backend_java,devops,devops,41,1,0.333,Docker; Git; CI/CD
+BENCH-010,backend_java,mobile,mobile,44,1,0.375,REST API; Git; CI/CD
+BENCH-010,backend_java,qa,qa,66,2,0.625,Java; Git; CI/CD; Selenium; Cypress
+BENCH-010,backend_java,product_design,product_design,20,0,0.0,
+BENCH-010,backend_java,customer_support,customer_support,20,0,0.0,
+BENCH-010,backend_java,operations,operations,20,0,0.0,
+BENCH-010,backend_java,compliance,compliance,20,0,0.0,
+BENCH-010,backend_java,full_stack,full_stack,54,2,0.444,PostgreSQL; Docker; REST API; Git
+BENCH-011,frontend,backend_java,backend_java,12,0,0.0,
+BENCH-011,frontend,frontend,frontend,62,2,0.556,Angular; TypeScript; JavaScript; HTML; CSS
+BENCH-011,frontend,data_analyst,data_analyst,12,0,0.0,
+BENCH-011,frontend,devops,devops,12,0,0.0,
+BENCH-011,frontend,mobile,mobile,12,0,0.0,
+BENCH-011,frontend,qa,qa,12,0,0.0,
+BENCH-011,frontend,product_design,product_design,18,0,0.0,
+BENCH-011,frontend,customer_support,customer_support,12,0,0.0,
+BENCH-011,frontend,operations,operations,12,0,0.0,
+BENCH-011,frontend,compliance,compliance,12,0,0.0,
+BENCH-011,frontend,full_stack,full_stack,39,1,0.333,Angular; TypeScript; JavaScript
+BENCH-012,frontend,backend_java,backend_java,12,0,0.0,
+BENCH-012,frontend,frontend,frontend,65,2,0.556,Angular; TypeScript; JavaScript; HTML; CSS
+BENCH-012,frontend,data_analyst,data_analyst,15,0,0.0,
+BENCH-012,frontend,devops,devops,12,0,0.0,
+BENCH-012,frontend,mobile,mobile,15,0,0.0,
+BENCH-012,frontend,qa,qa,15,0,0.0,
+BENCH-012,frontend,product_design,product_design,19,0,0.0,
+BENCH-012,frontend,customer_support,customer_support,20,0,0.0,
+BENCH-012,frontend,operations,operations,12,0,0.0,
+BENCH-012,frontend,compliance,compliance,13,0,0.0,
+BENCH-012,frontend,full_stack,full_stack,40,1,0.333,Angular; TypeScript; JavaScript
+BENCH-013,frontend,backend_java,backend_java,15,0,0.0,
+BENCH-013,frontend,frontend,frontend,77,3,0.667,Angular; TypeScript; JavaScript; HTML; CSS; RxJS
+BENCH-013,frontend,data_analyst,data_analyst,20,0,0.0,
+BENCH-013,frontend,devops,devops,15,0,0.0,
+BENCH-013,frontend,mobile,mobile,20,0,0.0,
+BENCH-013,frontend,qa,qa,20,0,0.0,
+BENCH-013,frontend,product_design,product_design,22,0,0.0,
+BENCH-013,frontend,customer_support,customer_support,20,0,0.0,
+BENCH-013,frontend,operations,operations,15,0,0.0,
+BENCH-013,frontend,compliance,compliance,16,0,0.0,
+BENCH-013,frontend,full_stack,full_stack,44,1,0.333,Angular; TypeScript; JavaScript
+BENCH-014,frontend,backend_java,backend_java,17,0,0.0,
+BENCH-014,frontend,frontend,frontend,77,3,0.667,Angular; TypeScript; JavaScript; HTML; CSS; RxJS
+BENCH-014,frontend,data_analyst,data_analyst,20,0,0.0,
+BENCH-014,frontend,devops,devops,17,0,0.0,
+BENCH-014,frontend,mobile,mobile,20,0,0.0,
+BENCH-014,frontend,qa,qa,20,0,0.0,
+BENCH-014,frontend,product_design,product_design,44,1,0.286,Figma; UX Research
+BENCH-014,frontend,customer_support,customer_support,20,0,0.0,
+BENCH-014,frontend,operations,operations,17,0,0.0,
+BENCH-014,frontend,compliance,compliance,20,0,0.0,
+BENCH-014,frontend,full_stack,full_stack,47,1,0.333,Angular; TypeScript; JavaScript
+BENCH-015,frontend,backend_java,backend_java,27,0,0.111,REST API
+BENCH-015,frontend,frontend,frontend,84,3,0.778,Angular; TypeScript; JavaScript; HTML; CSS; RxJS; REST API
+BENCH-015,frontend,data_analyst,data_analyst,20,0,0.0,
+BENCH-015,frontend,devops,devops,20,0,0.0,
+BENCH-015,frontend,mobile,mobile,28,1,0.125,REST API
+BENCH-015,frontend,qa,qa,20,0,0.0,
+BENCH-015,frontend,product_design,product_design,25,0,0.0,
+BENCH-015,frontend,customer_support,customer_support,20,0,0.0,
+BENCH-015,frontend,operations,operations,20,0,0.0,
+BENCH-015,frontend,compliance,compliance,20,0,0.0,
+BENCH-015,frontend,full_stack,full_stack,54,2,0.444,Angular; TypeScript; JavaScript; REST API
+BENCH-016,frontend,backend_java,backend_java,27,0,0.111,REST API
+BENCH-016,frontend,frontend,frontend,84,3,0.778,Angular; TypeScript; JavaScript; HTML; CSS; RxJS; REST API
+BENCH-016,frontend,data_analyst,data_analyst,20,0,0.0,
+BENCH-016,frontend,devops,devops,20,0,0.0,
+BENCH-016,frontend,mobile,mobile,28,1,0.125,REST API
+BENCH-016,frontend,qa,qa,20,0,0.0,
+BENCH-016,frontend,product_design,product_design,25,0,0.0,
+BENCH-016,frontend,customer_support,customer_support,20,0,0.0,
+BENCH-016,frontend,operations,operations,20,0,0.0,
+BENCH-016,frontend,compliance,compliance,20,0,0.0,
+BENCH-016,frontend,full_stack,full_stack,54,2,0.444,Angular; TypeScript; JavaScript; REST API
+BENCH-017,frontend,backend_java,backend_java,27,0,0.111,REST API
+BENCH-017,frontend,frontend,frontend,91,3,0.889,Angular; TypeScript; JavaScript; HTML; CSS; RxJS; REST API; Accessibility
+BENCH-017,frontend,data_analyst,data_analyst,20,0,0.0,
+BENCH-017,frontend,devops,devops,20,0,0.0,
+BENCH-017,frontend,mobile,mobile,28,1,0.125,REST API
+BENCH-017,frontend,qa,qa,20,0,0.0,
+BENCH-017,frontend,product_design,product_design,35,1,0.143,Accessibility
+BENCH-017,frontend,customer_support,customer_support,20,0,0.0,
+BENCH-017,frontend,operations,operations,20,0,0.0,
+BENCH-017,frontend,compliance,compliance,20,0,0.0,
+BENCH-017,frontend,full_stack,full_stack,54,2,0.444,Angular; TypeScript; JavaScript; REST API
+BENCH-018,frontend,backend_java,backend_java,27,0,0.111,REST API
+BENCH-018,frontend,frontend,frontend,91,3,0.889,Angular; TypeScript; JavaScript; HTML; CSS; RxJS; REST API; Accessibility
+BENCH-018,frontend,data_analyst,data_analyst,20,0,0.0,
+BENCH-018,frontend,devops,devops,20,0,0.0,
+BENCH-018,frontend,mobile,mobile,28,1,0.125,REST API
+BENCH-018,frontend,qa,qa,20,0,0.0,
+BENCH-018,frontend,product_design,product_design,35,1,0.143,Accessibility
+BENCH-018,frontend,customer_support,customer_support,20,0,0.0,
+BENCH-018,frontend,operations,operations,20,0,0.0,
+BENCH-018,frontend,compliance,compliance,20,0,0.0,
+BENCH-018,frontend,full_stack,full_stack,54,2,0.444,Angular; TypeScript; JavaScript; REST API
+BENCH-019,frontend,backend_java,backend_java,34,1,0.222,REST API; Git
+BENCH-019,frontend,frontend,frontend,98,3,1.0,Angular; TypeScript; JavaScript; HTML; CSS; RxJS; REST API; Accessibility; Git
+BENCH-019,frontend,data_analyst,data_analyst,20,0,0.0,
+BENCH-019,frontend,devops,devops,27,0,0.111,Git
+BENCH-019,frontend,mobile,mobile,36,1,0.25,REST API; Git
+BENCH-019,frontend,qa,qa,28,1,0.125,Git
+BENCH-019,frontend,product_design,product_design,35,1,0.143,Accessibility
+BENCH-019,frontend,customer_support,customer_support,20,0,0.0,
+BENCH-019,frontend,operations,operations,20,0,0.0,
+BENCH-019,frontend,compliance,compliance,20,0,0.0,
+BENCH-019,frontend,full_stack,full_stack,61,2,0.556,Angular; TypeScript; JavaScript; REST API; Git
+BENCH-020,data_analyst,backend_java,backend_java,19,0,0.111,SQL
+BENCH-020,data_analyst,frontend,frontend,12,0,0.0,
+BENCH-020,data_analyst,data_analyst,data_analyst,58,2,0.5,SQL; Python; Pandas; Power BI
+BENCH-020,data_analyst,devops,devops,12,0,0.0,
+BENCH-020,data_analyst,mobile,mobile,12,0,0.0,
+BENCH-020,data_analyst,qa,qa,12,0,0.0,
+BENCH-020,data_analyst,product_design,product_design,12,0,0.0,
+BENCH-020,data_analyst,customer_support,customer_support,12,0,0.0,
+BENCH-020,data_analyst,operations,operations,18,0,0.0,
+BENCH-020,data_analyst,compliance,compliance,12,0,0.0,
+BENCH-020,data_analyst,full_stack,full_stack,12,0,0.0,
+BENCH-021,data_analyst,backend_java,backend_java,19,0,0.111,SQL
+BENCH-021,data_analyst,frontend,frontend,15,0,0.0,
+BENCH-021,data_analyst,data_analyst,data_analyst,69,2,0.625,SQL; Python; Pandas; Power BI; Excel
+BENCH-021,data_analyst,devops,devops,12,0,0.0,
+BENCH-021,data_analyst,mobile,mobile,15,0,0.0,
+BENCH-021,data_analyst,qa,qa,15,0,0.0,
+BENCH-021,data_analyst,product_design,product_design,13,0,0.0,
+BENCH-021,data_analyst,customer_support,customer_support,20,0,0.0,
+BENCH-021,data_analyst,operations,operations,26,0,0.125,Excel
+BENCH-021,data_analyst,compliance,compliance,13,0,0.0,
+BENCH-021,data_analyst,full_stack,full_stack,13,0,0.0,
+BENCH-022,data_analyst,backend_java,backend_java,22,0,0.111,SQL
+BENCH-022,data_analyst,frontend,frontend,20,0,0.0,
+BENCH-022,data_analyst,data_analyst,data_analyst,74,3,0.625,SQL; Python; Pandas; Power BI; Excel
+BENCH-022,data_analyst,devops,devops,15,0,0.0,
+BENCH-022,data_analyst,mobile,mobile,20,0,0.0,
+BENCH-022,data_analyst,qa,qa,20,0,0.0,
+BENCH-022,data_analyst,product_design,product_design,16,0,0.0,
+BENCH-022,data_analyst,customer_support,customer_support,20,0,0.0,
+BENCH-022,data_analyst,operations,operations,28,1,0.125,Excel
+BENCH-022,data_analyst,compliance,compliance,16,0,0.0,
+BENCH-022,data_analyst,full_stack,full_stack,16,0,0.0,
+BENCH-023,data_analyst,backend_java,backend_java,24,0,0.111,SQL
+BENCH-023,data_analyst,frontend,frontend,20,0,0.0,
+BENCH-023,data_analyst,data_analyst,data_analyst,82,3,0.75,SQL; Python; Pandas; Power BI; Excel; Data Analysis
+BENCH-023,data_analyst,devops,devops,17,0,0.0,
+BENCH-023,data_analyst,mobile,mobile,20,0,0.0,
+BENCH-023,data_analyst,qa,qa,20,0,0.0,
+BENCH-023,data_analyst,product_design,product_design,20,0,0.0,
+BENCH-023,data_analyst,customer_support,customer_support,20,0,0.0,
+BENCH-023,data_analyst,operations,operations,47,1,0.375,Excel; Logistics; Inventory
+BENCH-023,data_analyst,compliance,compliance,20,0,0.0,
+BENCH-023,data_analyst,full_stack,full_stack,20,0,0.0,
+BENCH-024,data_analyst,backend_java,backend_java,27,0,0.111,SQL
+BENCH-024,data_analyst,frontend,frontend,20,0,0.0,
+BENCH-024,data_analyst,data_analyst,data_analyst,82,3,0.75,SQL; Python; Pandas; Power BI; Excel; Data Analysis
+BENCH-024,data_analyst,devops,devops,20,0,0.0,
+BENCH-024,data_analyst,mobile,mobile,20,0,0.0,
+BENCH-024,data_analyst,qa,qa,20,0,0.0,
+BENCH-024,data_analyst,product_design,product_design,20,0,0.0,
+BENCH-024,data_analyst,customer_support,customer_support,20,0,0.0,
+BENCH-024,data_analyst,operations,operations,33,1,0.125,Excel
+BENCH-024,data_analyst,compliance,compliance,20,0,0.0,
+BENCH-024,data_analyst,full_stack,full_stack,20,0,0.0,
+BENCH-025,data_analyst,backend_java,backend_java,27,0,0.111,SQL
+BENCH-025,data_analyst,frontend,frontend,20,0,0.0,
+BENCH-025,data_analyst,data_analyst,data_analyst,82,3,0.75,SQL; Python; Pandas; Power BI; Excel; Data Analysis
+BENCH-025,data_analyst,devops,devops,20,0,0.0,
+BENCH-025,data_analyst,mobile,mobile,20,0,0.0,
+BENCH-025,data_analyst,qa,qa,20,0,0.0,
+BENCH-025,data_analyst,product_design,product_design,20,0,0.0,
+BENCH-025,data_analyst,customer_support,customer_support,20,0,0.0,
+BENCH-025,data_analyst,operations,operations,33,1,0.125,Excel
+BENCH-025,data_analyst,compliance,compliance,20,0,0.0,
+BENCH-025,data_analyst,full_stack,full_stack,20,0,0.0,
+BENCH-026,data_analyst,backend_java,backend_java,27,0,0.111,SQL
+BENCH-026,data_analyst,frontend,frontend,20,0,0.0,
+BENCH-026,data_analyst,data_analyst,data_analyst,90,3,0.875,SQL; Python; Pandas; Power BI; Excel; Data Analysis; Statistics
+BENCH-026,data_analyst,devops,devops,20,0,0.0,
+BENCH-026,data_analyst,mobile,mobile,20,0,0.0,
+BENCH-026,data_analyst,qa,qa,20,0,0.0,
+BENCH-026,data_analyst,product_design,product_design,20,0,0.0,
+BENCH-026,data_analyst,customer_support,customer_support,20,0,0.0,
+BENCH-026,data_analyst,operations,operations,33,1,0.125,Excel
+BENCH-026,data_analyst,compliance,compliance,20,0,0.0,
+BENCH-026,data_analyst,full_stack,full_stack,20,0,0.0,
+BENCH-027,data_analyst,backend_java,backend_java,27,0,0.111,SQL
+BENCH-027,data_analyst,frontend,frontend,20,0,0.0,
+BENCH-027,data_analyst,data_analyst,data_analyst,90,3,0.875,SQL; Python; Pandas; Power BI; Excel; Data Analysis; Statistics
+BENCH-027,data_analyst,devops,devops,20,0,0.0,
+BENCH-027,data_analyst,mobile,mobile,20,0,0.0,
+BENCH-027,data_analyst,qa,qa,20,0,0.0,
+BENCH-027,data_analyst,product_design,product_design,20,0,0.0,
+BENCH-027,data_analyst,customer_support,customer_support,20,0,0.0,
+BENCH-027,data_analyst,operations,operations,33,1,0.125,Excel
+BENCH-027,data_analyst,compliance,compliance,20,0,0.0,
+BENCH-027,data_analyst,full_stack,full_stack,20,0,0.0,
+BENCH-028,data_analyst,backend_java,backend_java,24,0,0.111,SQL
+BENCH-028,data_analyst,frontend,frontend,17,0,0.0,
+BENCH-028,data_analyst,data_analyst,data_analyst,96,3,1.0,SQL; Python; Pandas; Power BI; Excel; Data Analysis; Statistics; Tableau
+BENCH-028,data_analyst,devops,devops,17,0,0.0,
+BENCH-028,data_analyst,mobile,mobile,17,0,0.0,
+BENCH-028,data_analyst,qa,qa,17,0,0.0,
+BENCH-028,data_analyst,product_design,product_design,17,0,0.0,
+BENCH-028,data_analyst,customer_support,customer_support,17,0,0.0,
+BENCH-028,data_analyst,operations,operations,31,1,0.125,Excel
+BENCH-028,data_analyst,compliance,compliance,17,0,0.0,
+BENCH-028,data_analyst,full_stack,full_stack,17,0,0.0,
+BENCH-029,devops,backend_java,backend_java,39,1,0.333,Docker; Java; Spring Boot
+BENCH-029,devops,frontend,frontend,12,0,0.0,
+BENCH-029,devops,data_analyst,data_analyst,12,0,0.0,
+BENCH-029,devops,devops,devops,62,2,0.556,AWS; Docker; Kubernetes; Terraform; Linux
+BENCH-029,devops,mobile,mobile,12,0,0.0,
+BENCH-029,devops,qa,qa,20,0,0.125,Java
+BENCH-029,devops,product_design,product_design,12,0,0.0,
+BENCH-029,devops,customer_support,customer_support,12,0,0.0,
+BENCH-029,devops,operations,operations,12,0,0.0,
+BENCH-029,devops,compliance,compliance,12,0,0.0,
+BENCH-029,devops,full_stack,full_stack,25,0,0.111,Docker
+BENCH-030,devops,backend_java,backend_java,25,0,0.111,Docker
+BENCH-030,devops,frontend,frontend,15,0,0.0,
+BENCH-030,devops,data_analyst,data_analyst,15,0,0.0,
+BENCH-030,devops,devops,devops,62,2,0.556,AWS; Docker; Kubernetes; Terraform; Linux
+BENCH-030,devops,mobile,mobile,15,0,0.0,
+BENCH-030,devops,qa,qa,15,0,0.0,
+BENCH-030,devops,product_design,product_design,13,0,0.0,
+BENCH-030,devops,customer_support,customer_support,20,0,0.0,
+BENCH-030,devops,operations,operations,12,0,0.0,
+BENCH-030,devops,compliance,compliance,13,0,0.0,
+BENCH-030,devops,full_stack,full_stack,26,0,0.111,Docker
+BENCH-031,devops,backend_java,backend_java,35,1,0.222,Docker; CI/CD
+BENCH-031,devops,frontend,frontend,20,0,0.0,
+BENCH-031,devops,data_analyst,data_analyst,20,0,0.0,
+BENCH-031,devops,devops,devops,72,3,0.667,AWS; Docker; Kubernetes; Terraform; Linux; CI/CD
+BENCH-031,devops,mobile,mobile,28,1,0.125,CI/CD
+BENCH-031,devops,qa,qa,28,1,0.125,CI/CD
+BENCH-031,devops,product_design,product_design,16,0,0.0,
+BENCH-031,devops,customer_support,customer_support,20,0,0.0,
+BENCH-031,devops,operations,operations,15,0,0.0,
+BENCH-031,devops,compliance,compliance,16,0,0.0,
+BENCH-031,devops,full_stack,full_stack,29,1,0.111,Docker
+BENCH-032,devops,backend_java,backend_java,37,1,0.222,Docker; CI/CD
+BENCH-032,devops,frontend,frontend,34,1,0.222,JavaScript; TypeScript
+BENCH-032,devops,data_analyst,data_analyst,20,0,0.0,
+BENCH-032,devops,devops,devops,74,3,0.667,AWS; Docker; Kubernetes; Terraform; Linux; CI/CD
+BENCH-032,devops,mobile,mobile,28,1,0.125,CI/CD
+BENCH-032,devops,qa,qa,28,1,0.125,CI/CD
+BENCH-032,devops,product_design,product_design,20,0,0.0,
+BENCH-032,devops,customer_support,customer_support,20,0,0.0,
+BENCH-032,devops,operations,operations,17,0,0.0,
+BENCH-032,devops,compliance,compliance,20,0,0.0,
+BENCH-032,devops,full_stack,full_stack,47,1,0.333,Docker; JavaScript; TypeScript
+BENCH-033,devops,backend_java,backend_java,47,1,0.333,Docker; CI/CD; Git
+BENCH-033,devops,frontend,frontend,27,0,0.111,Git
+BENCH-033,devops,data_analyst,data_analyst,20,0,0.0,
+BENCH-033,devops,devops,devops,84,3,0.778,AWS; Docker; Kubernetes; Terraform; Linux; CI/CD; Git
+BENCH-033,devops,mobile,mobile,36,1,0.25,CI/CD; Git
+BENCH-033,devops,qa,qa,36,1,0.25,CI/CD; Git
+BENCH-033,devops,product_design,product_design,20,0,0.0,
+BENCH-033,devops,customer_support,customer_support,20,0,0.0,
+BENCH-033,devops,operations,operations,20,0,0.0,
+BENCH-033,devops,compliance,compliance,20,0,0.0,
+BENCH-033,devops,full_stack,full_stack,40,1,0.222,Docker; Git
+BENCH-034,devops,backend_java,backend_java,47,1,0.333,Docker; CI/CD; Git
+BENCH-034,devops,frontend,frontend,27,0,0.111,Git
+BENCH-034,devops,data_analyst,data_analyst,20,0,0.0,
+BENCH-034,devops,devops,devops,84,3,0.778,AWS; Docker; Kubernetes; Terraform; Linux; CI/CD; Git
+BENCH-034,devops,mobile,mobile,36,1,0.25,CI/CD; Git
+BENCH-034,devops,qa,qa,36,1,0.25,CI/CD; Git
+BENCH-034,devops,product_design,product_design,20,0,0.0,
+BENCH-034,devops,customer_support,customer_support,20,0,0.0,
+BENCH-034,devops,operations,operations,20,0,0.0,
+BENCH-034,devops,compliance,compliance,20,0,0.0,
+BENCH-034,devops,full_stack,full_stack,40,1,0.222,Docker; Git
+BENCH-035,devops,backend_java,backend_java,61,2,0.556,Docker; CI/CD; Git; Java; Spring Boot
+BENCH-035,devops,frontend,frontend,27,0,0.111,Git
+BENCH-035,devops,data_analyst,data_analyst,20,0,0.0,
+BENCH-035,devops,devops,devops,91,3,0.889,AWS; Docker; Kubernetes; Terraform; Linux; CI/CD; Git; Prometheus
+BENCH-035,devops,mobile,mobile,36,1,0.25,CI/CD; Git
+BENCH-035,devops,qa,qa,44,1,0.375,CI/CD; Git; Java
+BENCH-035,devops,product_design,product_design,20,0,0.0,
+BENCH-035,devops,customer_support,customer_support,20,0,0.0,
+BENCH-035,devops,operations,operations,20,0,0.0,
+BENCH-035,devops,compliance,compliance,20,0,0.0,
+BENCH-035,devops,full_stack,full_stack,40,1,0.222,Docker; Git
+BENCH-036,devops,backend_java,backend_java,44,1,0.333,Docker; CI/CD; Git
+BENCH-036,devops,frontend,frontend,24,0,0.111,Git
+BENCH-036,devops,data_analyst,data_analyst,17,0,0.0,
+BENCH-036,devops,devops,devops,89,3,0.889,AWS; Docker; Kubernetes; Terraform; Linux; CI/CD; Git; Prometheus
+BENCH-036,devops,mobile,mobile,33,1,0.25,CI/CD; Git
+BENCH-036,devops,qa,qa,33,1,0.25,CI/CD; Git
+BENCH-036,devops,product_design,product_design,17,0,0.0,
+BENCH-036,devops,customer_support,customer_support,17,0,0.0,
+BENCH-036,devops,operations,operations,17,0,0.0,
+BENCH-036,devops,compliance,compliance,17,0,0.0,
+BENCH-036,devops,full_stack,full_stack,37,1,0.222,Docker; Git
+BENCH-037,devops,backend_java,backend_java,47,1,0.333,Docker; CI/CD; Git
+BENCH-037,devops,frontend,frontend,27,0,0.111,Git
+BENCH-037,devops,data_analyst,data_analyst,20,0,0.0,
+BENCH-037,devops,devops,devops,98,3,1.0,AWS; Docker; Kubernetes; Terraform; Linux; CI/CD; Git; Prometheus; Grafana
+BENCH-037,devops,mobile,mobile,36,1,0.25,CI/CD; Git
+BENCH-037,devops,qa,qa,36,1,0.25,CI/CD; Git
+BENCH-037,devops,product_design,product_design,20,0,0.0,
+BENCH-037,devops,customer_support,customer_support,20,0,0.0,
+BENCH-037,devops,operations,operations,20,0,0.0,
+BENCH-037,devops,compliance,compliance,20,0,0.0,
+BENCH-037,devops,full_stack,full_stack,40,1,0.222,Docker; Git
+BENCH-038,mobile,backend_java,backend_java,19,0,0.111,REST API
+BENCH-038,mobile,frontend,frontend,39,1,0.333,REST API; Angular; TypeScript
+BENCH-038,mobile,data_analyst,data_analyst,12,0,0.0,
+BENCH-038,mobile,devops,devops,12,0,0.0,
+BENCH-038,mobile,mobile,mobile,58,2,0.5,Flutter; Dart; Firebase; REST API
+BENCH-038,mobile,qa,qa,12,0,0.0,
+BENCH-038,mobile,product_design,product_design,12,0,0.0,
+BENCH-038,mobile,customer_support,customer_support,12,0,0.0,
+BENCH-038,mobile,operations,operations,12,0,0.0,
+BENCH-038,mobile,compliance,compliance,12,0,0.0,
+BENCH-038,mobile,full_stack,full_stack,39,1,0.333,REST API; Angular; TypeScript
+BENCH-039,mobile,backend_java,backend_java,19,0,0.111,REST API
+BENCH-039,mobile,frontend,frontend,27,0,0.111,REST API
+BENCH-039,mobile,data_analyst,data_analyst,15,0,0.0,
+BENCH-039,mobile,devops,devops,12,0,0.0,
+BENCH-039,mobile,mobile,mobile,69,2,0.625,Flutter; Dart; Firebase; REST API; Android
+BENCH-039,mobile,qa,qa,15,0,0.0,
+BENCH-039,mobile,product_design,product_design,13,0,0.0,
+BENCH-039,mobile,customer_support,customer_support,20,0,0.0,
+BENCH-039,mobile,operations,operations,12,0,0.0,
+BENCH-039,mobile,compliance,compliance,13,0,0.0,
+BENCH-039,mobile,full_stack,full_stack,26,0,0.111,REST API
+BENCH-040,mobile,backend_java,backend_java,22,0,0.111,REST API
+BENCH-040,mobile,frontend,frontend,32,1,0.111,REST API
+BENCH-040,mobile,data_analyst,data_analyst,20,0,0.0,
+BENCH-040,mobile,devops,devops,15,0,0.0,
+BENCH-040,mobile,mobile,mobile,74,3,0.625,Flutter; Dart; Firebase; REST API; Android
+BENCH-040,mobile,qa,qa,20,0,0.0,
+BENCH-040,mobile,product_design,product_design,16,0,0.0,
+BENCH-040,mobile,customer_support,customer_support,20,0,0.0,
+BENCH-040,mobile,operations,operations,15,0,0.0,
+BENCH-040,mobile,compliance,compliance,16,0,0.0,
+BENCH-040,mobile,full_stack,full_stack,29,1,0.111,REST API
+BENCH-041,mobile,backend_java,backend_java,24,0,0.111,REST API
+BENCH-041,mobile,frontend,frontend,47,1,0.333,REST API; JavaScript; TypeScript
+BENCH-041,mobile,data_analyst,data_analyst,20,0,0.0,
+BENCH-041,mobile,devops,devops,17,0,0.0,
+BENCH-041,mobile,mobile,mobile,82,3,0.75,Flutter; Dart; Firebase; REST API; Android; iOS
+BENCH-041,mobile,qa,qa,20,0,0.0,
+BENCH-041,mobile,product_design,product_design,20,0,0.0,
+BENCH-041,mobile,customer_support,customer_support,20,0,0.0,
+BENCH-041,mobile,operations,operations,17,0,0.0,
+BENCH-041,mobile,compliance,compliance,20,0,0.0,
+BENCH-041,mobile,full_stack,full_stack,47,1,0.333,REST API; JavaScript; TypeScript
+BENCH-042,mobile,backend_java,backend_java,27,0,0.111,REST API
+BENCH-042,mobile,frontend,frontend,32,1,0.111,REST API
+BENCH-042,mobile,data_analyst,data_analyst,20,0,0.0,
+BENCH-042,mobile,devops,devops,20,0,0.0,
+BENCH-042,mobile,mobile,mobile,82,3,0.75,Flutter; Dart; Firebase; REST API; Android; iOS
+BENCH-042,mobile,qa,qa,20,0,0.0,
+BENCH-042,mobile,product_design,product_design,20,0,0.0,
+BENCH-042,mobile,customer_support,customer_support,20,0,0.0,
+BENCH-042,mobile,operations,operations,20,0,0.0,
+BENCH-042,mobile,compliance,compliance,20,0,0.0,
+BENCH-042,mobile,full_stack,full_stack,32,1,0.111,REST API
+BENCH-043,mobile,backend_java,backend_java,27,0,0.111,REST API
+BENCH-043,mobile,frontend,frontend,32,1,0.111,REST API
+BENCH-043,mobile,data_analyst,data_analyst,20,0,0.0,
+BENCH-043,mobile,devops,devops,20,0,0.0,
+BENCH-043,mobile,mobile,mobile,82,3,0.75,Flutter; Dart; Firebase; REST API; Android; iOS
+BENCH-043,mobile,qa,qa,20,0,0.0,
+BENCH-043,mobile,product_design,product_design,20,0,0.0,
+BENCH-043,mobile,customer_support,customer_support,20,0,0.0,
+BENCH-043,mobile,operations,operations,20,0,0.0,
+BENCH-043,mobile,compliance,compliance,20,0,0.0,
+BENCH-043,mobile,full_stack,full_stack,32,1,0.111,REST API
+BENCH-044,mobile,backend_java,backend_java,32,1,0.222,REST API; Git
+BENCH-044,mobile,frontend,frontend,52,2,0.444,REST API; Git; Angular; TypeScript
+BENCH-044,mobile,data_analyst,data_analyst,17,0,0.0,
+BENCH-044,mobile,devops,devops,24,0,0.111,Git
+BENCH-044,mobile,mobile,mobile,88,3,0.875,Flutter; Dart; Firebase; REST API; Android; iOS; Git
+BENCH-044,mobile,qa,qa,25,0,0.125,Git
+BENCH-044,mobile,product_design,product_design,17,0,0.0,
+BENCH-044,mobile,customer_support,customer_support,17,0,0.0,
+BENCH-044,mobile,operations,operations,17,0,0.0,
+BENCH-044,mobile,compliance,compliance,17,0,0.0,
+BENCH-044,mobile,full_stack,full_stack,52,2,0.444,REST API; Git; Angular; TypeScript
+BENCH-045,mobile,backend_java,backend_java,34,1,0.222,REST API; Git
+BENCH-045,mobile,frontend,frontend,40,1,0.222,REST API; Git
+BENCH-045,mobile,data_analyst,data_analyst,20,0,0.0,
+BENCH-045,mobile,devops,devops,27,0,0.111,Git
+BENCH-045,mobile,mobile,mobile,90,3,0.875,Flutter; Dart; Firebase; REST API; Android; iOS; Git
+BENCH-045,mobile,qa,qa,28,1,0.125,Git
+BENCH-045,mobile,product_design,product_design,20,0,0.0,
+BENCH-045,mobile,customer_support,customer_support,20,0,0.0,
+BENCH-045,mobile,operations,operations,20,0,0.0,
+BENCH-045,mobile,compliance,compliance,20,0,0.0,
+BENCH-045,mobile,full_stack,full_stack,40,1,0.222,REST API; Git
+BENCH-046,mobile,backend_java,backend_java,41,1,0.333,REST API; Git; CI/CD
+BENCH-046,mobile,frontend,frontend,40,1,0.222,REST API; Git
+BENCH-046,mobile,data_analyst,data_analyst,20,0,0.0,
+BENCH-046,mobile,devops,devops,34,1,0.222,Git; CI/CD
+BENCH-046,mobile,mobile,mobile,98,3,1.0,Flutter; Dart; Firebase; REST API; Android; iOS; Git; CI/CD
+BENCH-046,mobile,qa,qa,36,1,0.25,Git; CI/CD
+BENCH-046,mobile,product_design,product_design,20,0,0.0,
+BENCH-046,mobile,customer_support,customer_support,20,0,0.0,
+BENCH-046,mobile,operations,operations,20,0,0.0,
+BENCH-046,mobile,compliance,compliance,20,0,0.0,
+BENCH-046,mobile,full_stack,full_stack,40,1,0.222,REST API; Git
+BENCH-047,qa,backend_java,backend_java,32,1,0.222,Java; Spring Boot
+BENCH-047,qa,frontend,frontend,18,0,0.0,
+BENCH-047,qa,data_analyst,data_analyst,12,0,0.0,
+BENCH-047,qa,devops,devops,12,0,0.0,
+BENCH-047,qa,mobile,mobile,12,0,0.0,
+BENCH-047,qa,qa,qa,67,2,0.625,Selenium; Cypress; Postman; API Testing; Java
+BENCH-047,qa,product_design,product_design,12,0,0.0,
+BENCH-047,qa,customer_support,customer_support,12,0,0.0,
+BENCH-047,qa,operations,operations,12,0,0.0,
+BENCH-047,qa,compliance,compliance,12,0,0.0,
+BENCH-047,qa,full_stack,full_stack,12,0,0.0,
+BENCH-048,qa,backend_java,backend_java,25,0,0.111,Java
+BENCH-048,qa,frontend,frontend,20,0,0.0,
+BENCH-048,qa,data_analyst,data_analyst,15,0,0.0,
+BENCH-048,qa,devops,devops,12,0,0.0,
+BENCH-048,qa,mobile,mobile,15,0,0.0,
+BENCH-048,qa,qa,qa,69,2,0.625,Selenium; Cypress; Postman; API Testing; Java
+BENCH-048,qa,product_design,product_design,13,0,0.0,
+BENCH-048,qa,customer_support,customer_support,20,0,0.0,
+BENCH-048,qa,operations,operations,12,0,0.0,
+BENCH-048,qa,compliance,compliance,13,0,0.0,
+BENCH-048,qa,full_stack,full_stack,13,0,0.0,
+BENCH-049,qa,backend_java,backend_java,27,0,0.111,Java
+BENCH-049,qa,frontend,frontend,25,0,0.0,
+BENCH-049,qa,data_analyst,data_analyst,20,0,0.0,
+BENCH-049,qa,devops,devops,15,0,0.0,
+BENCH-049,qa,mobile,mobile,20,0,0.0,
+BENCH-049,qa,qa,qa,74,3,0.625,Selenium; Cypress; Postman; API Testing; Java
+BENCH-049,qa,product_design,product_design,16,0,0.0,
+BENCH-049,qa,customer_support,customer_support,20,0,0.0,
+BENCH-049,qa,operations,operations,15,0,0.0,
+BENCH-049,qa,compliance,compliance,16,0,0.0,
+BENCH-049,qa,full_stack,full_stack,16,0,0.0,
+BENCH-050,qa,backend_java,backend_java,37,1,0.222,Java; CI/CD
+BENCH-050,qa,frontend,frontend,40,1,0.222,Angular; TypeScript
+BENCH-050,qa,data_analyst,data_analyst,20,0,0.0,
+BENCH-050,qa,devops,devops,24,0,0.111,CI/CD
+BENCH-050,qa,mobile,mobile,28,1,0.125,CI/CD
+BENCH-050,qa,qa,qa,82,3,0.75,Selenium; Cypress; Postman; API Testing; Java; CI/CD
+BENCH-050,qa,product_design,product_design,20,0,0.0,
+BENCH-050,qa,customer_support,customer_support,20,0,0.0,
+BENCH-050,qa,operations,operations,17,0,0.0,
+BENCH-050,qa,compliance,compliance,20,0,0.0,
+BENCH-050,qa,full_stack,full_stack,34,1,0.222,Angular; TypeScript
+BENCH-051,qa,backend_java,backend_java,40,1,0.222,Java; CI/CD
+BENCH-051,qa,frontend,frontend,25,0,0.0,
+BENCH-051,qa,data_analyst,data_analyst,20,0,0.0,
+BENCH-051,qa,devops,devops,27,0,0.111,CI/CD
+BENCH-051,qa,mobile,mobile,28,1,0.125,CI/CD
+BENCH-051,qa,qa,qa,82,3,0.75,Selenium; Cypress; Postman; API Testing; Java; CI/CD
+BENCH-051,qa,product_design,product_design,20,0,0.0,
+BENCH-051,qa,customer_support,customer_support,20,0,0.0,
+BENCH-051,qa,operations,operations,20,0,0.0,
+BENCH-051,qa,compliance,compliance,20,0,0.0,
+BENCH-051,qa,full_stack,full_stack,20,0,0.0,
+BENCH-052,qa,backend_java,backend_java,37,1,0.222,Java; CI/CD
+BENCH-052,qa,frontend,frontend,23,0,0.0,
+BENCH-052,qa,data_analyst,data_analyst,17,0,0.0,
+BENCH-052,qa,devops,devops,24,0,0.111,CI/CD
+BENCH-052,qa,mobile,mobile,25,0,0.125,CI/CD
+BENCH-052,qa,qa,qa,80,3,0.75,Selenium; Cypress; Postman; API Testing; Java; CI/CD
+BENCH-052,qa,product_design,product_design,17,0,0.0,
+BENCH-052,qa,customer_support,customer_support,17,0,0.0,
+BENCH-052,qa,operations,operations,17,0,0.0,
+BENCH-052,qa,compliance,compliance,17,0,0.0,
+BENCH-052,qa,full_stack,full_stack,17,0,0.0,
+BENCH-053,qa,backend_java,backend_java,47,1,0.333,Java; CI/CD; Spring Boot
+BENCH-053,qa,frontend,frontend,25,0,0.0,
+BENCH-053,qa,data_analyst,data_analyst,20,0,0.0,
+BENCH-053,qa,devops,devops,27,0,0.111,CI/CD
+BENCH-053,qa,mobile,mobile,28,1,0.125,CI/CD
+BENCH-053,qa,qa,qa,90,3,0.875,Selenium; Cypress; Postman; API Testing; Java; CI/CD; Agile
+BENCH-053,qa,product_design,product_design,20,0,0.0,
+BENCH-053,qa,customer_support,customer_support,20,0,0.0,
+BENCH-053,qa,operations,operations,20,0,0.0,
+BENCH-053,qa,compliance,compliance,20,0,0.0,
+BENCH-053,qa,full_stack,full_stack,20,0,0.0,
+BENCH-054,qa,backend_java,backend_java,40,1,0.222,Java; CI/CD
+BENCH-054,qa,frontend,frontend,25,0,0.0,
+BENCH-054,qa,data_analyst,data_analyst,20,0,0.0,
+BENCH-054,qa,devops,devops,27,0,0.111,CI/CD
+BENCH-054,qa,mobile,mobile,28,1,0.125,CI/CD
+BENCH-054,qa,qa,qa,90,3,0.875,Selenium; Cypress; Postman; API Testing; Java; CI/CD; Agile
+BENCH-054,qa,product_design,product_design,20,0,0.0,
+BENCH-054,qa,customer_support,customer_support,20,0,0.0,
+BENCH-054,qa,operations,operations,20,0,0.0,
+BENCH-054,qa,compliance,compliance,20,0,0.0,
+BENCH-054,qa,full_stack,full_stack,20,0,0.0,
+BENCH-055,qa,backend_java,backend_java,47,1,0.333,Java; CI/CD; Git
+BENCH-055,qa,frontend,frontend,32,1,0.111,Git
+BENCH-055,qa,data_analyst,data_analyst,20,0,0.0,
+BENCH-055,qa,devops,devops,34,1,0.222,CI/CD; Git
+BENCH-055,qa,mobile,mobile,36,1,0.25,CI/CD; Git
+BENCH-055,qa,qa,qa,98,3,1.0,Selenium; Cypress; Postman; API Testing; Java; CI/CD; Agile; Git
+BENCH-055,qa,product_design,product_design,20,0,0.0,
+BENCH-055,qa,customer_support,customer_support,20,0,0.0,
+BENCH-055,qa,operations,operations,20,0,0.0,
+BENCH-055,qa,compliance,compliance,20,0,0.0,
+BENCH-055,qa,full_stack,full_stack,27,0,0.111,Git
+BENCH-056,product_design,backend_java,backend_java,12,0,0.0,
+BENCH-056,product_design,frontend,frontend,32,1,0.222,Angular; TypeScript
+BENCH-056,product_design,data_analyst,data_analyst,12,0,0.0,
+BENCH-056,product_design,devops,devops,12,0,0.0,
+BENCH-056,product_design,mobile,mobile,12,0,0.0,
+BENCH-056,product_design,qa,qa,12,0,0.0,
+BENCH-056,product_design,product_design,product_design,63,2,0.571,Figma; UX Research; Prototyping; Design Systems
+BENCH-056,product_design,customer_support,customer_support,12,0,0.0,
+BENCH-056,product_design,operations,operations,12,0,0.0,
+BENCH-056,product_design,compliance,compliance,12,0,0.0,
+BENCH-056,product_design,full_stack,full_stack,32,1,0.222,Angular; TypeScript
+BENCH-057,product_design,backend_java,backend_java,12,0,0.0,
+BENCH-057,product_design,frontend,frontend,20,0,0.0,
+BENCH-057,product_design,data_analyst,data_analyst,15,0,0.0,
+BENCH-057,product_design,devops,devops,12,0,0.0,
+BENCH-057,product_design,mobile,mobile,15,0,0.0,
+BENCH-057,product_design,qa,qa,15,0,0.0,
+BENCH-057,product_design,product_design,product_design,64,2,0.571,Figma; UX Research; Prototyping; Design Systems
+BENCH-057,product_design,customer_support,customer_support,20,0,0.0,
+BENCH-057,product_design,operations,operations,12,0,0.0,
+BENCH-057,product_design,compliance,compliance,13,0,0.0,
+BENCH-057,product_design,full_stack,full_stack,19,0,0.0,
+BENCH-058,product_design,backend_java,backend_java,15,0,0.0,
+BENCH-058,product_design,frontend,frontend,25,0,0.0,
+BENCH-058,product_design,data_analyst,data_analyst,20,0,0.0,
+BENCH-058,product_design,devops,devops,15,0,0.0,
+BENCH-058,product_design,mobile,mobile,20,0,0.0,
+BENCH-058,product_design,qa,qa,20,0,0.0,
+BENCH-058,product_design,product_design,product_design,67,2,0.571,Figma; UX Research; Prototyping; Design Systems
+BENCH-058,product_design,customer_support,customer_support,20,0,0.0,
+BENCH-058,product_design,operations,operations,15,0,0.0,
+BENCH-058,product_design,compliance,compliance,16,0,0.0,
+BENCH-058,product_design,full_stack,full_stack,22,0,0.0,
+BENCH-059,product_design,backend_java,backend_java,17,0,0.0,
+BENCH-059,product_design,frontend,frontend,40,1,0.222,JavaScript; TypeScript
+BENCH-059,product_design,data_analyst,data_analyst,20,0,0.0,
+BENCH-059,product_design,devops,devops,17,0,0.0,
+BENCH-059,product_design,mobile,mobile,20,0,0.0,
+BENCH-059,product_design,qa,qa,20,0,0.0,
+BENCH-059,product_design,product_design,product_design,80,3,0.714,Figma; UX Research; Prototyping; Design Systems; User Testing
+BENCH-059,product_design,customer_support,customer_support,20,0,0.0,
+BENCH-059,product_design,operations,operations,17,0,0.0,
+BENCH-059,product_design,compliance,compliance,20,0,0.0,
+BENCH-059,product_design,full_stack,full_stack,40,1,0.222,JavaScript; TypeScript
+BENCH-060,product_design,backend_java,backend_java,17,0,0.0,
+BENCH-060,product_design,frontend,frontend,23,0,0.0,
+BENCH-060,product_design,data_analyst,data_analyst,17,0,0.0,
+BENCH-060,product_design,devops,devops,17,0,0.0,
+BENCH-060,product_design,mobile,mobile,17,0,0.0,
+BENCH-060,product_design,qa,qa,17,0,0.0,
+BENCH-060,product_design,product_design,product_design,77,3,0.714,Figma; UX Research; Prototyping; Design Systems; User Testing
+BENCH-060,product_design,customer_support,customer_support,17,0,0.0,
+BENCH-060,product_design,operations,operations,17,0,0.0,
+BENCH-060,product_design,compliance,compliance,17,0,0.0,
+BENCH-060,product_design,full_stack,full_stack,23,0,0.0,
+BENCH-061,product_design,backend_java,backend_java,20,0,0.0,
+BENCH-061,product_design,frontend,frontend,32,1,0.111,Accessibility
+BENCH-061,product_design,data_analyst,data_analyst,20,0,0.0,
+BENCH-061,product_design,devops,devops,20,0,0.0,
+BENCH-061,product_design,mobile,mobile,20,0,0.0,
+BENCH-061,product_design,qa,qa,20,0,0.0,
+BENCH-061,product_design,product_design,product_design,89,3,0.857,Figma; UX Research; Prototyping; Design Systems; User Testing; Accessibility
+BENCH-061,product_design,customer_support,customer_support,20,0,0.0,
+BENCH-061,product_design,operations,operations,20,0,0.0,
+BENCH-061,product_design,compliance,compliance,20,0,0.0,
+BENCH-061,product_design,full_stack,full_stack,25,0,0.0,
+BENCH-062,product_design,backend_java,backend_java,20,0,0.0,
+BENCH-062,product_design,frontend,frontend,47,1,0.333,Accessibility; Angular; TypeScript
+BENCH-062,product_design,data_analyst,data_analyst,20,0,0.0,
+BENCH-062,product_design,devops,devops,20,0,0.0,
+BENCH-062,product_design,mobile,mobile,20,0,0.0,
+BENCH-062,product_design,qa,qa,20,0,0.0,
+BENCH-062,product_design,product_design,product_design,89,3,0.857,Figma; UX Research; Prototyping; Design Systems; User Testing; Accessibility
+BENCH-062,product_design,customer_support,customer_support,20,0,0.0,
+BENCH-062,product_design,operations,operations,20,0,0.0,
+BENCH-062,product_design,compliance,compliance,20,0,0.0,
+BENCH-062,product_design,full_stack,full_stack,40,1,0.222,Angular; TypeScript
+BENCH-063,product_design,backend_java,backend_java,20,0,0.0,
+BENCH-063,product_design,frontend,frontend,32,1,0.111,Accessibility
+BENCH-063,product_design,data_analyst,data_analyst,20,0,0.0,
+BENCH-063,product_design,devops,devops,20,0,0.0,
+BENCH-063,product_design,mobile,mobile,20,0,0.0,
+BENCH-063,product_design,qa,qa,20,0,0.0,
+BENCH-063,product_design,product_design,product_design,98,3,1.0,Figma; UX Research; Prototyping; Design Systems; User Testing; Accessibility; Communication
+BENCH-063,product_design,customer_support,customer_support,28,1,0.125,Communication
+BENCH-063,product_design,operations,operations,28,1,0.125,Communication
+BENCH-063,product_design,compliance,compliance,28,1,0.125,Communication
+BENCH-063,product_design,full_stack,full_stack,25,0,0.0,
+BENCH-064,product_design,backend_java,backend_java,20,0,0.0,
+BENCH-064,product_design,frontend,frontend,32,1,0.111,Accessibility
+BENCH-064,product_design,data_analyst,data_analyst,20,0,0.0,
+BENCH-064,product_design,devops,devops,20,0,0.0,
+BENCH-064,product_design,mobile,mobile,20,0,0.0,
+BENCH-064,product_design,qa,qa,20,0,0.0,
+BENCH-064,product_design,product_design,product_design,98,3,1.0,Figma; UX Research; Prototyping; Design Systems; User Testing; Accessibility; Communication
+BENCH-064,product_design,customer_support,customer_support,28,1,0.125,Communication
+BENCH-064,product_design,operations,operations,28,1,0.125,Communication
+BENCH-064,product_design,compliance,compliance,28,1,0.125,Communication
+BENCH-064,product_design,full_stack,full_stack,25,0,0.0,
+BENCH-065,customer_support,backend_java,backend_java,12,0,0.0,
+BENCH-065,customer_support,frontend,frontend,12,0,0.0,
+BENCH-065,customer_support,data_analyst,data_analyst,12,0,0.0,
+BENCH-065,customer_support,devops,devops,12,0,0.0,
+BENCH-065,customer_support,mobile,mobile,12,0,0.0,
+BENCH-065,customer_support,qa,qa,12,0,0.0,
+BENCH-065,customer_support,product_design,product_design,21,0,0.143,Communication
+BENCH-065,customer_support,customer_support,customer_support,58,2,0.5,Customer Support; Communication; French; English
+BENCH-065,customer_support,operations,operations,42,1,0.375,Communication; Logistics; Inventory
+BENCH-065,customer_support,compliance,compliance,20,0,0.125,Communication
+BENCH-065,customer_support,full_stack,full_stack,12,0,0.0,
+BENCH-066,customer_support,backend_java,backend_java,12,0,0.0,
+BENCH-066,customer_support,frontend,frontend,15,0,0.0,
+BENCH-066,customer_support,data_analyst,data_analyst,15,0,0.0,
+BENCH-066,customer_support,devops,devops,12,0,0.0,
+BENCH-066,customer_support,mobile,mobile,15,0,0.0,
+BENCH-066,customer_support,qa,qa,15,0,0.0,
+BENCH-066,customer_support,product_design,product_design,22,0,0.143,Communication
+BENCH-066,customer_support,customer_support,customer_support,74,3,0.625,Customer Support; Communication; French; English; Zendesk
+BENCH-066,customer_support,operations,operations,26,0,0.125,Communication
+BENCH-066,customer_support,compliance,compliance,21,0,0.125,Communication
+BENCH-066,customer_support,full_stack,full_stack,13,0,0.0,
+BENCH-067,customer_support,backend_java,backend_java,15,0,0.0,
+BENCH-067,customer_support,frontend,frontend,20,0,0.0,
+BENCH-067,customer_support,data_analyst,data_analyst,20,0,0.0,
+BENCH-067,customer_support,devops,devops,15,0,0.0,
+BENCH-067,customer_support,mobile,mobile,20,0,0.0,
+BENCH-067,customer_support,qa,qa,20,0,0.0,
+BENCH-067,customer_support,product_design,product_design,26,0,0.143,Communication
+BENCH-067,customer_support,customer_support,customer_support,74,3,0.625,Customer Support; Communication; French; English; Zendesk
+BENCH-067,customer_support,operations,operations,28,1,0.125,Communication
+BENCH-067,customer_support,compliance,compliance,24,0,0.125,Communication
+BENCH-067,customer_support,full_stack,full_stack,16,0,0.0,
+BENCH-068,customer_support,backend_java,backend_java,15,0,0.0,
+BENCH-068,customer_support,frontend,frontend,17,0,0.0,
+BENCH-068,customer_support,data_analyst,data_analyst,17,0,0.0,
+BENCH-068,customer_support,devops,devops,15,0,0.0,
+BENCH-068,customer_support,mobile,mobile,17,0,0.0,
+BENCH-068,customer_support,qa,qa,17,0,0.0,
+BENCH-068,customer_support,product_design,product_design,26,0,0.143,Communication
+BENCH-068,customer_support,customer_support,customer_support,80,3,0.75,Customer Support; Communication; French; English; Zendesk; Documentation
+BENCH-068,customer_support,operations,operations,28,1,0.125,Communication
+BENCH-068,customer_support,compliance,compliance,33,1,0.25,Communication; Documentation
+BENCH-068,customer_support,full_stack,full_stack,17,0,0.0,
+BENCH-069,customer_support,backend_java,backend_java,20,0,0.0,
+BENCH-069,customer_support,frontend,frontend,20,0,0.0,
+BENCH-069,customer_support,data_analyst,data_analyst,20,0,0.0,
+BENCH-069,customer_support,devops,devops,20,0,0.0,
+BENCH-069,customer_support,mobile,mobile,20,0,0.0,
+BENCH-069,customer_support,qa,qa,20,0,0.0,
+BENCH-069,customer_support,product_design,product_design,29,1,0.143,Communication
+BENCH-069,customer_support,customer_support,customer_support,82,3,0.75,Customer Support; Communication; French; English; Zendesk; Documentation
+BENCH-069,customer_support,operations,operations,33,1,0.125,Communication
+BENCH-069,customer_support,compliance,compliance,36,1,0.25,Communication; Documentation
+BENCH-069,customer_support,full_stack,full_stack,20,0,0.0,
+BENCH-070,customer_support,backend_java,backend_java,20,0,0.0,
+BENCH-070,customer_support,frontend,frontend,20,0,0.0,
+BENCH-070,customer_support,data_analyst,data_analyst,20,0,0.0,
+BENCH-070,customer_support,devops,devops,20,0,0.0,
+BENCH-070,customer_support,mobile,mobile,20,0,0.0,
+BENCH-070,customer_support,qa,qa,20,0,0.0,
+BENCH-070,customer_support,product_design,product_design,29,1,0.143,Communication
+BENCH-070,customer_support,customer_support,customer_support,82,3,0.75,Customer Support; Communication; French; English; Zendesk; Documentation
+BENCH-070,customer_support,operations,operations,33,1,0.125,Communication
+BENCH-070,customer_support,compliance,compliance,36,1,0.25,Communication; Documentation
+BENCH-070,customer_support,full_stack,full_stack,20,0,0.0,
+BENCH-071,customer_support,backend_java,backend_java,20,0,0.0,
+BENCH-071,customer_support,frontend,frontend,20,0,0.0,
+BENCH-071,customer_support,data_analyst,data_analyst,20,0,0.0,
+BENCH-071,customer_support,devops,devops,20,0,0.0,
+BENCH-071,customer_support,mobile,mobile,20,0,0.0,
+BENCH-071,customer_support,qa,qa,20,0,0.0,
+BENCH-071,customer_support,product_design,product_design,29,1,0.143,Communication
+BENCH-071,customer_support,customer_support,customer_support,90,3,0.875,Customer Support; Communication; French; English; Zendesk; Documentation; Training
+BENCH-071,customer_support,operations,operations,50,2,0.375,Communication; Logistics; Inventory
+BENCH-071,customer_support,compliance,compliance,36,1,0.25,Communication; Documentation
+BENCH-071,customer_support,full_stack,full_stack,20,0,0.0,
+BENCH-072,customer_support,backend_java,backend_java,20,0,0.0,
+BENCH-072,customer_support,frontend,frontend,20,0,0.0,
+BENCH-072,customer_support,data_analyst,data_analyst,20,0,0.0,
+BENCH-072,customer_support,devops,devops,20,0,0.0,
+BENCH-072,customer_support,mobile,mobile,20,0,0.0,
+BENCH-072,customer_support,qa,qa,20,0,0.0,
+BENCH-072,customer_support,product_design,product_design,29,1,0.143,Communication
+BENCH-072,customer_support,customer_support,customer_support,90,3,0.875,Customer Support; Communication; French; English; Zendesk; Documentation; Training
+BENCH-072,customer_support,operations,operations,33,1,0.125,Communication
+BENCH-072,customer_support,compliance,compliance,36,1,0.25,Communication; Documentation
+BENCH-072,customer_support,full_stack,full_stack,20,0,0.0,
+BENCH-073,customer_support,backend_java,backend_java,20,0,0.0,
+BENCH-073,customer_support,frontend,frontend,20,0,0.0,
+BENCH-073,customer_support,data_analyst,data_analyst,20,0,0.0,
+BENCH-073,customer_support,devops,devops,20,0,0.0,
+BENCH-073,customer_support,mobile,mobile,20,0,0.0,
+BENCH-073,customer_support,qa,qa,20,0,0.0,
+BENCH-073,customer_support,product_design,product_design,29,1,0.143,Communication
+BENCH-073,customer_support,customer_support,customer_support,98,3,1.0,Customer Support; Communication; French; English; Zendesk; Documentation; Training; Problem Solving
+BENCH-073,customer_support,operations,operations,33,1,0.125,Communication
+BENCH-073,customer_support,compliance,compliance,36,1,0.25,Communication; Documentation
+BENCH-073,customer_support,full_stack,full_stack,20,0,0.0,
+BENCH-074,operations,backend_java,backend_java,19,0,0.111,SQL
+BENCH-074,operations,frontend,frontend,12,0,0.0,
+BENCH-074,operations,data_analyst,data_analyst,42,1,0.375,Excel; SQL; Python
+BENCH-074,operations,devops,devops,12,0,0.0,
+BENCH-074,operations,mobile,mobile,12,0,0.0,
+BENCH-074,operations,qa,qa,12,0,0.0,
+BENCH-074,operations,product_design,product_design,12,0,0.0,
+BENCH-074,operations,customer_support,customer_support,18,0,0.0,
+BENCH-074,operations,operations,operations,58,2,0.5,Logistics; Inventory; WMS; Excel
+BENCH-074,operations,compliance,compliance,12,0,0.0,
+BENCH-074,operations,full_stack,full_stack,12,0,0.0,
+BENCH-075,operations,backend_java,backend_java,12,0,0.0,
+BENCH-075,operations,frontend,frontend,15,0,0.0,
+BENCH-075,operations,data_analyst,data_analyst,28,1,0.125,Excel
+BENCH-075,operations,devops,devops,12,0,0.0,
+BENCH-075,operations,mobile,mobile,15,0,0.0,
+BENCH-075,operations,qa,qa,15,0,0.0,
+BENCH-075,operations,product_design,product_design,13,0,0.0,
+BENCH-075,operations,customer_support,customer_support,25,0,0.0,
+BENCH-075,operations,operations,operations,67,2,0.625,Logistics; Inventory; WMS; Excel; Team Leadership
+BENCH-075,operations,compliance,compliance,13,0,0.0,
+BENCH-075,operations,full_stack,full_stack,13,0,0.0,
+BENCH-076,operations,backend_java,backend_java,12,0,0.0,
+BENCH-076,operations,frontend,frontend,17,0,0.0,
+BENCH-076,operations,data_analyst,data_analyst,31,1,0.125,Excel
+BENCH-076,operations,devops,devops,12,0,0.0,
+BENCH-076,operations,mobile,mobile,17,0,0.0,
+BENCH-076,operations,qa,qa,17,0,0.0,
+BENCH-076,operations,product_design,product_design,14,0,0.0,
+BENCH-076,operations,customer_support,customer_support,23,0,0.0,
+BENCH-076,operations,operations,operations,67,2,0.625,Logistics; Inventory; WMS; Excel; Team Leadership
+BENCH-076,operations,compliance,compliance,14,0,0.0,
+BENCH-076,operations,full_stack,full_stack,14,0,0.0,
+BENCH-077,operations,backend_java,backend_java,17,0,0.0,
+BENCH-077,operations,frontend,frontend,20,0,0.0,
+BENCH-077,operations,data_analyst,data_analyst,33,1,0.125,Excel
+BENCH-077,operations,devops,devops,17,0,0.0,
+BENCH-077,operations,mobile,mobile,20,0,0.0,
+BENCH-077,operations,qa,qa,20,0,0.0,
+BENCH-077,operations,product_design,product_design,29,1,0.143,Communication
+BENCH-077,operations,customer_support,customer_support,42,1,0.25,Customer Support; Communication
+BENCH-077,operations,operations,operations,88,3,0.875,Logistics; Inventory; WMS; Excel; Team Leadership; Reporting; Communication
+BENCH-077,operations,compliance,compliance,28,1,0.125,Communication
+BENCH-077,operations,full_stack,full_stack,20,0,0.0,
+BENCH-078,operations,backend_java,backend_java,20,0,0.0,
+BENCH-078,operations,frontend,frontend,20,0,0.0,
+BENCH-078,operations,data_analyst,data_analyst,33,1,0.125,Excel
+BENCH-078,operations,devops,devops,20,0,0.0,
+BENCH-078,operations,mobile,mobile,20,0,0.0,
+BENCH-078,operations,qa,qa,20,0,0.0,
+BENCH-078,operations,product_design,product_design,20,0,0.0,
+BENCH-078,operations,customer_support,customer_support,25,0,0.0,
+BENCH-078,operations,operations,operations,82,3,0.75,Logistics; Inventory; WMS; Excel; Team Leadership; Reporting
+BENCH-078,operations,compliance,compliance,20,0,0.0,
+BENCH-078,operations,full_stack,full_stack,20,0,0.0,
+BENCH-079,operations,backend_java,backend_java,20,0,0.0,
+BENCH-079,operations,frontend,frontend,20,0,0.0,
+BENCH-079,operations,data_analyst,data_analyst,33,1,0.125,Excel
+BENCH-079,operations,devops,devops,20,0,0.0,
+BENCH-079,operations,mobile,mobile,20,0,0.0,
+BENCH-079,operations,qa,qa,20,0,0.0,
+BENCH-079,operations,product_design,product_design,20,0,0.0,
+BENCH-079,operations,customer_support,customer_support,25,0,0.0,
+BENCH-079,operations,operations,operations,82,3,0.75,Logistics; Inventory; WMS; Excel; Team Leadership; Reporting
+BENCH-079,operations,compliance,compliance,20,0,0.0,
+BENCH-079,operations,full_stack,full_stack,20,0,0.0,
+BENCH-080,operations,backend_java,backend_java,27,0,0.111,SQL
+BENCH-080,operations,frontend,frontend,20,0,0.0,
+BENCH-080,operations,data_analyst,data_analyst,50,2,0.375,Excel; SQL; Python
+BENCH-080,operations,devops,devops,20,0,0.0,
+BENCH-080,operations,mobile,mobile,20,0,0.0,
+BENCH-080,operations,qa,qa,20,0,0.0,
+BENCH-080,operations,product_design,product_design,20,0,0.0,
+BENCH-080,operations,customer_support,customer_support,25,0,0.0,
+BENCH-080,operations,operations,operations,90,3,0.875,Logistics; Inventory; WMS; Excel; Team Leadership; Reporting; Optimization
+BENCH-080,operations,compliance,compliance,20,0,0.0,
+BENCH-080,operations,full_stack,full_stack,20,0,0.0,
+BENCH-081,operations,backend_java,backend_java,20,0,0.0,
+BENCH-081,operations,frontend,frontend,20,0,0.0,
+BENCH-081,operations,data_analyst,data_analyst,33,1,0.125,Excel
+BENCH-081,operations,devops,devops,20,0,0.0,
+BENCH-081,operations,mobile,mobile,20,0,0.0,
+BENCH-081,operations,qa,qa,20,0,0.0,
+BENCH-081,operations,product_design,product_design,20,0,0.0,
+BENCH-081,operations,customer_support,customer_support,25,0,0.0,
+BENCH-081,operations,operations,operations,90,3,0.875,Logistics; Inventory; WMS; Excel; Team Leadership; Reporting; Optimization
+BENCH-081,operations,compliance,compliance,20,0,0.0,
+BENCH-081,operations,full_stack,full_stack,20,0,0.0,
+BENCH-082,operations,backend_java,backend_java,20,0,0.0,
+BENCH-082,operations,frontend,frontend,20,0,0.0,
+BENCH-082,operations,data_analyst,data_analyst,33,1,0.125,Excel
+BENCH-082,operations,devops,devops,20,0,0.0,
+BENCH-082,operations,mobile,mobile,20,0,0.0,
+BENCH-082,operations,qa,qa,20,0,0.0,
+BENCH-082,operations,product_design,product_design,29,1,0.143,Communication
+BENCH-082,operations,customer_support,customer_support,33,1,0.125,Communication
+BENCH-082,operations,operations,operations,98,3,1.0,Logistics; Inventory; WMS; Excel; Team Leadership; Reporting; Optimization; Communication
+BENCH-082,operations,compliance,compliance,28,1,0.125,Communication
+BENCH-082,operations,full_stack,full_stack,20,0,0.0,
+BENCH-083,compliance,backend_java,backend_java,19,0,0.111,SQL
+BENCH-083,compliance,frontend,frontend,12,0,0.0,
+BENCH-083,compliance,data_analyst,data_analyst,34,1,0.25,SQL; Python
+BENCH-083,compliance,devops,devops,12,0,0.0,
+BENCH-083,compliance,mobile,mobile,12,0,0.0,
+BENCH-083,compliance,qa,qa,12,0,0.0,
+BENCH-083,compliance,product_design,product_design,12,0,0.0,
+BENCH-083,compliance,customer_support,customer_support,18,0,0.0,
+BENCH-083,compliance,operations,operations,12,0,0.0,
+BENCH-083,compliance,compliance,compliance,58,2,0.5,Compliance; AML; Auditing; Risk Management
+BENCH-083,compliance,full_stack,full_stack,12,0,0.0,
+BENCH-084,compliance,backend_java,backend_java,10,0,0.0,
+BENCH-084,compliance,frontend,frontend,12,0,0.0,
+BENCH-084,compliance,data_analyst,data_analyst,18,0,0.0,
+BENCH-084,compliance,devops,devops,10,0,0.0,
+BENCH-084,compliance,mobile,mobile,12,0,0.0,
+BENCH-084,compliance,qa,qa,12,0,0.0,
+BENCH-084,compliance,product_design,product_design,11,0,0.0,
+BENCH-084,compliance,customer_support,customer_support,23,0,0.0,
+BENCH-084,compliance,operations,operations,10,0,0.0,
+BENCH-084,compliance,compliance,compliance,65,2,0.625,Compliance; AML; Auditing; Risk Management; Regulatory
+BENCH-084,compliance,full_stack,full_stack,11,0,0.0,
+BENCH-085,compliance,backend_java,backend_java,15,0,0.0,
+BENCH-085,compliance,frontend,frontend,20,0,0.0,
+BENCH-085,compliance,data_analyst,data_analyst,25,0,0.0,
+BENCH-085,compliance,devops,devops,15,0,0.0,
+BENCH-085,compliance,mobile,mobile,20,0,0.0,
+BENCH-085,compliance,qa,qa,20,0,0.0,
+BENCH-085,compliance,product_design,product_design,16,0,0.0,
+BENCH-085,compliance,customer_support,customer_support,25,0,0.0,
+BENCH-085,compliance,operations,operations,15,0,0.0,
+BENCH-085,compliance,compliance,compliance,71,2,0.625,Compliance; AML; Auditing; Risk Management; Regulatory
+BENCH-085,compliance,full_stack,full_stack,16,0,0.0,
+BENCH-086,compliance,backend_java,backend_java,17,0,0.0,
+BENCH-086,compliance,frontend,frontend,20,0,0.0,
+BENCH-086,compliance,data_analyst,data_analyst,25,0,0.0,
+BENCH-086,compliance,devops,devops,17,0,0.0,
+BENCH-086,compliance,mobile,mobile,20,0,0.0,
+BENCH-086,compliance,qa,qa,20,0,0.0,
+BENCH-086,compliance,product_design,product_design,29,1,0.143,Communication
+BENCH-086,compliance,customer_support,customer_support,42,1,0.25,Customer Support; Communication
+BENCH-086,compliance,operations,operations,25,0,0.125,Communication
+BENCH-086,compliance,compliance,compliance,90,3,0.875,Compliance; AML; Auditing; Risk Management; Regulatory; KYC; Communication
+BENCH-086,compliance,full_stack,full_stack,20,0,0.0,
+BENCH-087,compliance,backend_java,backend_java,20,0,0.0,
+BENCH-087,compliance,frontend,frontend,20,0,0.0,
+BENCH-087,compliance,data_analyst,data_analyst,25,0,0.0,
+BENCH-087,compliance,devops,devops,20,0,0.0,
+BENCH-087,compliance,mobile,mobile,20,0,0.0,
+BENCH-087,compliance,qa,qa,20,0,0.0,
+BENCH-087,compliance,product_design,product_design,20,0,0.0,
+BENCH-087,compliance,customer_support,customer_support,25,0,0.0,
+BENCH-087,compliance,operations,operations,20,0,0.0,
+BENCH-087,compliance,compliance,compliance,82,3,0.75,Compliance; AML; Auditing; Risk Management; Regulatory; KYC
+BENCH-087,compliance,full_stack,full_stack,20,0,0.0,
+BENCH-088,compliance,backend_java,backend_java,20,0,0.0,
+BENCH-088,compliance,frontend,frontend,20,0,0.0,
+BENCH-088,compliance,data_analyst,data_analyst,25,0,0.0,
+BENCH-088,compliance,devops,devops,20,0,0.0,
+BENCH-088,compliance,mobile,mobile,20,0,0.0,
+BENCH-088,compliance,qa,qa,20,0,0.0,
+BENCH-088,compliance,product_design,product_design,20,0,0.0,
+BENCH-088,compliance,customer_support,customer_support,25,0,0.0,
+BENCH-088,compliance,operations,operations,20,0,0.0,
+BENCH-088,compliance,compliance,compliance,82,3,0.75,Compliance; AML; Auditing; Risk Management; Regulatory; KYC
+BENCH-088,compliance,full_stack,full_stack,20,0,0.0,
+BENCH-089,compliance,backend_java,backend_java,27,0,0.111,SQL
+BENCH-089,compliance,frontend,frontend,20,0,0.0,
+BENCH-089,compliance,data_analyst,data_analyst,42,1,0.25,SQL; Python
+BENCH-089,compliance,devops,devops,20,0,0.0,
+BENCH-089,compliance,mobile,mobile,20,0,0.0,
+BENCH-089,compliance,qa,qa,20,0,0.0,
+BENCH-089,compliance,product_design,product_design,20,0,0.0,
+BENCH-089,compliance,customer_support,customer_support,33,1,0.125,Documentation
+BENCH-089,compliance,operations,operations,20,0,0.0,
+BENCH-089,compliance,compliance,compliance,90,3,0.875,Compliance; AML; Auditing; Risk Management; Regulatory; KYC; Documentation
+BENCH-089,compliance,full_stack,full_stack,20,0,0.0,
+BENCH-090,compliance,backend_java,backend_java,20,0,0.0,
+BENCH-090,compliance,frontend,frontend,20,0,0.0,
+BENCH-090,compliance,data_analyst,data_analyst,25,0,0.0,
+BENCH-090,compliance,devops,devops,20,0,0.0,
+BENCH-090,compliance,mobile,mobile,20,0,0.0,
+BENCH-090,compliance,qa,qa,20,0,0.0,
+BENCH-090,compliance,product_design,product_design,20,0,0.0,
+BENCH-090,compliance,customer_support,customer_support,33,1,0.125,Documentation
+BENCH-090,compliance,operations,operations,20,0,0.0,
+BENCH-090,compliance,compliance,compliance,90,3,0.875,Compliance; AML; Auditing; Risk Management; Regulatory; KYC; Documentation
+BENCH-090,compliance,full_stack,full_stack,20,0,0.0,
+BENCH-091,compliance,backend_java,backend_java,20,0,0.0,
+BENCH-091,compliance,frontend,frontend,20,0,0.0,
+BENCH-091,compliance,data_analyst,data_analyst,25,0,0.0,
+BENCH-091,compliance,devops,devops,20,0,0.0,
+BENCH-091,compliance,mobile,mobile,20,0,0.0,
+BENCH-091,compliance,qa,qa,20,0,0.0,
+BENCH-091,compliance,product_design,product_design,29,1,0.143,Communication
+BENCH-091,compliance,customer_support,customer_support,42,1,0.25,Documentation; Communication
+BENCH-091,compliance,operations,operations,28,1,0.125,Communication
+BENCH-091,compliance,compliance,compliance,98,3,1.0,Compliance; AML; Auditing; Risk Management; Regulatory; KYC; Documentation; Communication
+BENCH-091,compliance,full_stack,full_stack,20,0,0.0,
+BENCH-092,full_stack,backend_java,backend_java,15,0,0.0,
+BENCH-092,full_stack,frontend,frontend,37,1,0.333,JavaScript; TypeScript; Angular
+BENCH-092,full_stack,data_analyst,data_analyst,10,0,0.0,
+BENCH-092,full_stack,devops,devops,10,0,0.0,
+BENCH-092,full_stack,mobile,mobile,10,0,0.0,
+BENCH-092,full_stack,qa,qa,10,0,0.0,
+BENCH-092,full_stack,product_design,product_design,10,0,0.0,
+BENCH-092,full_stack,customer_support,customer_support,10,0,0.0,
+BENCH-092,full_stack,operations,operations,10,0,0.0,
+BENCH-092,full_stack,compliance,compliance,10,0,0.0,
+BENCH-092,full_stack,full_stack,full_stack,60,2,0.556,JavaScript; TypeScript; React; Node.js; Angular
+BENCH-093,full_stack,backend_java,backend_java,18,0,0.0,
+BENCH-093,full_stack,frontend,frontend,42,1,0.333,JavaScript; TypeScript; Angular
+BENCH-093,full_stack,data_analyst,data_analyst,15,0,0.0,
+BENCH-093,full_stack,devops,devops,12,0,0.0,
+BENCH-093,full_stack,mobile,mobile,15,0,0.0,
+BENCH-093,full_stack,qa,qa,15,0,0.0,
+BENCH-093,full_stack,product_design,product_design,13,0,0.0,
+BENCH-093,full_stack,customer_support,customer_support,20,0,0.0,
+BENCH-093,full_stack,operations,operations,12,0,0.0,
+BENCH-093,full_stack,compliance,compliance,13,0,0.0,
+BENCH-093,full_stack,full_stack,full_stack,63,2,0.556,JavaScript; TypeScript; React; Node.js; Angular
+BENCH-094,full_stack,backend_java,backend_java,27,0,0.111,PostgreSQL
+BENCH-094,full_stack,frontend,frontend,47,1,0.333,JavaScript; TypeScript; Angular
+BENCH-094,full_stack,data_analyst,data_analyst,20,0,0.0,
+BENCH-094,full_stack,devops,devops,15,0,0.0,
+BENCH-094,full_stack,mobile,mobile,20,0,0.0,
+BENCH-094,full_stack,qa,qa,20,0,0.0,
+BENCH-094,full_stack,product_design,product_design,16,0,0.0,
+BENCH-094,full_stack,customer_support,customer_support,20,0,0.0,
+BENCH-094,full_stack,operations,operations,15,0,0.0,
+BENCH-094,full_stack,compliance,compliance,16,0,0.0,
+BENCH-094,full_stack,full_stack,full_stack,74,3,0.667,JavaScript; TypeScript; React; Node.js; Angular; PostgreSQL
+BENCH-095,full_stack,backend_java,backend_java,44,1,0.333,PostgreSQL; Java; Spring Boot
+BENCH-095,full_stack,frontend,frontend,47,1,0.333,JavaScript; TypeScript; Angular
+BENCH-095,full_stack,data_analyst,data_analyst,20,0,0.0,
+BENCH-095,full_stack,devops,devops,17,0,0.0,
+BENCH-095,full_stack,mobile,mobile,20,0,0.0,
+BENCH-095,full_stack,qa,qa,28,1,0.125,Java
+BENCH-095,full_stack,product_design,product_design,20,0,0.0,
+BENCH-095,full_stack,customer_support,customer_support,20,0,0.0,
+BENCH-095,full_stack,operations,operations,17,0,0.0,
+BENCH-095,full_stack,compliance,compliance,20,0,0.0,
+BENCH-095,full_stack,full_stack,full_stack,77,3,0.667,JavaScript; TypeScript; React; Node.js; Angular; PostgreSQL
+BENCH-096,full_stack,backend_java,backend_java,40,1,0.222,PostgreSQL; Docker
+BENCH-096,full_stack,frontend,frontend,47,1,0.333,JavaScript; TypeScript; Angular
+BENCH-096,full_stack,data_analyst,data_analyst,20,0,0.0,
+BENCH-096,full_stack,devops,devops,27,0,0.111,Docker
+BENCH-096,full_stack,mobile,mobile,20,0,0.0,
+BENCH-096,full_stack,qa,qa,20,0,0.0,
+BENCH-096,full_stack,product_design,product_design,20,0,0.0,
+BENCH-096,full_stack,customer_support,customer_support,20,0,0.0,
+BENCH-096,full_stack,operations,operations,20,0,0.0,
+BENCH-096,full_stack,compliance,compliance,20,0,0.0,
+BENCH-096,full_stack,full_stack,full_stack,84,3,0.778,JavaScript; TypeScript; React; Node.js; Angular; PostgreSQL; Docker
+BENCH-097,full_stack,backend_java,backend_java,40,1,0.222,PostgreSQL; Docker
+BENCH-097,full_stack,frontend,frontend,47,1,0.333,JavaScript; TypeScript; Angular
+BENCH-097,full_stack,data_analyst,data_analyst,20,0,0.0,
+BENCH-097,full_stack,devops,devops,27,0,0.111,Docker
+BENCH-097,full_stack,mobile,mobile,20,0,0.0,
+BENCH-097,full_stack,qa,qa,20,0,0.0,
+BENCH-097,full_stack,product_design,product_design,20,0,0.0,
+BENCH-097,full_stack,customer_support,customer_support,20,0,0.0,
+BENCH-097,full_stack,operations,operations,20,0,0.0,
+BENCH-097,full_stack,compliance,compliance,20,0,0.0,
+BENCH-097,full_stack,full_stack,full_stack,84,3,0.778,JavaScript; TypeScript; React; Node.js; Angular; PostgreSQL; Docker
+BENCH-098,full_stack,backend_java,backend_java,47,1,0.333,PostgreSQL; Docker; REST API
+BENCH-098,full_stack,frontend,frontend,54,2,0.444,JavaScript; TypeScript; Angular; REST API
+BENCH-098,full_stack,data_analyst,data_analyst,20,0,0.0,
+BENCH-098,full_stack,devops,devops,27,0,0.111,Docker
+BENCH-098,full_stack,mobile,mobile,28,1,0.125,REST API
+BENCH-098,full_stack,qa,qa,20,0,0.0,
+BENCH-098,full_stack,product_design,product_design,20,0,0.0,
+BENCH-098,full_stack,customer_support,customer_support,20,0,0.0,
+BENCH-098,full_stack,operations,operations,20,0,0.0,
+BENCH-098,full_stack,compliance,compliance,20,0,0.0,
+BENCH-098,full_stack,full_stack,full_stack,91,3,0.889,JavaScript; TypeScript; React; Node.js; Angular; PostgreSQL; Docker; REST API
+BENCH-099,full_stack,backend_java,backend_java,47,1,0.333,PostgreSQL; Docker; REST API
+BENCH-099,full_stack,frontend,frontend,54,2,0.444,JavaScript; TypeScript; Angular; REST API
+BENCH-099,full_stack,data_analyst,data_analyst,20,0,0.0,
+BENCH-099,full_stack,devops,devops,27,0,0.111,Docker
+BENCH-099,full_stack,mobile,mobile,28,1,0.125,REST API
+BENCH-099,full_stack,qa,qa,20,0,0.0,
+BENCH-099,full_stack,product_design,product_design,20,0,0.0,
+BENCH-099,full_stack,customer_support,customer_support,20,0,0.0,
+BENCH-099,full_stack,operations,operations,20,0,0.0,
+BENCH-099,full_stack,compliance,compliance,20,0,0.0,
+BENCH-099,full_stack,full_stack,full_stack,91,3,0.889,JavaScript; TypeScript; React; Node.js; Angular; PostgreSQL; Docker; REST API
+BENCH-100,full_stack,backend_java,backend_java,54,2,0.444,PostgreSQL; Docker; REST API; Git
+BENCH-100,full_stack,frontend,frontend,61,2,0.556,JavaScript; TypeScript; Angular; REST API; Git
+BENCH-100,full_stack,data_analyst,data_analyst,20,0,0.0,
+BENCH-100,full_stack,devops,devops,34,1,0.222,Docker; Git
+BENCH-100,full_stack,mobile,mobile,36,1,0.25,REST API; Git
+BENCH-100,full_stack,qa,qa,28,1,0.125,Git
+BENCH-100,full_stack,product_design,product_design,20,0,0.0,
+BENCH-100,full_stack,customer_support,customer_support,20,0,0.0,
+BENCH-100,full_stack,operations,operations,20,0,0.0,
+BENCH-100,full_stack,compliance,compliance,20,0,0.0,
+BENCH-100,full_stack,full_stack,full_stack,98,3,1.0,JavaScript; TypeScript; React; Node.js; Angular; PostgreSQL; Docker; REST API; Git

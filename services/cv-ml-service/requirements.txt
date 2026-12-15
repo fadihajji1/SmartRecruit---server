@@ -3,3 +3,4 @@ uvicorn[standard]==0.34.2
 scikit-learn==1.6.1
 numpy==2.2.5
 pydantic==2.11.4
+fastembed==0.7.3

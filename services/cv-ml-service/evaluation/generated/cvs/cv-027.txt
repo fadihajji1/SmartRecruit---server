@@ -1,0 +1,23 @@
+Maya Dridi
+Data Analyst | Tunis, Tunisia | candidate027@benchmark.smartrecruit.test | Languages: Arabic, French, English, German
+PROFILE
+French-first data analyst professional with 9 years of experience delivering measurable work across SQL, Python, Pandas. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2017–2026 | data analyst Lead | Northstar Labs (fictional)
+- Delivered AML monitoring review; documented control gaps and remediation steps.
+- Applied SQL, Python, Pandas, Power BI to documented project requirements, review and handover.
+- Worked with a cross-functional product and operations group; recorded outcomes and lessons learned.
+2014–2017 | Earlier data analyst role | Atlas Services (fictional)
+- Supported AML monitoring review and improved delivery consistency with SQL and Python.
+SELECTED PROJECTS
+- AML monitoring review: documented control gaps and remediation steps. Tools and methods: SQL, Python, Pandas, Power BI, Excel.
+- Payment reconciliation service: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+PhD in Computer Engineering | Institut National (fictional) | 2018
+Relevant coursework: databases, statistics, project methods, professional communication.
+CERTIFICATIONS
+ITIL Foundation
+SKILLS
+SQL, Python, Pandas, Power BI, Excel, Data Analysis, Statistics
+ADDITIONAL
+Work samples: data-analyst-027. Preferred work: hybrid. References available on request.

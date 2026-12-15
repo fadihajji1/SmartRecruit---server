@@ -1,5 +1,5 @@
 {
-  "version": "skills-v1",
+  "version": "skills-v2",
   "skills": [
     {
       "canonical": "Python",
@@ -397,6 +397,204 @@
     },
     {
       "canonical": "Terraform",
+      "aliases": [],
+      "category": "devops",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "RxJS",
+      "aliases": ["Reactive Extensions for JavaScript"],
+      "category": "framework",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Accessibility",
+      "aliases": ["accessible design", "WCAG", "web accessibility"],
+      "category": "design",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Statistics",
+      "aliases": ["statistical analysis", "statistical methods"],
+      "category": "data",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Customer Support",
+      "aliases": ["customer service", "customer care", "customer success"],
+      "category": "service",
+      "requirement": "required"
+    },
+    {
+      "canonical": "French",
+      "aliases": ["French language", "français"],
+      "category": "language",
+      "requirement": "required"
+    },
+    {
+      "canonical": "English",
+      "aliases": ["English language"],
+      "category": "language",
+      "requirement": "required"
+    },
+    {
+      "canonical": "Zendesk",
+      "aliases": [],
+      "category": "tools",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Documentation",
+      "aliases": ["technical documentation", "document writing"],
+      "category": "communication",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Training",
+      "aliases": ["user training", "coaching users"],
+      "category": "service",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Problem Solving",
+      "aliases": ["problem-solving", "issue resolution", "troubleshooting"],
+      "category": "soft-skill",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Logistics",
+      "aliases": ["supply chain"],
+      "category": "operations",
+      "requirement": "required"
+    },
+    {
+      "canonical": "Inventory",
+      "aliases": ["stock control", "inventory management"],
+      "category": "operations",
+      "requirement": "required"
+    },
+    {
+      "canonical": "WMS",
+      "aliases": ["warehouse management system", "warehouse management systems"],
+      "category": "operations",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Team Leadership",
+      "aliases": ["leading teams", "team lead"],
+      "category": "management",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Reporting",
+      "aliases": ["KPI reporting", "management reporting"],
+      "category": "operations",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Optimization",
+      "aliases": ["process optimization", "process optimisation"],
+      "category": "operations",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Compliance",
+      "aliases": ["regulatory compliance", "compliance controls"],
+      "category": "risk",
+      "requirement": "required"
+    },
+    {
+      "canonical": "AML",
+      "aliases": ["anti-money laundering", "anti money laundering"],
+      "category": "risk",
+      "requirement": "required"
+    },
+    {
+      "canonical": "Auditing",
+      "aliases": ["audit", "internal audit", "internal auditing"],
+      "category": "risk",
+      "requirement": "required"
+    },
+    {
+      "canonical": "Risk Management",
+      "aliases": ["risk assessment", "risk controls"],
+      "category": "risk",
+      "requirement": "required"
+    },
+    {
+      "canonical": "Regulatory",
+      "aliases": ["regulatory requirements", "regulations"],
+      "category": "risk",
+      "requirement": "required"
+    },
+    {
+      "canonical": "KYC",
+      "aliases": ["know your customer"],
+      "category": "risk",
+      "requirement": "required"
+    },
+    {
+      "canonical": "UX Research",
+      "aliases": ["user research", "user needs research"],
+      "category": "design",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Prototyping",
+      "aliases": ["prototype design", "interactive prototypes"],
+      "category": "design",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Design Systems",
+      "aliases": ["design system", "component library"],
+      "category": "design",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "User Testing",
+      "aliases": ["usability testing", "user acceptance testing"],
+      "category": "design",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Android",
+      "aliases": ["Android development"],
+      "category": "mobile",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "iOS",
+      "aliases": ["iOS development"],
+      "category": "mobile",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Firebase",
+      "aliases": [],
+      "category": "mobile",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Postman",
+      "aliases": [],
+      "category": "testing",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "API Testing",
+      "aliases": ["API test automation", "REST API testing"],
+      "category": "testing",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Prometheus",
+      "aliases": [],
+      "category": "devops",
+      "requirement": "preferred"
+    },
+    {
+      "canonical": "Grafana",
       "aliases": [],
       "category": "devops",
       "requirement": "preferred"

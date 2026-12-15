@@ -5,6 +5,7 @@ A standalone Python/FastAPI microservice that adds a genuine, explainable NLP/ML
 ## What it does
 
 - Receives extracted CV text and a target job description (the existing Java service already extracts uploaded files with Apache Tika).
+- Uses the configured multilingual embedding model when `fastembed` is installed and the model is available; otherwise the scorer reports and uses TF-IDF fallback.
 - Fits TF-IDF vocabulary and inverse-document-frequency weights on a fixed, versioned reference corpus plus the submitted job description. If the corpus file is missing, it falls back to fitting on the submitted CV/job pair.
 - Computes cosine similarity between the two TF-IDF vectors.
 - Detects skills from the versioned `app/resources/skills.json` English/French ontology and returns matched resume phrases as evidence.
@@ -39,6 +40,10 @@ Set `CV_ML_TEXT_WEIGHT` to a number from `0` to `1` to configure the text score 
 ## Evaluation
 
 Run the illustrative labeled-pairs ranking harness from this directory with `python evaluate_model.py`. It calls the scoring function directly and reports Recall@3 and NDCG@3. Extend `tests/labeled_pairs.csv` with more `query_id` groups, one CV paired with several job descriptions, and human relevance grades from 0 (unrelated) to 3 (highly relevant). This small illustrative dataset is not a validation of hiring outcomes.
+
+See [EVALUATION_PLAN.md](EVALUATION_PLAN.md) for the annotation rubric, dataset handling, and held-out evaluation plan.
+
+Before tuning weights or training a model, use a larger, independently labeled evaluation set. Have at least two qualified reviewers grade each CV/job pair using a shared, job-related rubric; adjudicate disagreements; keep every CV and job posting confined to one data split; and report ranking metrics by role family, language, seniority, and document extraction quality. Do not use past hire/reject decisions as ground-truth relevance labels. Store only data with an approved purpose, access controls, and retention period. The score is advisory and must not make or automatically order hiring decisions.
 
 ## API
 

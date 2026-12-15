@@ -1,0 +1,21 @@
+Zied Haddad
+QA Automation Engineer | Tunis, Tunisia | candidate050@benchmark.smartrecruit.test | Languages: French, English
+PROFILE
+French and English qa professional with 3 years of experience delivering measurable work across Selenium, Cypress, Postman. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2023–2026 | qa Specialist | Northstar Labs (fictional)
+- Delivered Warehouse slotting review; improved pick-path efficiency by 16%.
+- Applied Selenium, Cypress, Postman, API Testing to documented project requirements, review and handover.
+- Worked with a cross-functional product and operations group; recorded outcomes and lessons learned.
+SELECTED PROJECTS
+- Warehouse slotting review: improved pick-path efficiency by 16%. Tools and methods: Selenium, Cypress, Postman, API Testing, Java.
+- Dispatcher design system: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Professional diploma with industry certifications | Institut National (fictional) | 2021
+Relevant coursework: databases, statistics, project methods, professional communication.
+CERTIFICATIONS
+AML/KYC Compliance Certificate
+SKILLS
+Selenium, Cypress, Postman, API Testing, Java, CI/CD, Angular, TypeScript
+ADDITIONAL
+Work samples: qa-050. Preferred work: hybrid. References available on request.

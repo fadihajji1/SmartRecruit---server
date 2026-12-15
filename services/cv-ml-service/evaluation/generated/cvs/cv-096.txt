@@ -1,0 +1,23 @@
+Maya Saidi
+Full Stack Developer | Tunis, Tunisia | candidate096@benchmark.smartrecruit.test | Languages: Arabic, French, English, German
+PROFILE
+French-first full stack professional with 4 years of experience delivering measurable work across JavaScript, TypeScript, React. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2022–2026 | full stack Specialist | Northstar Labs (fictional)
+- Delivered Mobile field app; supported offline workflows for 400 users.
+- Applied JavaScript, TypeScript, React, Node.js to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+2019–2022 | Earlier full stack role | Atlas Services (fictional)
+- Supported Mobile field app and improved delivery consistency with JavaScript and TypeScript.
+SELECTED PROJECTS
+- Mobile field app: supported offline workflows for 400 users. Tools and methods: JavaScript, TypeScript, React, Node.js, Angular.
+- Customer help center: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Bachelor degree in Business Administration | Institut National (fictional) | 2020
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+Google Data Analytics Certificate
+SKILLS
+JavaScript, TypeScript, React, Node.js, Angular, PostgreSQL, Docker
+ADDITIONAL
+Work samples: full-stack-096. Preferred work: on-site or hybrid. References available on request.

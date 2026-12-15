@@ -1,0 +1,21 @@
+Omar Ferchichi
+QA Automation Engineer | Tunis, Tunisia | candidate048@benchmark.smartrecruit.test | Languages: Arabic, French, English
+PROFILE
+French-first qa professional with 1 years of experience delivering measurable work across Selenium, Cypress, Postman. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2025–2026 | qa Associate | Northstar Labs (fictional)
+- Delivered Dispatcher design system; reduced repeated interface patterns across products.
+- Applied Selenium, Cypress, Postman, API Testing to documented project requirements, review and handover.
+- Worked with a cross-functional product and operations group; recorded outcomes and lessons learned.
+SELECTED PROJECTS
+- Dispatcher design system: reduced repeated interface patterns across products. Tools and methods: Selenium, Cypress, Postman, API Testing, Java.
+- Mobile field app: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Associate degree in Applied Computing | Institut National (fictional) | 2023
+Relevant coursework: databases, statistics, project methods, professional communication.
+CERTIFICATIONS
+Certified Kubernetes Administrator
+SKILLS
+Selenium, Cypress, Postman, API Testing, Java
+ADDITIONAL
+Work samples: qa-048. Preferred work: hybrid. References available on request.

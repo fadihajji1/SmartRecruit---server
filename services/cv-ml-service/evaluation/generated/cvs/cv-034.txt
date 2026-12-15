@@ -1,0 +1,23 @@
+Fares Khaldi
+Cloud DevOps Engineer | Tunis, Tunisia | candidate034@benchmark.smartrecruit.test | Languages: French, English
+PROFILE
+English-first devops professional with 5 years of experience delivering measurable work across AWS, Docker, Kubernetes. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2021–2026 | devops Specialist | Northstar Labs (fictional)
+- Delivered Warehouse slotting review; improved pick-path efficiency by 16%.
+- Applied AWS, Docker, Kubernetes, Terraform to documented project requirements, review and handover.
+- Worked with a cross-functional product and operations group; recorded outcomes and lessons learned.
+2018–2021 | Earlier devops role | Atlas Services (fictional)
+- Supported Warehouse slotting review and improved delivery consistency with AWS and Docker.
+SELECTED PROJECTS
+- Warehouse slotting review: improved pick-path efficiency by 16%. Tools and methods: AWS, Docker, Kubernetes, Terraform, Linux.
+- Warehouse slotting review: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Professional diploma with industry certifications | Institut National (fictional) | 2019
+Relevant coursework: databases, statistics, project methods, professional communication.
+CERTIFICATIONS
+AML/KYC Compliance Certificate
+SKILLS
+AWS, Docker, Kubernetes, Terraform, Linux, CI/CD, Git
+ADDITIONAL
+Work samples: devops-034. Preferred work: hybrid. References available on request.

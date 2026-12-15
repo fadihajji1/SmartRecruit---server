@@ -1,0 +1,23 @@
+Sami Hamdi
+Frontend Engineer | Tunis, Tunisia | candidate019@benchmark.smartrecruit.test | Languages: Arabic, French, English, German
+PROFILE
+English-first frontend professional with 12 years of experience delivering measurable work across Angular, TypeScript, JavaScript. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2014–2026 | frontend Lead | Northstar Labs (fictional)
+- Delivered AML monitoring review; documented control gaps and remediation steps.
+- Applied Angular, TypeScript, JavaScript, HTML to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+2011–2014 | Earlier frontend role | Atlas Services (fictional)
+- Supported AML monitoring review and improved delivery consistency with Angular and TypeScript.
+SELECTED PROJECTS
+- AML monitoring review: documented control gaps and remediation steps. Tools and methods: Angular, TypeScript, JavaScript, HTML, CSS.
+- Accessible clinic portal: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+PhD in Computer Engineering | Institut National (fictional) | 2018
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+ITIL Foundation
+SKILLS
+Angular, TypeScript, JavaScript, HTML, CSS, RxJS, REST API, Accessibility, Git
+ADDITIONAL
+Work samples: frontend-019. Preferred work: on-site or hybrid. References available on request.

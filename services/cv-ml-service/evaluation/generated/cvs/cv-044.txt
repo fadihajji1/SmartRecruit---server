@@ -1,0 +1,23 @@
+Dorra Ayari
+Flutter Mobile Engineer | Tunis, Tunisia | candidate044@benchmark.smartrecruit.test | Languages: Arabic, French
+PROFILE
+French and English mobile professional with 7 years of experience delivering measurable work across Flutter, Dart, Firebase. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2019–2026 | mobile Lead | Northstar Labs (fictional)
+- Delivered Payment reconciliation service; reduced manual reconciliation by 28%.
+- Applied Flutter, Dart, Firebase, REST API to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+2016–2019 | Earlier mobile role | Atlas Services (fictional)
+- Supported Payment reconciliation service and improved delivery consistency with Flutter and Dart.
+SELECTED PROJECTS
+- Payment reconciliation service: reduced manual reconciliation by 28%. Tools and methods: Flutter, Dart, Firebase, REST API, Android.
+- AML monitoring review: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Vocational Diploma in Information Systems | Institut National (fictional) | 2018
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+No professional certification listed.
+SKILLS
+Flutter, Dart, Firebase, REST API, Android, iOS, Git, Angular, TypeScript
+ADDITIONAL
+Work samples: mobile-044. Preferred work: on-site or hybrid. References available on request.

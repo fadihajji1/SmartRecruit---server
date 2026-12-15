@@ -1,0 +1,23 @@
+Ines Ayari
+Data Analyst | Tunis, Tunisia | candidate026@benchmark.smartrecruit.test | Languages: French, English
+PROFILE
+French and English data analyst professional with 7 years of experience delivering measurable work across SQL, Python, Pandas. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2019–2026 | data analyst Lead | Northstar Labs (fictional)
+- Delivered Warehouse slotting review; improved pick-path efficiency by 16%.
+- Applied SQL, Python, Pandas, Power BI to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+2016–2019 | Earlier data analyst role | Atlas Services (fictional)
+- Supported Warehouse slotting review and improved delivery consistency with SQL and Python.
+SELECTED PROJECTS
+- Warehouse slotting review: improved pick-path efficiency by 16%. Tools and methods: SQL, Python, Pandas, Power BI, Excel.
+- AML monitoring review: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Professional diploma with industry certifications | Institut National (fictional) | 2018
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+AML/KYC Compliance Certificate
+SKILLS
+SQL, Python, Pandas, Power BI, Excel, Data Analysis, Statistics
+ADDITIONAL
+Work samples: data-analyst-026. Preferred work: on-site or hybrid. References available on request.

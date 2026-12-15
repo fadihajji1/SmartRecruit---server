@@ -1,0 +1,1101 @@
+﻿candidateId,candidateFamily,jobId,jobFamily,expectedScore,expectedGrade,skillCoverageExpected,expectedOverlap
+BENCH-001,backend_java,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,60,2,0.556,Java; Spring Boot; SQL; PostgreSQL; Docker
+BENCH-001,backend_java,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,10,0,0.0,
+BENCH-001,backend_java,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,10,0,0.0,
+BENCH-001,backend_java,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,18,0,0.125,SQL
+BENCH-001,backend_java,aed0f051-064f-4f71-9057-3382857a55eb,devops,17,0,0.111,Docker
+BENCH-001,backend_java,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,24,0,0.222,JavaScript; TypeScript
+BENCH-001,backend_java,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,44,1,0.444,PostgreSQL; Docker; JavaScript; TypeScript
+BENCH-001,backend_java,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,10,0,0.0,
+BENCH-001,backend_java,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,10,0,0.0,
+BENCH-001,backend_java,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,10,0,0.0,
+BENCH-001,backend_java,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,23,0,0.125,Java
+BENCH-002,backend_java,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,62,2,0.556,Java; Spring Boot; SQL; PostgreSQL; Docker
+BENCH-002,backend_java,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,13,0,0.0,
+BENCH-002,backend_java,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-002,backend_java,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,23,0,0.125,SQL
+BENCH-002,backend_java,aed0f051-064f-4f71-9057-3382857a55eb,devops,19,0,0.111,Docker
+BENCH-002,backend_java,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,15,0,0.0,
+BENCH-002,backend_java,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,33,1,0.222,PostgreSQL; Docker
+BENCH-002,backend_java,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,15,0,0.0,
+BENCH-002,backend_java,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,12,0,0.0,
+BENCH-002,backend_java,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,13,0,0.0,
+BENCH-002,backend_java,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,28,1,0.125,Java
+BENCH-003,backend_java,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,72,3,0.667,Java; Spring Boot; SQL; PostgreSQL; Docker; Kafka
+BENCH-003,backend_java,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,16,0,0.0,
+BENCH-003,backend_java,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-003,backend_java,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,28,1,0.125,SQL
+BENCH-003,backend_java,aed0f051-064f-4f71-9057-3382857a55eb,devops,22,0,0.111,Docker
+BENCH-003,backend_java,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-003,backend_java,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,36,1,0.222,PostgreSQL; Docker
+BENCH-003,backend_java,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-003,backend_java,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,15,0,0.0,
+BENCH-003,backend_java,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,16,0,0.0,
+BENCH-003,backend_java,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,33,1,0.125,Java
+BENCH-004,backend_java,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,74,3,0.667,Java; Spring Boot; SQL; PostgreSQL; Docker; Kafka
+BENCH-004,backend_java,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-004,backend_java,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-004,backend_java,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,28,1,0.125,SQL
+BENCH-004,backend_java,aed0f051-064f-4f71-9057-3382857a55eb,devops,24,0,0.111,Docker
+BENCH-004,backend_java,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-004,backend_java,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,40,1,0.222,PostgreSQL; Docker
+BENCH-004,backend_java,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-004,backend_java,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,17,0,0.0,
+BENCH-004,backend_java,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-004,backend_java,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,50,2,0.375,Java; Selenium; Cypress
+BENCH-005,backend_java,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,84,3,0.778,Java; Spring Boot; SQL; PostgreSQL; Docker; Kafka; REST API
+BENCH-005,backend_java,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-005,backend_java,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-005,backend_java,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,28,1,0.125,SQL
+BENCH-005,backend_java,aed0f051-064f-4f71-9057-3382857a55eb,devops,27,0,0.111,Docker
+BENCH-005,backend_java,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,27,0,0.111,REST API
+BENCH-005,backend_java,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,47,1,0.333,PostgreSQL; Docker; REST API
+BENCH-005,backend_java,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,28,1,0.125,REST API
+BENCH-005,backend_java,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-005,backend_java,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-005,backend_java,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,33,1,0.125,Java
+BENCH-006,backend_java,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,84,3,0.778,Java; Spring Boot; SQL; PostgreSQL; Docker; Kafka; REST API
+BENCH-006,backend_java,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-006,backend_java,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-006,backend_java,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,28,1,0.125,SQL
+BENCH-006,backend_java,aed0f051-064f-4f71-9057-3382857a55eb,devops,27,0,0.111,Docker
+BENCH-006,backend_java,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,27,0,0.111,REST API
+BENCH-006,backend_java,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,47,1,0.333,PostgreSQL; Docker; REST API
+BENCH-006,backend_java,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,28,1,0.125,REST API
+BENCH-006,backend_java,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-006,backend_java,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-006,backend_java,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,33,1,0.125,Java
+BENCH-007,backend_java,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,91,3,0.889,Java; Spring Boot; SQL; PostgreSQL; Docker; Kafka; REST API; Git
+BENCH-007,backend_java,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-007,backend_java,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-007,backend_java,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,28,1,0.125,SQL
+BENCH-007,backend_java,aed0f051-064f-4f71-9057-3382857a55eb,devops,34,1,0.222,Docker; Git
+BENCH-007,backend_java,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,49,1,0.444,REST API; Git; JavaScript; TypeScript
+BENCH-007,backend_java,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,69,2,0.667,PostgreSQL; Docker; REST API; Git; JavaScript; TypeScript
+BENCH-007,backend_java,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,36,1,0.25,REST API; Git
+BENCH-007,backend_java,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-007,backend_java,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-007,backend_java,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,42,1,0.25,Java; Git
+BENCH-008,backend_java,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,91,3,0.889,Java; Spring Boot; SQL; PostgreSQL; Docker; Kafka; REST API; Git
+BENCH-008,backend_java,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-008,backend_java,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-008,backend_java,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,28,1,0.125,SQL
+BENCH-008,backend_java,aed0f051-064f-4f71-9057-3382857a55eb,devops,34,1,0.222,Docker; Git
+BENCH-008,backend_java,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,34,1,0.222,REST API; Git
+BENCH-008,backend_java,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,54,2,0.444,PostgreSQL; Docker; REST API; Git
+BENCH-008,backend_java,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,36,1,0.25,REST API; Git
+BENCH-008,backend_java,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-008,backend_java,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-008,backend_java,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,42,1,0.25,Java; Git
+BENCH-009,backend_java,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,98,3,1.0,Java; Spring Boot; SQL; PostgreSQL; Docker; Kafka; REST API; Git; CI/CD
+BENCH-009,backend_java,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-009,backend_java,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-009,backend_java,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,28,1,0.125,SQL
+BENCH-009,backend_java,aed0f051-064f-4f71-9057-3382857a55eb,devops,41,1,0.333,Docker; Git; CI/CD
+BENCH-009,backend_java,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,34,1,0.222,REST API; Git
+BENCH-009,backend_java,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,54,2,0.444,PostgreSQL; Docker; REST API; Git
+BENCH-009,backend_java,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,44,1,0.375,REST API; Git; CI/CD
+BENCH-009,backend_java,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-009,backend_java,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-009,backend_java,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,50,2,0.375,Java; Git; CI/CD
+BENCH-010,backend_java,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,98,3,1.0,Java; Spring Boot; SQL; PostgreSQL; Docker; Kafka; REST API; Git; CI/CD
+BENCH-010,backend_java,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-010,backend_java,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-010,backend_java,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,28,1,0.125,SQL
+BENCH-010,backend_java,aed0f051-064f-4f71-9057-3382857a55eb,devops,41,1,0.333,Docker; Git; CI/CD
+BENCH-010,backend_java,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,34,1,0.222,REST API; Git
+BENCH-010,backend_java,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,54,2,0.444,PostgreSQL; Docker; REST API; Git
+BENCH-010,backend_java,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,44,1,0.375,REST API; Git; CI/CD
+BENCH-010,backend_java,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-010,backend_java,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-010,backend_java,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,66,2,0.625,Java; Git; CI/CD; Selenium; Cypress
+BENCH-011,frontend,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,12,0,0.0,
+BENCH-011,frontend,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,12,0,0.0,
+BENCH-011,frontend,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,12,0,0.0,
+BENCH-011,frontend,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,12,0,0.0,
+BENCH-011,frontend,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-011,frontend,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,62,2,0.556,Angular; TypeScript; JavaScript; HTML; CSS
+BENCH-011,frontend,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,39,1,0.333,Angular; TypeScript; JavaScript
+BENCH-011,frontend,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,12,0,0.0,
+BENCH-011,frontend,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,12,0,0.0,
+BENCH-011,frontend,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,18,0,0.0,
+BENCH-011,frontend,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,12,0,0.0,
+BENCH-012,frontend,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,12,0,0.0,
+BENCH-012,frontend,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,13,0,0.0,
+BENCH-012,frontend,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-012,frontend,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,15,0,0.0,
+BENCH-012,frontend,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-012,frontend,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,65,2,0.556,Angular; TypeScript; JavaScript; HTML; CSS
+BENCH-012,frontend,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,40,1,0.333,Angular; TypeScript; JavaScript
+BENCH-012,frontend,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,15,0,0.0,
+BENCH-012,frontend,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,12,0,0.0,
+BENCH-012,frontend,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,19,0,0.0,
+BENCH-012,frontend,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,15,0,0.0,
+BENCH-013,frontend,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,15,0,0.0,
+BENCH-013,frontend,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,16,0,0.0,
+BENCH-013,frontend,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-013,frontend,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-013,frontend,aed0f051-064f-4f71-9057-3382857a55eb,devops,15,0,0.0,
+BENCH-013,frontend,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,77,3,0.667,Angular; TypeScript; JavaScript; HTML; CSS; RxJS
+BENCH-013,frontend,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,44,1,0.333,Angular; TypeScript; JavaScript
+BENCH-013,frontend,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-013,frontend,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,15,0,0.0,
+BENCH-013,frontend,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,22,0,0.0,
+BENCH-013,frontend,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-014,frontend,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,17,0,0.0,
+BENCH-014,frontend,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-014,frontend,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-014,frontend,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-014,frontend,aed0f051-064f-4f71-9057-3382857a55eb,devops,17,0,0.0,
+BENCH-014,frontend,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,77,3,0.667,Angular; TypeScript; JavaScript; HTML; CSS; RxJS
+BENCH-014,frontend,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,47,1,0.333,Angular; TypeScript; JavaScript
+BENCH-014,frontend,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-014,frontend,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,17,0,0.0,
+BENCH-014,frontend,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,44,1,0.286,Figma; UX Research
+BENCH-014,frontend,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-015,frontend,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,27,0,0.111,REST API
+BENCH-015,frontend,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-015,frontend,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-015,frontend,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-015,frontend,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-015,frontend,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,84,3,0.778,Angular; TypeScript; JavaScript; HTML; CSS; RxJS; REST API
+BENCH-015,frontend,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,54,2,0.444,Angular; TypeScript; JavaScript; REST API
+BENCH-015,frontend,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,28,1,0.125,REST API
+BENCH-015,frontend,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-015,frontend,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,25,0,0.0,
+BENCH-015,frontend,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-016,frontend,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,27,0,0.111,REST API
+BENCH-016,frontend,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-016,frontend,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-016,frontend,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-016,frontend,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-016,frontend,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,84,3,0.778,Angular; TypeScript; JavaScript; HTML; CSS; RxJS; REST API
+BENCH-016,frontend,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,54,2,0.444,Angular; TypeScript; JavaScript; REST API
+BENCH-016,frontend,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,28,1,0.125,REST API
+BENCH-016,frontend,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-016,frontend,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,25,0,0.0,
+BENCH-016,frontend,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-017,frontend,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,27,0,0.111,REST API
+BENCH-017,frontend,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-017,frontend,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-017,frontend,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-017,frontend,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-017,frontend,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,91,3,0.889,Angular; TypeScript; JavaScript; HTML; CSS; RxJS; REST API; Accessibility
+BENCH-017,frontend,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,54,2,0.444,Angular; TypeScript; JavaScript; REST API
+BENCH-017,frontend,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,28,1,0.125,REST API
+BENCH-017,frontend,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-017,frontend,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,35,1,0.143,Accessibility
+BENCH-017,frontend,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-018,frontend,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,27,0,0.111,REST API
+BENCH-018,frontend,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-018,frontend,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-018,frontend,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-018,frontend,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-018,frontend,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,91,3,0.889,Angular; TypeScript; JavaScript; HTML; CSS; RxJS; REST API; Accessibility
+BENCH-018,frontend,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,54,2,0.444,Angular; TypeScript; JavaScript; REST API
+BENCH-018,frontend,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,28,1,0.125,REST API
+BENCH-018,frontend,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-018,frontend,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,35,1,0.143,Accessibility
+BENCH-018,frontend,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-019,frontend,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,34,1,0.222,REST API; Git
+BENCH-019,frontend,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-019,frontend,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-019,frontend,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-019,frontend,aed0f051-064f-4f71-9057-3382857a55eb,devops,27,0,0.111,Git
+BENCH-019,frontend,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,98,3,1.0,Angular; TypeScript; JavaScript; HTML; CSS; RxJS; REST API; Accessibility; Git
+BENCH-019,frontend,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,61,2,0.556,Angular; TypeScript; JavaScript; REST API; Git
+BENCH-019,frontend,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,36,1,0.25,REST API; Git
+BENCH-019,frontend,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-019,frontend,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,35,1,0.143,Accessibility
+BENCH-019,frontend,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,28,1,0.125,Git
+BENCH-020,data_analyst,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,19,0,0.111,SQL
+BENCH-020,data_analyst,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,12,0,0.0,
+BENCH-020,data_analyst,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,12,0,0.0,
+BENCH-020,data_analyst,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,58,2,0.5,SQL; Python; Pandas; Power BI
+BENCH-020,data_analyst,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-020,data_analyst,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,12,0,0.0,
+BENCH-020,data_analyst,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,12,0,0.0,
+BENCH-020,data_analyst,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,12,0,0.0,
+BENCH-020,data_analyst,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,18,0,0.0,
+BENCH-020,data_analyst,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,12,0,0.0,
+BENCH-020,data_analyst,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,12,0,0.0,
+BENCH-021,data_analyst,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,19,0,0.111,SQL
+BENCH-021,data_analyst,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,13,0,0.0,
+BENCH-021,data_analyst,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-021,data_analyst,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,69,2,0.625,SQL; Python; Pandas; Power BI; Excel
+BENCH-021,data_analyst,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-021,data_analyst,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,15,0,0.0,
+BENCH-021,data_analyst,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,13,0,0.0,
+BENCH-021,data_analyst,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,15,0,0.0,
+BENCH-021,data_analyst,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,26,0,0.125,Excel
+BENCH-021,data_analyst,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,13,0,0.0,
+BENCH-021,data_analyst,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,15,0,0.0,
+BENCH-022,data_analyst,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,22,0,0.111,SQL
+BENCH-022,data_analyst,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,16,0,0.0,
+BENCH-022,data_analyst,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-022,data_analyst,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,74,3,0.625,SQL; Python; Pandas; Power BI; Excel
+BENCH-022,data_analyst,aed0f051-064f-4f71-9057-3382857a55eb,devops,15,0,0.0,
+BENCH-022,data_analyst,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-022,data_analyst,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,16,0,0.0,
+BENCH-022,data_analyst,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-022,data_analyst,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,28,1,0.125,Excel
+BENCH-022,data_analyst,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,16,0,0.0,
+BENCH-022,data_analyst,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-023,data_analyst,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,24,0,0.111,SQL
+BENCH-023,data_analyst,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-023,data_analyst,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-023,data_analyst,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,82,3,0.75,SQL; Python; Pandas; Power BI; Excel; Data Analysis
+BENCH-023,data_analyst,aed0f051-064f-4f71-9057-3382857a55eb,devops,17,0,0.0,
+BENCH-023,data_analyst,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-023,data_analyst,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-023,data_analyst,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-023,data_analyst,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,47,1,0.375,Excel; Logistics; Inventory
+BENCH-023,data_analyst,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-023,data_analyst,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-024,data_analyst,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,27,0,0.111,SQL
+BENCH-024,data_analyst,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-024,data_analyst,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-024,data_analyst,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,82,3,0.75,SQL; Python; Pandas; Power BI; Excel; Data Analysis
+BENCH-024,data_analyst,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-024,data_analyst,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-024,data_analyst,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-024,data_analyst,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-024,data_analyst,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,33,1,0.125,Excel
+BENCH-024,data_analyst,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-024,data_analyst,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-025,data_analyst,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,27,0,0.111,SQL
+BENCH-025,data_analyst,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-025,data_analyst,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-025,data_analyst,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,82,3,0.75,SQL; Python; Pandas; Power BI; Excel; Data Analysis
+BENCH-025,data_analyst,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-025,data_analyst,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-025,data_analyst,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-025,data_analyst,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-025,data_analyst,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,33,1,0.125,Excel
+BENCH-025,data_analyst,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-025,data_analyst,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-026,data_analyst,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,27,0,0.111,SQL
+BENCH-026,data_analyst,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-026,data_analyst,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-026,data_analyst,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,90,3,0.875,SQL; Python; Pandas; Power BI; Excel; Data Analysis; Statistics
+BENCH-026,data_analyst,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-026,data_analyst,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-026,data_analyst,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-026,data_analyst,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-026,data_analyst,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,33,1,0.125,Excel
+BENCH-026,data_analyst,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-026,data_analyst,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-027,data_analyst,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,27,0,0.111,SQL
+BENCH-027,data_analyst,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-027,data_analyst,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-027,data_analyst,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,90,3,0.875,SQL; Python; Pandas; Power BI; Excel; Data Analysis; Statistics
+BENCH-027,data_analyst,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-027,data_analyst,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-027,data_analyst,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-027,data_analyst,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-027,data_analyst,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,33,1,0.125,Excel
+BENCH-027,data_analyst,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-027,data_analyst,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-028,data_analyst,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,24,0,0.111,SQL
+BENCH-028,data_analyst,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,17,0,0.0,
+BENCH-028,data_analyst,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,17,0,0.0,
+BENCH-028,data_analyst,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,96,3,1.0,SQL; Python; Pandas; Power BI; Excel; Data Analysis; Statistics; Tableau
+BENCH-028,data_analyst,aed0f051-064f-4f71-9057-3382857a55eb,devops,17,0,0.0,
+BENCH-028,data_analyst,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,17,0,0.0,
+BENCH-028,data_analyst,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,17,0,0.0,
+BENCH-028,data_analyst,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,17,0,0.0,
+BENCH-028,data_analyst,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,31,1,0.125,Excel
+BENCH-028,data_analyst,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,17,0,0.0,
+BENCH-028,data_analyst,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,17,0,0.0,
+BENCH-029,devops,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,39,1,0.333,Docker; Java; Spring Boot
+BENCH-029,devops,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,12,0,0.0,
+BENCH-029,devops,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,12,0,0.0,
+BENCH-029,devops,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,12,0,0.0,
+BENCH-029,devops,aed0f051-064f-4f71-9057-3382857a55eb,devops,62,2,0.556,AWS; Docker; Kubernetes; Terraform; Linux
+BENCH-029,devops,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,12,0,0.0,
+BENCH-029,devops,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,25,0,0.111,Docker
+BENCH-029,devops,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,12,0,0.0,
+BENCH-029,devops,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,12,0,0.0,
+BENCH-029,devops,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,12,0,0.0,
+BENCH-029,devops,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.125,Java
+BENCH-030,devops,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,25,0,0.111,Docker
+BENCH-030,devops,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,13,0,0.0,
+BENCH-030,devops,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-030,devops,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,15,0,0.0,
+BENCH-030,devops,aed0f051-064f-4f71-9057-3382857a55eb,devops,62,2,0.556,AWS; Docker; Kubernetes; Terraform; Linux
+BENCH-030,devops,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,15,0,0.0,
+BENCH-030,devops,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,26,0,0.111,Docker
+BENCH-030,devops,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,15,0,0.0,
+BENCH-030,devops,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,12,0,0.0,
+BENCH-030,devops,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,13,0,0.0,
+BENCH-030,devops,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,15,0,0.0,
+BENCH-031,devops,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,35,1,0.222,Docker; CI/CD
+BENCH-031,devops,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,16,0,0.0,
+BENCH-031,devops,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-031,devops,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-031,devops,aed0f051-064f-4f71-9057-3382857a55eb,devops,72,3,0.667,AWS; Docker; Kubernetes; Terraform; Linux; CI/CD
+BENCH-031,devops,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-031,devops,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,29,1,0.111,Docker
+BENCH-031,devops,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,28,1,0.125,CI/CD
+BENCH-031,devops,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,15,0,0.0,
+BENCH-031,devops,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,16,0,0.0,
+BENCH-031,devops,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,28,1,0.125,CI/CD
+BENCH-032,devops,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,37,1,0.222,Docker; CI/CD
+BENCH-032,devops,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-032,devops,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-032,devops,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-032,devops,aed0f051-064f-4f71-9057-3382857a55eb,devops,74,3,0.667,AWS; Docker; Kubernetes; Terraform; Linux; CI/CD
+BENCH-032,devops,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,34,1,0.222,JavaScript; TypeScript
+BENCH-032,devops,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,47,1,0.333,Docker; JavaScript; TypeScript
+BENCH-032,devops,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,28,1,0.125,CI/CD
+BENCH-032,devops,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,17,0,0.0,
+BENCH-032,devops,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-032,devops,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,28,1,0.125,CI/CD
+BENCH-033,devops,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,47,1,0.333,Docker; CI/CD; Git
+BENCH-033,devops,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-033,devops,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-033,devops,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-033,devops,aed0f051-064f-4f71-9057-3382857a55eb,devops,84,3,0.778,AWS; Docker; Kubernetes; Terraform; Linux; CI/CD; Git
+BENCH-033,devops,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,27,0,0.111,Git
+BENCH-033,devops,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,40,1,0.222,Docker; Git
+BENCH-033,devops,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,36,1,0.25,CI/CD; Git
+BENCH-033,devops,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-033,devops,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-033,devops,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,36,1,0.25,CI/CD; Git
+BENCH-034,devops,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,47,1,0.333,Docker; CI/CD; Git
+BENCH-034,devops,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-034,devops,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-034,devops,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-034,devops,aed0f051-064f-4f71-9057-3382857a55eb,devops,84,3,0.778,AWS; Docker; Kubernetes; Terraform; Linux; CI/CD; Git
+BENCH-034,devops,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,27,0,0.111,Git
+BENCH-034,devops,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,40,1,0.222,Docker; Git
+BENCH-034,devops,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,36,1,0.25,CI/CD; Git
+BENCH-034,devops,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-034,devops,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-034,devops,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,36,1,0.25,CI/CD; Git
+BENCH-035,devops,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,61,2,0.556,Docker; CI/CD; Git; Java; Spring Boot
+BENCH-035,devops,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-035,devops,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-035,devops,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-035,devops,aed0f051-064f-4f71-9057-3382857a55eb,devops,91,3,0.889,AWS; Docker; Kubernetes; Terraform; Linux; CI/CD; Git; Prometheus
+BENCH-035,devops,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,27,0,0.111,Git
+BENCH-035,devops,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,40,1,0.222,Docker; Git
+BENCH-035,devops,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,36,1,0.25,CI/CD; Git
+BENCH-035,devops,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-035,devops,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-035,devops,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,44,1,0.375,CI/CD; Git; Java
+BENCH-036,devops,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,44,1,0.333,Docker; CI/CD; Git
+BENCH-036,devops,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,17,0,0.0,
+BENCH-036,devops,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,17,0,0.0,
+BENCH-036,devops,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,17,0,0.0,
+BENCH-036,devops,aed0f051-064f-4f71-9057-3382857a55eb,devops,89,3,0.889,AWS; Docker; Kubernetes; Terraform; Linux; CI/CD; Git; Prometheus
+BENCH-036,devops,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,24,0,0.111,Git
+BENCH-036,devops,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,37,1,0.222,Docker; Git
+BENCH-036,devops,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,33,1,0.25,CI/CD; Git
+BENCH-036,devops,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,17,0,0.0,
+BENCH-036,devops,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,17,0,0.0,
+BENCH-036,devops,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,33,1,0.25,CI/CD; Git
+BENCH-037,devops,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,47,1,0.333,Docker; CI/CD; Git
+BENCH-037,devops,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-037,devops,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-037,devops,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-037,devops,aed0f051-064f-4f71-9057-3382857a55eb,devops,98,3,1.0,AWS; Docker; Kubernetes; Terraform; Linux; CI/CD; Git; Prometheus; Grafana
+BENCH-037,devops,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,27,0,0.111,Git
+BENCH-037,devops,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,40,1,0.222,Docker; Git
+BENCH-037,devops,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,36,1,0.25,CI/CD; Git
+BENCH-037,devops,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-037,devops,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-037,devops,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,36,1,0.25,CI/CD; Git
+BENCH-038,mobile,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,19,0,0.111,REST API
+BENCH-038,mobile,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,12,0,0.0,
+BENCH-038,mobile,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,12,0,0.0,
+BENCH-038,mobile,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,12,0,0.0,
+BENCH-038,mobile,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-038,mobile,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,39,1,0.333,REST API; Angular; TypeScript
+BENCH-038,mobile,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,39,1,0.333,REST API; Angular; TypeScript
+BENCH-038,mobile,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,58,2,0.5,Flutter; Dart; Firebase; REST API
+BENCH-038,mobile,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,12,0,0.0,
+BENCH-038,mobile,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,12,0,0.0,
+BENCH-038,mobile,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,12,0,0.0,
+BENCH-039,mobile,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,19,0,0.111,REST API
+BENCH-039,mobile,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,13,0,0.0,
+BENCH-039,mobile,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-039,mobile,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,15,0,0.0,
+BENCH-039,mobile,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-039,mobile,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,27,0,0.111,REST API
+BENCH-039,mobile,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,26,0,0.111,REST API
+BENCH-039,mobile,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,69,2,0.625,Flutter; Dart; Firebase; REST API; Android
+BENCH-039,mobile,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,12,0,0.0,
+BENCH-039,mobile,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,13,0,0.0,
+BENCH-039,mobile,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,15,0,0.0,
+BENCH-040,mobile,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,22,0,0.111,REST API
+BENCH-040,mobile,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,16,0,0.0,
+BENCH-040,mobile,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-040,mobile,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-040,mobile,aed0f051-064f-4f71-9057-3382857a55eb,devops,15,0,0.0,
+BENCH-040,mobile,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,32,1,0.111,REST API
+BENCH-040,mobile,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,29,1,0.111,REST API
+BENCH-040,mobile,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,74,3,0.625,Flutter; Dart; Firebase; REST API; Android
+BENCH-040,mobile,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,15,0,0.0,
+BENCH-040,mobile,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,16,0,0.0,
+BENCH-040,mobile,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-041,mobile,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,24,0,0.111,REST API
+BENCH-041,mobile,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-041,mobile,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-041,mobile,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-041,mobile,aed0f051-064f-4f71-9057-3382857a55eb,devops,17,0,0.0,
+BENCH-041,mobile,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,47,1,0.333,REST API; JavaScript; TypeScript
+BENCH-041,mobile,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,47,1,0.333,REST API; JavaScript; TypeScript
+BENCH-041,mobile,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,82,3,0.75,Flutter; Dart; Firebase; REST API; Android; iOS
+BENCH-041,mobile,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,17,0,0.0,
+BENCH-041,mobile,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-041,mobile,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-042,mobile,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,27,0,0.111,REST API
+BENCH-042,mobile,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-042,mobile,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-042,mobile,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-042,mobile,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-042,mobile,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,32,1,0.111,REST API
+BENCH-042,mobile,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,32,1,0.111,REST API
+BENCH-042,mobile,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,82,3,0.75,Flutter; Dart; Firebase; REST API; Android; iOS
+BENCH-042,mobile,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-042,mobile,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-042,mobile,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-043,mobile,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,27,0,0.111,REST API
+BENCH-043,mobile,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-043,mobile,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-043,mobile,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-043,mobile,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-043,mobile,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,32,1,0.111,REST API
+BENCH-043,mobile,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,32,1,0.111,REST API
+BENCH-043,mobile,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,82,3,0.75,Flutter; Dart; Firebase; REST API; Android; iOS
+BENCH-043,mobile,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-043,mobile,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-043,mobile,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-044,mobile,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,32,1,0.222,REST API; Git
+BENCH-044,mobile,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,17,0,0.0,
+BENCH-044,mobile,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,17,0,0.0,
+BENCH-044,mobile,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,17,0,0.0,
+BENCH-044,mobile,aed0f051-064f-4f71-9057-3382857a55eb,devops,24,0,0.111,Git
+BENCH-044,mobile,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,52,2,0.444,REST API; Git; Angular; TypeScript
+BENCH-044,mobile,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,52,2,0.444,REST API; Git; Angular; TypeScript
+BENCH-044,mobile,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,88,3,0.875,Flutter; Dart; Firebase; REST API; Android; iOS; Git
+BENCH-044,mobile,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,17,0,0.0,
+BENCH-044,mobile,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,17,0,0.0,
+BENCH-044,mobile,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,25,0,0.125,Git
+BENCH-045,mobile,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,34,1,0.222,REST API; Git
+BENCH-045,mobile,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-045,mobile,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-045,mobile,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-045,mobile,aed0f051-064f-4f71-9057-3382857a55eb,devops,27,0,0.111,Git
+BENCH-045,mobile,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,40,1,0.222,REST API; Git
+BENCH-045,mobile,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,40,1,0.222,REST API; Git
+BENCH-045,mobile,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,90,3,0.875,Flutter; Dart; Firebase; REST API; Android; iOS; Git
+BENCH-045,mobile,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-045,mobile,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-045,mobile,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,28,1,0.125,Git
+BENCH-046,mobile,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,41,1,0.333,REST API; Git; CI/CD
+BENCH-046,mobile,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-046,mobile,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-046,mobile,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-046,mobile,aed0f051-064f-4f71-9057-3382857a55eb,devops,34,1,0.222,Git; CI/CD
+BENCH-046,mobile,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,40,1,0.222,REST API; Git
+BENCH-046,mobile,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,40,1,0.222,REST API; Git
+BENCH-046,mobile,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,98,3,1.0,Flutter; Dart; Firebase; REST API; Android; iOS; Git; CI/CD
+BENCH-046,mobile,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-046,mobile,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-046,mobile,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,36,1,0.25,Git; CI/CD
+BENCH-047,qa,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,32,1,0.222,Java; Spring Boot
+BENCH-047,qa,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,12,0,0.0,
+BENCH-047,qa,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,12,0,0.0,
+BENCH-047,qa,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,12,0,0.0,
+BENCH-047,qa,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-047,qa,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,18,0,0.0,
+BENCH-047,qa,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,12,0,0.0,
+BENCH-047,qa,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,12,0,0.0,
+BENCH-047,qa,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,12,0,0.0,
+BENCH-047,qa,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,12,0,0.0,
+BENCH-047,qa,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,67,2,0.625,Selenium; Cypress; Postman; API Testing; Java
+BENCH-048,qa,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,25,0,0.111,Java
+BENCH-048,qa,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,13,0,0.0,
+BENCH-048,qa,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-048,qa,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,15,0,0.0,
+BENCH-048,qa,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-048,qa,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-048,qa,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,13,0,0.0,
+BENCH-048,qa,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,15,0,0.0,
+BENCH-048,qa,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,12,0,0.0,
+BENCH-048,qa,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,13,0,0.0,
+BENCH-048,qa,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,69,2,0.625,Selenium; Cypress; Postman; API Testing; Java
+BENCH-049,qa,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,27,0,0.111,Java
+BENCH-049,qa,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,16,0,0.0,
+BENCH-049,qa,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-049,qa,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-049,qa,aed0f051-064f-4f71-9057-3382857a55eb,devops,15,0,0.0,
+BENCH-049,qa,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,25,0,0.0,
+BENCH-049,qa,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,16,0,0.0,
+BENCH-049,qa,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-049,qa,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,15,0,0.0,
+BENCH-049,qa,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,16,0,0.0,
+BENCH-049,qa,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,74,3,0.625,Selenium; Cypress; Postman; API Testing; Java
+BENCH-050,qa,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,37,1,0.222,Java; CI/CD
+BENCH-050,qa,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-050,qa,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-050,qa,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-050,qa,aed0f051-064f-4f71-9057-3382857a55eb,devops,24,0,0.111,CI/CD
+BENCH-050,qa,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,40,1,0.222,Angular; TypeScript
+BENCH-050,qa,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,34,1,0.222,Angular; TypeScript
+BENCH-050,qa,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,28,1,0.125,CI/CD
+BENCH-050,qa,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,17,0,0.0,
+BENCH-050,qa,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-050,qa,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,82,3,0.75,Selenium; Cypress; Postman; API Testing; Java; CI/CD
+BENCH-051,qa,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,40,1,0.222,Java; CI/CD
+BENCH-051,qa,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-051,qa,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-051,qa,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-051,qa,aed0f051-064f-4f71-9057-3382857a55eb,devops,27,0,0.111,CI/CD
+BENCH-051,qa,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,25,0,0.0,
+BENCH-051,qa,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-051,qa,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,28,1,0.125,CI/CD
+BENCH-051,qa,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-051,qa,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-051,qa,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,82,3,0.75,Selenium; Cypress; Postman; API Testing; Java; CI/CD
+BENCH-052,qa,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,37,1,0.222,Java; CI/CD
+BENCH-052,qa,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,17,0,0.0,
+BENCH-052,qa,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,17,0,0.0,
+BENCH-052,qa,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,17,0,0.0,
+BENCH-052,qa,aed0f051-064f-4f71-9057-3382857a55eb,devops,24,0,0.111,CI/CD
+BENCH-052,qa,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,23,0,0.0,
+BENCH-052,qa,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,17,0,0.0,
+BENCH-052,qa,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,25,0,0.125,CI/CD
+BENCH-052,qa,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,17,0,0.0,
+BENCH-052,qa,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,17,0,0.0,
+BENCH-052,qa,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,80,3,0.75,Selenium; Cypress; Postman; API Testing; Java; CI/CD
+BENCH-053,qa,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,47,1,0.333,Java; CI/CD; Spring Boot
+BENCH-053,qa,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-053,qa,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-053,qa,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-053,qa,aed0f051-064f-4f71-9057-3382857a55eb,devops,27,0,0.111,CI/CD
+BENCH-053,qa,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,25,0,0.0,
+BENCH-053,qa,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-053,qa,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,28,1,0.125,CI/CD
+BENCH-053,qa,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-053,qa,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-053,qa,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,90,3,0.875,Selenium; Cypress; Postman; API Testing; Java; CI/CD; Agile
+BENCH-054,qa,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,40,1,0.222,Java; CI/CD
+BENCH-054,qa,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-054,qa,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-054,qa,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-054,qa,aed0f051-064f-4f71-9057-3382857a55eb,devops,27,0,0.111,CI/CD
+BENCH-054,qa,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,25,0,0.0,
+BENCH-054,qa,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-054,qa,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,28,1,0.125,CI/CD
+BENCH-054,qa,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-054,qa,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-054,qa,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,90,3,0.875,Selenium; Cypress; Postman; API Testing; Java; CI/CD; Agile
+BENCH-055,qa,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,47,1,0.333,Java; CI/CD; Git
+BENCH-055,qa,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-055,qa,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-055,qa,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-055,qa,aed0f051-064f-4f71-9057-3382857a55eb,devops,34,1,0.222,CI/CD; Git
+BENCH-055,qa,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,32,1,0.111,Git
+BENCH-055,qa,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,27,0,0.111,Git
+BENCH-055,qa,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,36,1,0.25,CI/CD; Git
+BENCH-055,qa,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-055,qa,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-055,qa,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,98,3,1.0,Selenium; Cypress; Postman; API Testing; Java; CI/CD; Agile; Git
+BENCH-056,product_design,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,12,0,0.0,
+BENCH-056,product_design,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,12,0,0.0,
+BENCH-056,product_design,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,12,0,0.0,
+BENCH-056,product_design,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,12,0,0.0,
+BENCH-056,product_design,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-056,product_design,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,32,1,0.222,Angular; TypeScript
+BENCH-056,product_design,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,32,1,0.222,Angular; TypeScript
+BENCH-056,product_design,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,12,0,0.0,
+BENCH-056,product_design,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,12,0,0.0,
+BENCH-056,product_design,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,63,2,0.571,Figma; UX Research; Prototyping; Design Systems
+BENCH-056,product_design,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,12,0,0.0,
+BENCH-057,product_design,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,12,0,0.0,
+BENCH-057,product_design,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,13,0,0.0,
+BENCH-057,product_design,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-057,product_design,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,15,0,0.0,
+BENCH-057,product_design,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-057,product_design,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-057,product_design,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,19,0,0.0,
+BENCH-057,product_design,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,15,0,0.0,
+BENCH-057,product_design,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,12,0,0.0,
+BENCH-057,product_design,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,64,2,0.571,Figma; UX Research; Prototyping; Design Systems
+BENCH-057,product_design,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,15,0,0.0,
+BENCH-058,product_design,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,15,0,0.0,
+BENCH-058,product_design,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,16,0,0.0,
+BENCH-058,product_design,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-058,product_design,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-058,product_design,aed0f051-064f-4f71-9057-3382857a55eb,devops,15,0,0.0,
+BENCH-058,product_design,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,25,0,0.0,
+BENCH-058,product_design,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,22,0,0.0,
+BENCH-058,product_design,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-058,product_design,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,15,0,0.0,
+BENCH-058,product_design,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,67,2,0.571,Figma; UX Research; Prototyping; Design Systems
+BENCH-058,product_design,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-059,product_design,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,17,0,0.0,
+BENCH-059,product_design,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-059,product_design,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-059,product_design,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-059,product_design,aed0f051-064f-4f71-9057-3382857a55eb,devops,17,0,0.0,
+BENCH-059,product_design,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,40,1,0.222,JavaScript; TypeScript
+BENCH-059,product_design,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,40,1,0.222,JavaScript; TypeScript
+BENCH-059,product_design,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-059,product_design,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,17,0,0.0,
+BENCH-059,product_design,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,80,3,0.714,Figma; UX Research; Prototyping; Design Systems; User Testing
+BENCH-059,product_design,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-060,product_design,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,17,0,0.0,
+BENCH-060,product_design,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,17,0,0.0,
+BENCH-060,product_design,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,17,0,0.0,
+BENCH-060,product_design,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,17,0,0.0,
+BENCH-060,product_design,aed0f051-064f-4f71-9057-3382857a55eb,devops,17,0,0.0,
+BENCH-060,product_design,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,23,0,0.0,
+BENCH-060,product_design,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,23,0,0.0,
+BENCH-060,product_design,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,17,0,0.0,
+BENCH-060,product_design,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,17,0,0.0,
+BENCH-060,product_design,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,77,3,0.714,Figma; UX Research; Prototyping; Design Systems; User Testing
+BENCH-060,product_design,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,17,0,0.0,
+BENCH-061,product_design,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-061,product_design,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-061,product_design,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-061,product_design,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-061,product_design,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-061,product_design,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,32,1,0.111,Accessibility
+BENCH-061,product_design,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,25,0,0.0,
+BENCH-061,product_design,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-061,product_design,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-061,product_design,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,89,3,0.857,Figma; UX Research; Prototyping; Design Systems; User Testing; Accessibility
+BENCH-061,product_design,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-062,product_design,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-062,product_design,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-062,product_design,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-062,product_design,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-062,product_design,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-062,product_design,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,47,1,0.333,Accessibility; Angular; TypeScript
+BENCH-062,product_design,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,40,1,0.222,Angular; TypeScript
+BENCH-062,product_design,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-062,product_design,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-062,product_design,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,89,3,0.857,Figma; UX Research; Prototyping; Design Systems; User Testing; Accessibility
+BENCH-062,product_design,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-063,product_design,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-063,product_design,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,28,1,0.125,Communication
+BENCH-063,product_design,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,28,1,0.125,Communication
+BENCH-063,product_design,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-063,product_design,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-063,product_design,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,32,1,0.111,Accessibility
+BENCH-063,product_design,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,25,0,0.0,
+BENCH-063,product_design,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-063,product_design,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,28,1,0.125,Communication
+BENCH-063,product_design,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,98,3,1.0,Figma; UX Research; Prototyping; Design Systems; User Testing; Accessibility; Communication
+BENCH-063,product_design,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-064,product_design,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-064,product_design,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,28,1,0.125,Communication
+BENCH-064,product_design,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,28,1,0.125,Communication
+BENCH-064,product_design,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-064,product_design,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-064,product_design,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,32,1,0.111,Accessibility
+BENCH-064,product_design,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,25,0,0.0,
+BENCH-064,product_design,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-064,product_design,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,28,1,0.125,Communication
+BENCH-064,product_design,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,98,3,1.0,Figma; UX Research; Prototyping; Design Systems; User Testing; Accessibility; Communication
+BENCH-064,product_design,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-065,customer_support,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,12,0,0.0,
+BENCH-065,customer_support,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.125,Communication
+BENCH-065,customer_support,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,58,2,0.5,Customer Support; Communication; French; English
+BENCH-065,customer_support,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,12,0,0.0,
+BENCH-065,customer_support,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-065,customer_support,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,12,0,0.0,
+BENCH-065,customer_support,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,12,0,0.0,
+BENCH-065,customer_support,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,12,0,0.0,
+BENCH-065,customer_support,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,42,1,0.375,Communication; Logistics; Inventory
+BENCH-065,customer_support,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,21,0,0.143,Communication
+BENCH-065,customer_support,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,12,0,0.0,
+BENCH-066,customer_support,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,12,0,0.0,
+BENCH-066,customer_support,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,21,0,0.125,Communication
+BENCH-066,customer_support,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,74,3,0.625,Customer Support; Communication; French; English; Zendesk
+BENCH-066,customer_support,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,15,0,0.0,
+BENCH-066,customer_support,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-066,customer_support,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,15,0,0.0,
+BENCH-066,customer_support,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,13,0,0.0,
+BENCH-066,customer_support,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,15,0,0.0,
+BENCH-066,customer_support,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,26,0,0.125,Communication
+BENCH-066,customer_support,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,22,0,0.143,Communication
+BENCH-066,customer_support,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,15,0,0.0,
+BENCH-067,customer_support,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,15,0,0.0,
+BENCH-067,customer_support,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,24,0,0.125,Communication
+BENCH-067,customer_support,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,74,3,0.625,Customer Support; Communication; French; English; Zendesk
+BENCH-067,customer_support,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-067,customer_support,aed0f051-064f-4f71-9057-3382857a55eb,devops,15,0,0.0,
+BENCH-067,customer_support,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-067,customer_support,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,16,0,0.0,
+BENCH-067,customer_support,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-067,customer_support,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,28,1,0.125,Communication
+BENCH-067,customer_support,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,26,0,0.143,Communication
+BENCH-067,customer_support,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-068,customer_support,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,15,0,0.0,
+BENCH-068,customer_support,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,33,1,0.25,Communication; Documentation
+BENCH-068,customer_support,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,80,3,0.75,Customer Support; Communication; French; English; Zendesk; Documentation
+BENCH-068,customer_support,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,17,0,0.0,
+BENCH-068,customer_support,aed0f051-064f-4f71-9057-3382857a55eb,devops,15,0,0.0,
+BENCH-068,customer_support,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,17,0,0.0,
+BENCH-068,customer_support,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,17,0,0.0,
+BENCH-068,customer_support,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,17,0,0.0,
+BENCH-068,customer_support,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,28,1,0.125,Communication
+BENCH-068,customer_support,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,26,0,0.143,Communication
+BENCH-068,customer_support,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,17,0,0.0,
+BENCH-069,customer_support,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-069,customer_support,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,36,1,0.25,Communication; Documentation
+BENCH-069,customer_support,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,82,3,0.75,Customer Support; Communication; French; English; Zendesk; Documentation
+BENCH-069,customer_support,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-069,customer_support,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-069,customer_support,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-069,customer_support,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-069,customer_support,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-069,customer_support,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,33,1,0.125,Communication
+BENCH-069,customer_support,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,29,1,0.143,Communication
+BENCH-069,customer_support,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-070,customer_support,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-070,customer_support,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,36,1,0.25,Communication; Documentation
+BENCH-070,customer_support,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,82,3,0.75,Customer Support; Communication; French; English; Zendesk; Documentation
+BENCH-070,customer_support,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-070,customer_support,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-070,customer_support,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-070,customer_support,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-070,customer_support,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-070,customer_support,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,33,1,0.125,Communication
+BENCH-070,customer_support,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,29,1,0.143,Communication
+BENCH-070,customer_support,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-071,customer_support,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-071,customer_support,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,36,1,0.25,Communication; Documentation
+BENCH-071,customer_support,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,90,3,0.875,Customer Support; Communication; French; English; Zendesk; Documentation; Training
+BENCH-071,customer_support,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-071,customer_support,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-071,customer_support,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-071,customer_support,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-071,customer_support,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-071,customer_support,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,50,2,0.375,Communication; Logistics; Inventory
+BENCH-071,customer_support,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,29,1,0.143,Communication
+BENCH-071,customer_support,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-072,customer_support,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-072,customer_support,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,36,1,0.25,Communication; Documentation
+BENCH-072,customer_support,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,90,3,0.875,Customer Support; Communication; French; English; Zendesk; Documentation; Training
+BENCH-072,customer_support,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-072,customer_support,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-072,customer_support,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-072,customer_support,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-072,customer_support,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-072,customer_support,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,33,1,0.125,Communication
+BENCH-072,customer_support,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,29,1,0.143,Communication
+BENCH-072,customer_support,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-073,customer_support,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-073,customer_support,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,36,1,0.25,Communication; Documentation
+BENCH-073,customer_support,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,98,3,1.0,Customer Support; Communication; French; English; Zendesk; Documentation; Training; Problem Solving
+BENCH-073,customer_support,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-073,customer_support,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-073,customer_support,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-073,customer_support,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-073,customer_support,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-073,customer_support,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,33,1,0.125,Communication
+BENCH-073,customer_support,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,29,1,0.143,Communication
+BENCH-073,customer_support,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-074,operations,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,19,0,0.111,SQL
+BENCH-074,operations,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,12,0,0.0,
+BENCH-074,operations,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,18,0,0.0,
+BENCH-074,operations,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,42,1,0.375,Excel; SQL; Python
+BENCH-074,operations,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-074,operations,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,12,0,0.0,
+BENCH-074,operations,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,12,0,0.0,
+BENCH-074,operations,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,12,0,0.0,
+BENCH-074,operations,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,58,2,0.5,Logistics; Inventory; WMS; Excel
+BENCH-074,operations,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,12,0,0.0,
+BENCH-074,operations,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,12,0,0.0,
+BENCH-075,operations,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,12,0,0.0,
+BENCH-075,operations,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,13,0,0.0,
+BENCH-075,operations,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,25,0,0.0,
+BENCH-075,operations,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,28,1,0.125,Excel
+BENCH-075,operations,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-075,operations,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,15,0,0.0,
+BENCH-075,operations,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,13,0,0.0,
+BENCH-075,operations,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,15,0,0.0,
+BENCH-075,operations,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,67,2,0.625,Logistics; Inventory; WMS; Excel; Team Leadership
+BENCH-075,operations,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,13,0,0.0,
+BENCH-075,operations,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,15,0,0.0,
+BENCH-076,operations,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,12,0,0.0,
+BENCH-076,operations,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,14,0,0.0,
+BENCH-076,operations,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,23,0,0.0,
+BENCH-076,operations,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,31,1,0.125,Excel
+BENCH-076,operations,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-076,operations,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,17,0,0.0,
+BENCH-076,operations,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,14,0,0.0,
+BENCH-076,operations,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,17,0,0.0,
+BENCH-076,operations,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,67,2,0.625,Logistics; Inventory; WMS; Excel; Team Leadership
+BENCH-076,operations,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,14,0,0.0,
+BENCH-076,operations,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,17,0,0.0,
+BENCH-077,operations,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,17,0,0.0,
+BENCH-077,operations,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,28,1,0.125,Communication
+BENCH-077,operations,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,42,1,0.25,Customer Support; Communication
+BENCH-077,operations,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,33,1,0.125,Excel
+BENCH-077,operations,aed0f051-064f-4f71-9057-3382857a55eb,devops,17,0,0.0,
+BENCH-077,operations,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-077,operations,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-077,operations,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-077,operations,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,88,3,0.875,Logistics; Inventory; WMS; Excel; Team Leadership; Reporting; Communication
+BENCH-077,operations,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,29,1,0.143,Communication
+BENCH-077,operations,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-078,operations,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-078,operations,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-078,operations,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,25,0,0.0,
+BENCH-078,operations,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,33,1,0.125,Excel
+BENCH-078,operations,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-078,operations,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-078,operations,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-078,operations,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-078,operations,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,82,3,0.75,Logistics; Inventory; WMS; Excel; Team Leadership; Reporting
+BENCH-078,operations,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-078,operations,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-079,operations,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-079,operations,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-079,operations,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,25,0,0.0,
+BENCH-079,operations,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,33,1,0.125,Excel
+BENCH-079,operations,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-079,operations,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-079,operations,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-079,operations,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-079,operations,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,82,3,0.75,Logistics; Inventory; WMS; Excel; Team Leadership; Reporting
+BENCH-079,operations,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-079,operations,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-080,operations,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,27,0,0.111,SQL
+BENCH-080,operations,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-080,operations,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,25,0,0.0,
+BENCH-080,operations,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,50,2,0.375,Excel; SQL; Python
+BENCH-080,operations,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-080,operations,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-080,operations,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-080,operations,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-080,operations,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,90,3,0.875,Logistics; Inventory; WMS; Excel; Team Leadership; Reporting; Optimization
+BENCH-080,operations,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-080,operations,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-081,operations,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-081,operations,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-081,operations,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,25,0,0.0,
+BENCH-081,operations,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,33,1,0.125,Excel
+BENCH-081,operations,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-081,operations,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-081,operations,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-081,operations,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-081,operations,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,90,3,0.875,Logistics; Inventory; WMS; Excel; Team Leadership; Reporting; Optimization
+BENCH-081,operations,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-081,operations,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-082,operations,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-082,operations,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,28,1,0.125,Communication
+BENCH-082,operations,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,33,1,0.125,Communication
+BENCH-082,operations,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,33,1,0.125,Excel
+BENCH-082,operations,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-082,operations,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-082,operations,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-082,operations,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-082,operations,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,98,3,1.0,Logistics; Inventory; WMS; Excel; Team Leadership; Reporting; Optimization; Communication
+BENCH-082,operations,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,29,1,0.143,Communication
+BENCH-082,operations,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-083,compliance,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,19,0,0.111,SQL
+BENCH-083,compliance,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,58,2,0.5,Compliance; AML; Auditing; Risk Management
+BENCH-083,compliance,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,18,0,0.0,
+BENCH-083,compliance,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,34,1,0.25,SQL; Python
+BENCH-083,compliance,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-083,compliance,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,12,0,0.0,
+BENCH-083,compliance,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,12,0,0.0,
+BENCH-083,compliance,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,12,0,0.0,
+BENCH-083,compliance,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,12,0,0.0,
+BENCH-083,compliance,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,12,0,0.0,
+BENCH-083,compliance,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,12,0,0.0,
+BENCH-084,compliance,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,10,0,0.0,
+BENCH-084,compliance,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,65,2,0.625,Compliance; AML; Auditing; Risk Management; Regulatory
+BENCH-084,compliance,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,23,0,0.0,
+BENCH-084,compliance,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,18,0,0.0,
+BENCH-084,compliance,aed0f051-064f-4f71-9057-3382857a55eb,devops,10,0,0.0,
+BENCH-084,compliance,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,12,0,0.0,
+BENCH-084,compliance,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,11,0,0.0,
+BENCH-084,compliance,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,12,0,0.0,
+BENCH-084,compliance,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,10,0,0.0,
+BENCH-084,compliance,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,11,0,0.0,
+BENCH-084,compliance,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,12,0,0.0,
+BENCH-085,compliance,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,15,0,0.0,
+BENCH-085,compliance,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,71,2,0.625,Compliance; AML; Auditing; Risk Management; Regulatory
+BENCH-085,compliance,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,25,0,0.0,
+BENCH-085,compliance,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,25,0,0.0,
+BENCH-085,compliance,aed0f051-064f-4f71-9057-3382857a55eb,devops,15,0,0.0,
+BENCH-085,compliance,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-085,compliance,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,16,0,0.0,
+BENCH-085,compliance,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-085,compliance,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,15,0,0.0,
+BENCH-085,compliance,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,16,0,0.0,
+BENCH-085,compliance,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-086,compliance,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,17,0,0.0,
+BENCH-086,compliance,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,90,3,0.875,Compliance; AML; Auditing; Risk Management; Regulatory; KYC; Communication
+BENCH-086,compliance,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,42,1,0.25,Customer Support; Communication
+BENCH-086,compliance,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,25,0,0.0,
+BENCH-086,compliance,aed0f051-064f-4f71-9057-3382857a55eb,devops,17,0,0.0,
+BENCH-086,compliance,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-086,compliance,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-086,compliance,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-086,compliance,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,25,0,0.125,Communication
+BENCH-086,compliance,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,29,1,0.143,Communication
+BENCH-086,compliance,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-087,compliance,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-087,compliance,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,82,3,0.75,Compliance; AML; Auditing; Risk Management; Regulatory; KYC
+BENCH-087,compliance,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,25,0,0.0,
+BENCH-087,compliance,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,25,0,0.0,
+BENCH-087,compliance,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-087,compliance,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-087,compliance,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-087,compliance,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-087,compliance,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-087,compliance,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-087,compliance,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-088,compliance,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-088,compliance,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,82,3,0.75,Compliance; AML; Auditing; Risk Management; Regulatory; KYC
+BENCH-088,compliance,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,25,0,0.0,
+BENCH-088,compliance,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,25,0,0.0,
+BENCH-088,compliance,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-088,compliance,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-088,compliance,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-088,compliance,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-088,compliance,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-088,compliance,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-088,compliance,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-089,compliance,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,27,0,0.111,SQL
+BENCH-089,compliance,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,90,3,0.875,Compliance; AML; Auditing; Risk Management; Regulatory; KYC; Documentation
+BENCH-089,compliance,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,33,1,0.125,Documentation
+BENCH-089,compliance,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,42,1,0.25,SQL; Python
+BENCH-089,compliance,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-089,compliance,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-089,compliance,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-089,compliance,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-089,compliance,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-089,compliance,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-089,compliance,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-090,compliance,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-090,compliance,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,90,3,0.875,Compliance; AML; Auditing; Risk Management; Regulatory; KYC; Documentation
+BENCH-090,compliance,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,33,1,0.125,Documentation
+BENCH-090,compliance,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,25,0,0.0,
+BENCH-090,compliance,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-090,compliance,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-090,compliance,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-090,compliance,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-090,compliance,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-090,compliance,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-090,compliance,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-091,compliance,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,20,0,0.0,
+BENCH-091,compliance,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,98,3,1.0,Compliance; AML; Auditing; Risk Management; Regulatory; KYC; Documentation; Communication
+BENCH-091,compliance,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,42,1,0.25,Documentation; Communication
+BENCH-091,compliance,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,25,0,0.0,
+BENCH-091,compliance,aed0f051-064f-4f71-9057-3382857a55eb,devops,20,0,0.0,
+BENCH-091,compliance,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,20,0,0.0,
+BENCH-091,compliance,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,20,0,0.0,
+BENCH-091,compliance,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-091,compliance,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,28,1,0.125,Communication
+BENCH-091,compliance,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,29,1,0.143,Communication
+BENCH-091,compliance,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-092,full_stack,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,15,0,0.0,
+BENCH-092,full_stack,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,10,0,0.0,
+BENCH-092,full_stack,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,10,0,0.0,
+BENCH-092,full_stack,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,10,0,0.0,
+BENCH-092,full_stack,aed0f051-064f-4f71-9057-3382857a55eb,devops,10,0,0.0,
+BENCH-092,full_stack,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,37,1,0.333,JavaScript; TypeScript; Angular
+BENCH-092,full_stack,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,60,2,0.556,JavaScript; TypeScript; React; Node.js; Angular
+BENCH-092,full_stack,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,10,0,0.0,
+BENCH-092,full_stack,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,10,0,0.0,
+BENCH-092,full_stack,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,10,0,0.0,
+BENCH-092,full_stack,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,10,0,0.0,
+BENCH-093,full_stack,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,18,0,0.0,
+BENCH-093,full_stack,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,13,0,0.0,
+BENCH-093,full_stack,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-093,full_stack,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,15,0,0.0,
+BENCH-093,full_stack,aed0f051-064f-4f71-9057-3382857a55eb,devops,12,0,0.0,
+BENCH-093,full_stack,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,42,1,0.333,JavaScript; TypeScript; Angular
+BENCH-093,full_stack,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,63,2,0.556,JavaScript; TypeScript; React; Node.js; Angular
+BENCH-093,full_stack,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,15,0,0.0,
+BENCH-093,full_stack,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,12,0,0.0,
+BENCH-093,full_stack,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,13,0,0.0,
+BENCH-093,full_stack,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,15,0,0.0,
+BENCH-094,full_stack,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,27,0,0.111,PostgreSQL
+BENCH-094,full_stack,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,16,0,0.0,
+BENCH-094,full_stack,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-094,full_stack,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-094,full_stack,aed0f051-064f-4f71-9057-3382857a55eb,devops,15,0,0.0,
+BENCH-094,full_stack,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,47,1,0.333,JavaScript; TypeScript; Angular
+BENCH-094,full_stack,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,74,3,0.667,JavaScript; TypeScript; React; Node.js; Angular; PostgreSQL
+BENCH-094,full_stack,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-094,full_stack,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,15,0,0.0,
+BENCH-094,full_stack,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,16,0,0.0,
+BENCH-094,full_stack,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-095,full_stack,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,44,1,0.333,PostgreSQL; Java; Spring Boot
+BENCH-095,full_stack,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-095,full_stack,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-095,full_stack,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-095,full_stack,aed0f051-064f-4f71-9057-3382857a55eb,devops,17,0,0.0,
+BENCH-095,full_stack,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,47,1,0.333,JavaScript; TypeScript; Angular
+BENCH-095,full_stack,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,77,3,0.667,JavaScript; TypeScript; React; Node.js; Angular; PostgreSQL
+BENCH-095,full_stack,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-095,full_stack,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,17,0,0.0,
+BENCH-095,full_stack,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-095,full_stack,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,28,1,0.125,Java
+BENCH-096,full_stack,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,40,1,0.222,PostgreSQL; Docker
+BENCH-096,full_stack,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-096,full_stack,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-096,full_stack,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-096,full_stack,aed0f051-064f-4f71-9057-3382857a55eb,devops,27,0,0.111,Docker
+BENCH-096,full_stack,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,47,1,0.333,JavaScript; TypeScript; Angular
+BENCH-096,full_stack,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,84,3,0.778,JavaScript; TypeScript; React; Node.js; Angular; PostgreSQL; Docker
+BENCH-096,full_stack,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-096,full_stack,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-096,full_stack,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-096,full_stack,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-097,full_stack,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,40,1,0.222,PostgreSQL; Docker
+BENCH-097,full_stack,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-097,full_stack,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-097,full_stack,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-097,full_stack,aed0f051-064f-4f71-9057-3382857a55eb,devops,27,0,0.111,Docker
+BENCH-097,full_stack,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,47,1,0.333,JavaScript; TypeScript; Angular
+BENCH-097,full_stack,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,84,3,0.778,JavaScript; TypeScript; React; Node.js; Angular; PostgreSQL; Docker
+BENCH-097,full_stack,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,20,0,0.0,
+BENCH-097,full_stack,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-097,full_stack,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-097,full_stack,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-098,full_stack,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,47,1,0.333,PostgreSQL; Docker; REST API
+BENCH-098,full_stack,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-098,full_stack,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-098,full_stack,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-098,full_stack,aed0f051-064f-4f71-9057-3382857a55eb,devops,27,0,0.111,Docker
+BENCH-098,full_stack,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,54,2,0.444,JavaScript; TypeScript; Angular; REST API
+BENCH-098,full_stack,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,91,3,0.889,JavaScript; TypeScript; React; Node.js; Angular; PostgreSQL; Docker; REST API
+BENCH-098,full_stack,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,28,1,0.125,REST API
+BENCH-098,full_stack,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-098,full_stack,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-098,full_stack,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-099,full_stack,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,47,1,0.333,PostgreSQL; Docker; REST API
+BENCH-099,full_stack,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-099,full_stack,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-099,full_stack,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-099,full_stack,aed0f051-064f-4f71-9057-3382857a55eb,devops,27,0,0.111,Docker
+BENCH-099,full_stack,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,54,2,0.444,JavaScript; TypeScript; Angular; REST API
+BENCH-099,full_stack,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,91,3,0.889,JavaScript; TypeScript; React; Node.js; Angular; PostgreSQL; Docker; REST API
+BENCH-099,full_stack,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,28,1,0.125,REST API
+BENCH-099,full_stack,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-099,full_stack,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-099,full_stack,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,20,0,0.0,
+BENCH-100,full_stack,5746c3c9-809a-4f7a-bdbb-91d2e9fc2b50,backend_java,54,2,0.444,PostgreSQL; Docker; REST API; Git
+BENCH-100,full_stack,fadbd55c-2bfc-423f-b43d-a58b417e409a,compliance,20,0,0.0,
+BENCH-100,full_stack,66e5b820-4843-4cbb-ab36-4d091ac81d6c,customer_support,20,0,0.0,
+BENCH-100,full_stack,04687135-6220-436e-a325-e30590ce7d9a,data_analyst,20,0,0.0,
+BENCH-100,full_stack,aed0f051-064f-4f71-9057-3382857a55eb,devops,34,1,0.222,Docker; Git
+BENCH-100,full_stack,44cef7e6-2d23-43b9-bd4e-473d036d0447,frontend,61,2,0.556,JavaScript; TypeScript; Angular; REST API; Git
+BENCH-100,full_stack,d7fe4988-93c4-4d59-825f-96f7d35bd7a0,full_stack,98,3,1.0,JavaScript; TypeScript; React; Node.js; Angular; PostgreSQL; Docker; REST API; Git
+BENCH-100,full_stack,b9bfb2a5-cd5f-4b16-b170-82ac93cb9ee3,mobile,36,1,0.25,REST API; Git
+BENCH-100,full_stack,3d7e7f50-35cc-453f-97a5-891a89b8af1b,operations,20,0,0.0,
+BENCH-100,full_stack,2a700312-b7c2-43fc-b7ad-94e99610074e,product_design,20,0,0.0,
+BENCH-100,full_stack,f5e6b129-da98-4421-9ba0-1d8eda14b17a,qa,28,1,0.125,Git

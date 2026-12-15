@@ -1,0 +1,23 @@
+Malek Dridi
+Backend Java Engineer | Tunis, Tunisia | candidate009@benchmark.smartrecruit.test | Languages: French, English
+PROFILE
+English-first backend java professional with 12 years of experience delivering measurable work across Java, Spring Boot, SQL. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2014–2026 | backend java Lead | Northstar Labs (fictional)
+- Delivered Warehouse slotting review; improved pick-path efficiency by 16%.
+- Applied Java, Spring Boot, SQL, PostgreSQL to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+2011–2014 | Earlier backend java role | Atlas Services (fictional)
+- Supported Warehouse slotting review and improved delivery consistency with Java and Spring Boot.
+SELECTED PROJECTS
+- Warehouse slotting review: improved pick-path efficiency by 16%. Tools and methods: Java, Spring Boot, SQL, PostgreSQL, Docker.
+- Accessible clinic portal: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Professional diploma with industry certifications | Institut National (fictional) | 2018
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+AML/KYC Compliance Certificate
+SKILLS
+Java, Spring Boot, SQL, PostgreSQL, Docker, Kafka, REST API, Git, CI/CD
+ADDITIONAL
+Work samples: backend-java-009. Preferred work: on-site or hybrid. References available on request.

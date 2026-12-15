@@ -20,6 +20,8 @@ from sklearn.metrics.pairwise import cosine_similarity
 logger = logging.getLogger(__name__)
 
 EMBEDDING_MODEL = os.getenv("CV_ML_EMBEDDING_MODEL", "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2").strip()
+EMBEDDING_DEVICE = os.getenv("CV_ML_DEVICE", "cpu").strip().lower()
+LOCAL_MODEL_ONLY = os.getenv("CV_ML_LOCAL_MODEL_ONLY", "false").strip().lower() in {"1", "true", "yes"}
 _embedding_lock = threading.Lock()
 _embedding_model: Any | None = None
 _embedding_error: str | None = None
@@ -215,7 +217,28 @@ def _get_embedding_model() -> Any | None:
     with _embedding_lock:
         if _embedding_model is None and _embedding_error is None:
             try:
-                _embedding_model = TextEmbedding(model_name=EMBEDDING_MODEL)
+                providers = None
+                if EMBEDDING_DEVICE in {"gpu", "cuda"}:
+                    try:
+                        import onnxruntime as ort
+                        available = ort.get_available_providers()
+                    except Exception:
+                        available = []
+                    if "CUDAExecutionProvider" in available:
+                        preload = getattr(ort, "preload_dlls", None)
+                        if callable(preload):
+                            preload(directory="")
+                        providers = ["CUDAExecutionProvider", "CPUExecutionProvider"]
+                    else:
+                        logger.warning("GPU requested but ONNX Runtime has no CUDA provider; using CPU")
+                model_options = {"model_name": EMBEDDING_MODEL, "providers": providers}
+                if LOCAL_MODEL_ONLY:
+                    model_options["local_files_only"] = True
+                _embedding_model = TextEmbedding(**model_options)
+                if providers and hasattr(_embedding_model, "model"):
+                    session = getattr(getattr(_embedding_model.model, "model", None), "get_providers", None)
+                    if callable(session):
+                        logger.info("Embedding execution providers: %s", session())
             except Exception as exc:  # noqa: BLE001
                 _embedding_error = str(exc)
                 logger.warning("Semantic embedding model unavailable; using TF-IDF: %s", exc)
@@ -358,8 +381,8 @@ def _coach_from_http(body):
 
 
 def detect_language(text: str) -> str:
-    padded = f" {re.sub(r'[^a-zA-ZÃƒâ‚¬-ÃƒÂ¿\s]', ' ', text.lower())} "
-    fr = sum(1 for m in FR_MARKERS if m in padded) + len(re.findall(r"[ÃƒÂ ÃƒÂ¢ÃƒÂ§ÃƒÂ©ÃƒÂ¨ÃƒÂªÃƒÂ«ÃƒÂ®ÃƒÂ¯ÃƒÂ´ÃƒÂ»ÃƒÂ¹ÃƒÂ¼ÃƒÂ¿Ã…â€œ]", padded))
+    padded = " " + re.sub(r"[^a-zA-Z\u00C0-\u024F\s]", " ", text.lower()) + " "
+    fr = sum(1 for m in FR_MARKERS if m in padded) + len(re.findall(r"[\u00E0\u00E2\u00E7\u00E9\u00E8\u00EA\u00EB\u00EE\u00EF\u00F4\u00FB\u00F9\u00FC\u00FF\u0153]", padded))
     en = sum(1 for m in EN_MARKERS if m in padded)
     if fr >= en + 2:
         return "fr"
@@ -528,7 +551,7 @@ def _skill_scores(resume_text, job_description, cross_lingual, semantic, tfidf):
     missing = sorted(skill for skill in job_skills if skill not in matched)
     similarity = tfidf if semantic is None else max(semantic, tfidf)
     text_score = int(round(np.clip(similarity, 0.0, 1.0) * 100))  # noqa: RUF046
-    skill_score = int(round(len(matched) / len(job_skills) * 100))  # noqa: RUF046 if job_skills else 0
+    skill_score = int(round(len(matched) / len(job_skills) * 100)) if job_skills else 0
     text_weight = min(TEXT_WEIGHT, 0.35) if cross_lingual else TEXT_WEIGHT
     return resume_skills, job_skills, matched, missing, text_score, skill_score, text_weight
 
@@ -673,11 +696,17 @@ def health() -> dict[str, object]:
 
 @app.get("/api/v1/model-info")
 def model_info() -> dict[str, object]:
+    model = _get_embedding_model()
+    session = getattr(getattr(getattr(model, "model", None), "model", None), "get_providers", None)
+    execution_providers = session() if callable(session) else []
     return {
         "name": MODEL_NAME,
         "type": "Unsupervised NLP / Machine Learning",
         "algorithms": ["multilingual semantic embeddings (when available)", "TF-IDF fallback", "cosine similarity", "skill-coverage analysis", "cross-lingual normalization"],
         "semantic_model": EMBEDDING_MODEL,
+        "embedding_device_requested": EMBEDDING_DEVICE,
+        "embedding_execution_providers": execution_providers,
+        "local_model_only": LOCAL_MODEL_ONLY,
         "slm_coach_enabled": SLM_ENABLED,
         "slm_ready": bool(SLM_ENABLED and Llama is not None and SLM_MODEL_PATH and Path(SLM_MODEL_PATH).is_file()),
         "slm_model": Path(SLM_MODEL_PATH).name if SLM_MODEL_PATH else None,

@@ -1,0 +1,21 @@
+Anis Chaabane
+Backend Java Engineer | Tunis, Tunisia | candidate001@benchmark.smartrecruit.test | Languages: Arabic, French
+PROFILE
+French and English backend java professional with 0 years of experience delivering measurable work across Java, Spring Boot, SQL. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2025–2026 | Practicum / Academic Projects | Tunis
+- Delivered Payment reconciliation service; reduced manual reconciliation by 28%.
+- Applied Java, Spring Boot, SQL, PostgreSQL to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+SELECTED PROJECTS
+- Payment reconciliation service: reduced manual reconciliation by 28%. Tools and methods: Java, Spring Boot, SQL, PostgreSQL, Docker.
+- Cloud migration: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Vocational Diploma in Information Systems | Institut National (fictional) | 2024
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+No professional certification listed.
+SKILLS
+Java, Spring Boot, SQL, PostgreSQL, Docker, JavaScript, TypeScript
+ADDITIONAL
+Work samples: backend-java-001. Preferred work: on-site or hybrid. References available on request.

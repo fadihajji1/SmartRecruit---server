@@ -1,0 +1,21 @@
+Nour Khelifi
+Full Stack Developer | Tunis, Tunisia | candidate092@benchmark.smartrecruit.test | Languages: Arabic, French
+PROFILE
+French and English full stack professional with 0 years of experience delivering measurable work across JavaScript, TypeScript, React. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2025–2026 | Practicum / Academic Projects | Tunis
+- Delivered Payment reconciliation service; reduced manual reconciliation by 28%.
+- Applied JavaScript, TypeScript, React, Node.js to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+SELECTED PROJECTS
+- Payment reconciliation service: reduced manual reconciliation by 28%. Tools and methods: JavaScript, TypeScript, React, Node.js, Angular.
+- Cloud migration: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Vocational Diploma in Information Systems | Institut National (fictional) | 2024
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+No professional certification listed.
+SKILLS
+JavaScript, TypeScript, React, Node.js, Angular
+ADDITIONAL
+Work samples: full-stack-092. Preferred work: on-site or hybrid. References available on request.

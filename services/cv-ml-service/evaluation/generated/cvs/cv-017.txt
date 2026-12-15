@@ -1,0 +1,23 @@
+Yassine Ayari
+Frontend Engineer | Tunis, Tunisia | candidate017@benchmark.smartrecruit.test | Languages: Arabic, English
+PROFILE
+French and English frontend professional with 7 years of experience delivering measurable work across Angular, TypeScript, JavaScript. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2019–2026 | frontend Lead | Northstar Labs (fictional)
+- Delivered Customer help center; improved first-contact resolution through clearer guides.
+- Applied Angular, TypeScript, JavaScript, HTML to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+2016–2019 | Earlier frontend role | Atlas Services (fictional)
+- Supported Customer help center and improved delivery consistency with Angular and TypeScript.
+SELECTED PROJECTS
+- Customer help center: improved first-contact resolution through clearer guides. Tools and methods: Angular, TypeScript, JavaScript, HTML, CSS.
+- AML monitoring review: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Bachelor degree in Statistics | Institut National (fictional) | 2018
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+Microsoft Power BI Data Analyst
+SKILLS
+Angular, TypeScript, JavaScript, HTML, CSS, RxJS, REST API, Accessibility
+ADDITIONAL
+Work samples: frontend-017. Preferred work: on-site or hybrid. References available on request.

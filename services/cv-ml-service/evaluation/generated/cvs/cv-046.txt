@@ -1,0 +1,23 @@
+Lina Hamdi
+Flutter Mobile Engineer | Tunis, Tunisia | candidate046@benchmark.smartrecruit.test | Languages: Arabic, English
+PROFILE
+English-first mobile professional with 12 years of experience delivering measurable work across Flutter, Dart, Firebase. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2014–2026 | mobile Lead | Northstar Labs (fictional)
+- Delivered Regional sales dashboard; cut weekly reporting time by 6 hours.
+- Applied Flutter, Dart, Firebase, REST API to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+2011–2014 | Earlier mobile role | Atlas Services (fictional)
+- Supported Regional sales dashboard and improved delivery consistency with Flutter and Dart.
+SELECTED PROJECTS
+- Regional sales dashboard: cut weekly reporting time by 6 hours. Tools and methods: Flutter, Dart, Firebase, REST API, Android.
+- Accessible clinic portal: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Master degree in Data Science | Institut National (fictional) | 2018
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+Professional Scrum Master
+SKILLS
+Flutter, Dart, Firebase, REST API, Android, iOS, Git, CI/CD
+ADDITIONAL
+Work samples: mobile-046. Preferred work: on-site or hybrid. References available on request.

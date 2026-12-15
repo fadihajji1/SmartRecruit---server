@@ -1,0 +1,21 @@
+Tarek Khelifi
+Backend Java Engineer | Tunis, Tunisia | candidate002@benchmark.smartrecruit.test | Languages: Arabic, French, English
+PROFILE
+French-first backend java professional with 1 years of experience delivering measurable work across Java, Spring Boot, SQL. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2025–2026 | backend java Associate | Northstar Labs (fictional)
+- Delivered Accessible clinic portal; improved task completion in usability sessions.
+- Applied Java, Spring Boot, SQL, PostgreSQL to documented project requirements, review and handover.
+- Worked with a cross-functional product and operations group; recorded outcomes and lessons learned.
+SELECTED PROJECTS
+- Accessible clinic portal: improved task completion in usability sessions. Tools and methods: Java, Spring Boot, SQL, PostgreSQL, Docker.
+- Mobile field app: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Bachelor degree in Computer Science | Institut National (fictional) | 2023
+Relevant coursework: databases, statistics, project methods, professional communication.
+CERTIFICATIONS
+AWS Certified Cloud Practitioner
+SKILLS
+Java, Spring Boot, SQL, PostgreSQL, Docker
+ADDITIONAL
+Work samples: backend-java-002. Preferred work: hybrid. References available on request.

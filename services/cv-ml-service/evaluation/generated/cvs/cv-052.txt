@@ -1,0 +1,23 @@
+Hedi Khaldi
+QA Automation Engineer | Tunis, Tunisia | candidate052@benchmark.smartrecruit.test | Languages: Arabic, French
+PROFILE
+English-first qa professional with 5 years of experience delivering measurable work across Selenium, Cypress, Postman. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2021–2026 | qa Specialist | Northstar Labs (fictional)
+- Delivered Payment reconciliation service; reduced manual reconciliation by 28%.
+- Applied Selenium, Cypress, Postman, API Testing to documented project requirements, review and handover.
+- Worked with a cross-functional product and operations group; recorded outcomes and lessons learned.
+2018–2021 | Earlier qa role | Atlas Services (fictional)
+- Supported Payment reconciliation service and improved delivery consistency with Selenium and Cypress.
+SELECTED PROJECTS
+- Payment reconciliation service: reduced manual reconciliation by 28%. Tools and methods: Selenium, Cypress, Postman, API Testing, Java.
+- Warehouse slotting review: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Vocational Diploma in Information Systems | Institut National (fictional) | 2019
+Relevant coursework: databases, statistics, project methods, professional communication.
+CERTIFICATIONS
+No professional certification listed.
+SKILLS
+Selenium, Cypress, Postman, API Testing, Java, CI/CD
+ADDITIONAL
+Work samples: qa-052. Preferred work: hybrid. References available on request.

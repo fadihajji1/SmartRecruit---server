@@ -1,0 +1,23 @@
+Amal Khaldi
+Data Analyst | Tunis, Tunisia | candidate025@benchmark.smartrecruit.test | Languages: Arabic, English
+PROFILE
+English-first data analyst professional with 5 years of experience delivering measurable work across SQL, Python, Pandas. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2021–2026 | data analyst Specialist | Northstar Labs (fictional)
+- Delivered Customer help center; improved first-contact resolution through clearer guides.
+- Applied SQL, Python, Pandas, Power BI to documented project requirements, review and handover.
+- Worked with a cross-functional product and operations group; recorded outcomes and lessons learned.
+2018–2021 | Earlier data analyst role | Atlas Services (fictional)
+- Supported Customer help center and improved delivery consistency with SQL and Python.
+SELECTED PROJECTS
+- Customer help center: improved first-contact resolution through clearer guides. Tools and methods: SQL, Python, Pandas, Power BI, Excel.
+- Warehouse slotting review: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Bachelor degree in Statistics | Institut National (fictional) | 2019
+Relevant coursework: databases, statistics, project methods, professional communication.
+CERTIFICATIONS
+Microsoft Power BI Data Analyst
+SKILLS
+SQL, Python, Pandas, Power BI, Excel, Data Analysis
+ADDITIONAL
+Work samples: data-analyst-025. Preferred work: hybrid. References available on request.

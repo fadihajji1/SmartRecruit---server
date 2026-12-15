@@ -1,0 +1,247 @@
+[
+  {
+    "key": "backend_java",
+    "owner": "sarah",
+    "title": "[AI Benchmark] Backend Java Engineer",
+    "years": 4,
+    "education": "Bachelor degree in Computer Science",
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "SQL",
+      "PostgreSQL",
+      "Docker",
+      "Kafka",
+      "REST API",
+      "Git",
+      "CI/CD"
+    ],
+    "adjacent": [
+      "Full Stack Developer",
+      "QA Automation Engineer"
+    ],
+    "description": "Build and operate Java and Spring Boot backend services. Core requirements: Java, Spring Boot, SQL, PostgreSQL, Docker, Kafka, REST API, Git. Four or more years of backend experience preferred. A Computer Science degree is useful.\nRequired skills: Java, Spring Boot, SQL, PostgreSQL, Docker, Kafka, REST API, Git, CI/CD."
+  },
+  {
+    "key": "frontend",
+    "owner": "karim",
+    "title": "[AI Benchmark] Frontend Engineer",
+    "years": 2,
+    "education": "Bachelor degree in Software Engineering",
+    "skills": [
+      "Angular",
+      "TypeScript",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "RxJS",
+      "REST API",
+      "Accessibility",
+      "Git"
+    ],
+    "adjacent": [
+      "Full Stack Developer",
+      "Product Designer"
+    ],
+    "description": "Build accessible web interfaces with Angular, TypeScript, JavaScript, HTML and CSS. Use RxJS, consume REST APIs, and collaborate on usability and accessibility. Two or more years preferred.\nRequired skills: Angular, TypeScript, JavaScript, HTML, CSS, RxJS, REST API, Accessibility, Git."
+  },
+  {
+    "key": "data_analyst",
+    "owner": "karim",
+    "title": "[AI Benchmark] Data Analyst",
+    "years": 2,
+    "education": "Bachelor degree in Statistics or Data Science",
+    "skills": [
+      "SQL",
+      "Python",
+      "Pandas",
+      "Power BI",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Tableau"
+    ],
+    "adjacent": [
+      "Healthcare Data Scientist",
+      "Warehouse Operations Lead"
+    ],
+    "description": "Analyze business data and deliver dashboards. Core requirements: SQL, Python, Pandas, Power BI, Excel, statistics and clear data analysis. Two or more years preferred; a quantitative degree is useful.\nRequired skills: SQL, Python, Pandas, Power BI, Excel, Data Analysis, Statistics, Tableau."
+  },
+  {
+    "key": "devops",
+    "owner": "sarah",
+    "title": "[AI Benchmark] Cloud DevOps Engineer",
+    "years": 4,
+    "education": "Bachelor degree in Computer Engineering",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Linux",
+      "CI/CD",
+      "Git",
+      "Prometheus",
+      "Grafana"
+    ],
+    "adjacent": [
+      "Backend Java Engineer",
+      "Full Stack Developer"
+    ],
+    "description": "Provision reliable cloud infrastructure with AWS, Docker, Kubernetes and Terraform. Maintain Linux services, CI/CD pipelines, Prometheus and Grafana. Four or more years preferred; cloud certifications are relevant.\nRequired skills: AWS, Docker, Kubernetes, Terraform, Linux, CI/CD, Git, Prometheus, Grafana."
+  },
+  {
+    "key": "mobile",
+    "owner": "youssef",
+    "title": "[AI Benchmark] Flutter Mobile Engineer",
+    "years": 2,
+    "education": "Bachelor degree in Computer Science",
+    "skills": [
+      "Flutter",
+      "Dart",
+      "Firebase",
+      "REST API",
+      "Android",
+      "iOS",
+      "Git",
+      "CI/CD"
+    ],
+    "adjacent": [
+      "Frontend Engineer",
+      "Full Stack Developer"
+    ],
+    "description": "Ship Android and iOS apps using Flutter and Dart. Integrate Firebase and REST APIs and maintain mobile CI/CD. Two or more years preferred.\nRequired skills: Flutter, Dart, Firebase, REST API, Android, iOS, Git, CI/CD."
+  },
+  {
+    "key": "qa",
+    "owner": "youssef",
+    "title": "[AI Benchmark] QA Automation Engineer",
+    "years": 2,
+    "education": "Bachelor degree in Software Engineering",
+    "skills": [
+      "Selenium",
+      "Cypress",
+      "Postman",
+      "API Testing",
+      "Java",
+      "CI/CD",
+      "Agile",
+      "Git"
+    ],
+    "adjacent": [
+      "Backend Java Engineer",
+      "Frontend Engineer"
+    ],
+    "description": "Design automated quality checks with Selenium, Cypress and Postman. Test APIs, use Java where useful, and work with CI/CD and Agile teams. Two or more years preferred.\nRequired skills: Selenium, Cypress, Postman, API Testing, Java, CI/CD, Agile, Git."
+  },
+  {
+    "key": "product_design",
+    "owner": "amira",
+    "title": "[AI Benchmark] Product Designer",
+    "years": 3,
+    "education": "Bachelor degree in Design or Human-Computer Interaction",
+    "skills": [
+      "Figma",
+      "UX Research",
+      "Prototyping",
+      "Design Systems",
+      "User Testing",
+      "Accessibility",
+      "Communication"
+    ],
+    "adjacent": [
+      "Frontend Engineer",
+      "Full Stack Developer"
+    ],
+    "description": "Research user needs and design product flows in Figma. Build prototypes and design systems, run usability tests, and collaborate with engineering on accessible interfaces. Three or more years preferred.\nRequired skills: Figma, UX Research, Prototyping, Design Systems, User Testing, Accessibility, Communication."
+  },
+  {
+    "key": "customer_support",
+    "owner": "karim",
+    "title": "[AI Benchmark] Bilingual Customer Support Specialist",
+    "years": 1,
+    "education": "Diploma or Bachelor degree",
+    "skills": [
+      "Customer Support",
+      "Communication",
+      "French",
+      "English",
+      "Zendesk",
+      "Documentation",
+      "Training",
+      "Problem Solving"
+    ],
+    "adjacent": [
+      "Warehouse Operations Lead",
+      "Compliance Officer"
+    ],
+    "description": "Support customers in French and English, resolve tickets in Zendesk, write clear documentation and help users learn the product. One or more years preferred.\nRequired skills: Customer Support, Communication, French, English, Zendesk, Documentation, Training, Problem Solving."
+  },
+  {
+    "key": "operations",
+    "owner": "amira",
+    "title": "[AI Benchmark] Warehouse Operations Lead",
+    "years": 4,
+    "education": "Bachelor degree in Logistics or Business",
+    "skills": [
+      "Logistics",
+      "Inventory",
+      "WMS",
+      "Excel",
+      "Team Leadership",
+      "Reporting",
+      "Optimization",
+      "Communication"
+    ],
+    "adjacent": [
+      "Data Analyst",
+      "Customer Support Specialist"
+    ],
+    "description": "Lead warehouse operations and improve inventory accuracy, picking routes and service levels. Use WMS and Excel, report KPIs, and coach a team. Four or more years preferred.\nRequired skills: Logistics, Inventory, WMS, Excel, Team Leadership, Reporting, Optimization, Communication."
+  },
+  {
+    "key": "compliance",
+    "owner": "sarah",
+    "title": "[AI Benchmark] Compliance and AML Officer",
+    "years": 3,
+    "education": "Bachelor degree in Law, Finance, or Business",
+    "skills": [
+      "Compliance",
+      "AML",
+      "Auditing",
+      "Risk Management",
+      "Regulatory",
+      "KYC",
+      "Documentation",
+      "Communication"
+    ],
+    "adjacent": [
+      "Data Analyst",
+      "Customer Support Specialist"
+    ],
+    "description": "Maintain AML and KYC controls, interpret regulatory requirements, document policies, assess risk and support internal audits. Three or more years preferred; compliance certification is a plus.\nRequired skills: Compliance, AML, Auditing, Risk Management, Regulatory, KYC, Documentation, Communication."
+  },
+  {
+    "key": "full_stack",
+    "owner": "amira",
+    "title": "[AI Benchmark] Full Stack Developer",
+    "years": 3,
+    "education": "Bachelor degree in Computer Science",
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "Angular",
+      "PostgreSQL",
+      "Docker",
+      "REST API",
+      "Git"
+    ],
+    "adjacent": [
+      "Frontend Engineer",
+      "Backend Java Engineer"
+    ],
+    "description": "Build full stack product features with JavaScript or TypeScript, React or Angular, Node.js, PostgreSQL, Docker and REST APIs. Three or more years preferred.\nRequired skills: JavaScript, TypeScript, React, Node.js, Angular, PostgreSQL, Docker, REST API, Git."
+  }
+]

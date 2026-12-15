@@ -1,0 +1,23 @@
+Sarra Ayari
+Full Stack Developer | Tunis, Tunisia | candidate098@benchmark.smartrecruit.test | Languages: Arabic, French, English
+PROFILE
+French and English full stack professional with 7 years of experience delivering measurable work across JavaScript, TypeScript, React. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2019–2026 | full stack Lead | Northstar Labs (fictional)
+- Delivered Dispatcher design system; reduced repeated interface patterns across products.
+- Applied JavaScript, TypeScript, React, Node.js to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+2016–2019 | Earlier full stack role | Atlas Services (fictional)
+- Supported Dispatcher design system and improved delivery consistency with JavaScript and TypeScript.
+SELECTED PROJECTS
+- Dispatcher design system: reduced repeated interface patterns across products. Tools and methods: JavaScript, TypeScript, React, Node.js, Angular.
+- AML monitoring review: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Associate degree in Applied Computing | Institut National (fictional) | 2018
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+Certified Kubernetes Administrator
+SKILLS
+JavaScript, TypeScript, React, Node.js, Angular, PostgreSQL, Docker, REST API
+ADDITIONAL
+Work samples: full-stack-098. Preferred work: on-site or hybrid. References available on request.

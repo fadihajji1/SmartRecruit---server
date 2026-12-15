@@ -1,0 +1,23 @@
+Omar Ayari
+QA Automation Engineer | Tunis, Tunisia | candidate053@benchmark.smartrecruit.test | Languages: Arabic, French, English
+PROFILE
+French and English qa professional with 7 years of experience delivering measurable work across Selenium, Cypress, Postman. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2019–2026 | qa Lead | Northstar Labs (fictional)
+- Delivered Accessible clinic portal; improved task completion in usability sessions.
+- Applied Selenium, Cypress, Postman, API Testing to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+2016–2019 | Earlier qa role | Atlas Services (fictional)
+- Supported Accessible clinic portal and improved delivery consistency with Selenium and Cypress.
+SELECTED PROJECTS
+- Accessible clinic portal: improved task completion in usability sessions. Tools and methods: Selenium, Cypress, Postman, API Testing, Java.
+- AML monitoring review: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Bachelor degree in Computer Science | Institut National (fictional) | 2018
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+AWS Certified Cloud Practitioner
+SKILLS
+Selenium, Cypress, Postman, API Testing, Java, CI/CD, Agile, Spring Boot
+ADDITIONAL
+Work samples: qa-053. Preferred work: on-site or hybrid. References available on request.

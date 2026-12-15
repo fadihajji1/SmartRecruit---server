@@ -1,0 +1,21 @@
+Fares Khelifi
+Cloud DevOps Engineer | Tunis, Tunisia | candidate029@benchmark.smartrecruit.test | Languages: French, English
+PROFILE
+French and English devops professional with 0 years of experience delivering measurable work across AWS, Docker, Kubernetes. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2025–2026 | Practicum / Academic Projects | Tunis
+- Delivered Cloud migration; reduced deployment time from hours to minutes.
+- Applied AWS, Docker, Kubernetes, Terraform to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+SELECTED PROJECTS
+- Cloud migration: reduced deployment time from hours to minutes. Tools and methods: AWS, Docker, Kubernetes, Terraform, Linux.
+- Cloud migration: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Engineering degree in Software Engineering | Institut National (fictional) | 2024
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+ISTQB Foundation
+SKILLS
+AWS, Docker, Kubernetes, Terraform, Linux, Java, Spring Boot
+ADDITIONAL
+Work samples: devops-029. Preferred work: on-site or hybrid. References available on request.

@@ -1,0 +1,23 @@
+Sarra Saidi
+Data Analyst | Tunis, Tunisia | candidate024@benchmark.smartrecruit.test | Languages: Arabic, French, English
+PROFILE
+French-first data analyst professional with 4 years of experience delivering measurable work across SQL, Python, Pandas. Seeking a role where evidence and outcomes matter.
+PROFESSIONAL EXPERIENCE
+2022–2026 | data analyst Specialist | Northstar Labs (fictional)
+- Delivered Dispatcher design system; reduced repeated interface patterns across products.
+- Applied SQL, Python, Pandas, Power BI to documented project requirements, review and handover.
+- Worked with a small engineering and business team; recorded outcomes and lessons learned.
+2019–2022 | Earlier data analyst role | Atlas Services (fictional)
+- Supported Dispatcher design system and improved delivery consistency with SQL and Python.
+SELECTED PROJECTS
+- Dispatcher design system: reduced repeated interface patterns across products. Tools and methods: SQL, Python, Pandas, Power BI, Excel.
+- Customer help center: collaborated on scope, implementation, quality checks and a short written summary.
+EDUCATION
+Associate degree in Applied Computing | Institut National (fictional) | 2020
+Continuing learning: role-specific methods, technical documentation and responsible data handling.
+CERTIFICATIONS
+Certified Kubernetes Administrator
+SKILLS
+SQL, Python, Pandas, Power BI, Excel, Data Analysis
+ADDITIONAL
+Work samples: data-analyst-024. Preferred work: on-site or hybrid. References available on request.
